@@ -9,8 +9,7 @@
 
 - We need to have metadata web services (DescribeFeatureType-like).
  - Example: ```GET /layers/countries/md.xsd```
-- We need to have feature editing web services.
- - Example: ```PUT /layers/countries/34```
+- We need to have feature editing web services (MapFish web services)
 
 The layers description in the HTML page should provide a URL for each layer. The client-side app will use this URL to get the layer's metadata, and do CRUD operations on the layer.
 
