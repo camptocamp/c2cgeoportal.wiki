@@ -24,6 +24,9 @@ rectangle et les cercles, ajout de nouveaux attributs.
 * GoogleEarth: Ajout des layer KML dans GoogleEarth.
 * ScaleLine: Use geodesic measure.
 * Petit nettoyage.
+* Use nose-progressive 1.3
+* Improve tests and fix Jenkins
+* Use OWSLib 0.6.0
 
 ### Listes complètes
 https://github.com/camptocamp/cgxp/issues?milestone=4&page=1&state=closed
