@@ -22,6 +22,7 @@
 
 ## Implementation Examples
 
+Prototype: https://github.com/camptocamp/ngeo/compare/master...pgiraud:desktop_draw
 
 ## Exit-criteria
 
