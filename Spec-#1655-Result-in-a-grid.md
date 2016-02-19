@@ -1,6 +1,6 @@
 ## Features
 
-* [ ] Bullet point
+* [ ] Result in a grid
 
 ## Layout
 
