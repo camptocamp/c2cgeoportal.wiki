@@ -6,7 +6,7 @@
  * [ ] Rotate the geometries (generic ?)
  * [ ] Delete the geometries
  * [ ] Export KML
- * [ ] For desktop and tablet
+ * [ ] For desktop and tablet (?)
 
 ## Layout
 
