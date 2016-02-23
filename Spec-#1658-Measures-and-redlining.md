@@ -12,11 +12,37 @@
 
 [WIP]
 
-General layout
+### General layout
 
 ![](http://i.imgur.com/iCq3G43.png)
 
-![](http://i.imgur.com/rqpIYbX.png)
+### Measure while drawing
+
+Measure is displayed while drawing.
+ - length for lines,
+ - area for polygons,
+ - azimut for circles.
+
+A help message tooltip is displayed.
+
+![](http://i.imgur.com/TkhqePh.png)
+
+![](http://i.imgur.com/ayhiBau.png)
+
+### Popup for attributes and style editing
+
+Title and description can be added for an element. A default title is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...)
+
+The measure is displayed in the popup.
+
+![](http://i.imgur.com/QzsrzFA.png)
+
+Styling can be managed on the same popup by clicking on the brush icon.
+
+Clicking on "cancel" button gets back to previous styling.
+
+![](http://i.imgur.com/eNtDgYN.png)
+
 
 [_Link to moqups project._](https://app.moqups.com/camptocamp/ZIt6XluK32)
 
@@ -25,7 +51,6 @@ General layout
 Inspiration and code should be taken from GeoportailV3. See https://github.com/Geoportail-Luxembourg/geoportailv3/tree/master/geoportailv3/static/js/draw
 
 ## Architecture
-
 
 ## Configuration
 
@@ -39,3 +64,6 @@ Prototype: https://github.com/camptocamp/ngeo/compare/master...pgiraud:desktop_d
 
 ## Documents
 
+## Pending questions
+
+Should measurement be optionally displayed on map once the feature is drawn?
