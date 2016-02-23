@@ -4,6 +4,8 @@
 * [ ] We can search with different coordinates system (configurable)
 * [ ] We use the application extent (configurable) to see if the coordinate system is valid
 * [ ] The user should be able to inverse the coordinate
+* [ ] Add a symbol for point
+* [ ] Add a symbol for coordinate
 
 Remarque:
 With the projection system 21781, 2056, 4326 and by inversion the coordinates we never had a coverage in the Switzerland :-)
