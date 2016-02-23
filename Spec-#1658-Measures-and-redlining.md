@@ -10,6 +10,13 @@
 
 ## Layout
 
+[WIP]
+
+General layout
+
+![](http://i.imgur.com/iCq3G43.png)
+
+![](http://i.imgur.com/rqpIYbX.png)
 
 ## External Resources
 
