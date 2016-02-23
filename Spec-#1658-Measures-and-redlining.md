@@ -16,6 +16,8 @@
 
 ![](http://i.imgur.com/iCq3G43.png)
 
+Modification of the geometry can be done any time by selecting the feature (either by clicking on the map or by clicking on the element in the list).
+
 ### Measure while drawing
 
 Measure is displayed while drawing.
