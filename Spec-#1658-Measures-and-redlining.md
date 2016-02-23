@@ -20,6 +20,7 @@ General layout
 
 ## External Resources
 
+Inspiration and code should be taken from GeoportailV3. See https://github.com/Geoportail-Luxembourg/geoportailv3/tree/master/geoportailv3/static/js/draw
 
 ## Architecture
 
