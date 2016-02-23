@@ -21,14 +21,14 @@ no
 
 ## Architecture
 
-We probably needs a service that do the "multi projection" conversion conversion because it will be also used by the permalink and the API.
+We probably need a service that do the "multi projection" recognition and conversion because it will be also used by the permalink and the API.
 
 ## Configuration
 
 * List of coordinate system
 * Style to display the coordinate
 * Style to display the point
-* Application extent? if we can't get from the map
+* Application extent? if we can't get it from the map
 
 ## Implementation Examples
 
