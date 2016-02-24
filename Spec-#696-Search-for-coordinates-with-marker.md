@@ -11,7 +11,7 @@ Do we support degree minute coord system ?
 * [ ] Add a symbol for coordinate
 
 Remarque:
-With the projection system 21781, 2056, 4326 and by inversion the coordinates we never had a coverage in the Switzerland :-)
+With the projection system EPSG:21781, EPSG:2056, EPSG:4326 and by inversion the coordinates we never had a coverage in the Switzerland :-)
 
 Swisstopo has done something like this, see the link in the section below.
 
