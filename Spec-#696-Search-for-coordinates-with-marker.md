@@ -44,6 +44,7 @@ We could externalize  the "multi projection" recognition and conversion in anoth
 
 ## Implementation Examples
 * https://github.com/camptocamp/cgxp/blob/master/openlayers.addins/AutoProjection/lib/OpenLayers/Util/AutoProjection.js
+* https://geomapfish-demo.camptocamp.net/1.6/
 * https://github.com/geoadmin/mf-geoadmin3/blob/8619c8908a550cef4f59b8d0c2f1ad289fcd1169/src/components/search/SearchService.js#L7
 * https://map.veloland.ch/
 
