@@ -43,12 +43,21 @@ We could externalize  the "multi projection" recognition and conversion in anoth
 * Application extent? if we can't get it from the map
 
 ## Implementation Examples
+* https://github.com/camptocamp/cgxp/blob/master/openlayers.addins/AutoProjection/lib/OpenLayers/Util/AutoProjection.js
 * https://github.com/geoadmin/mf-geoadmin3/blob/8619c8908a550cef4f59b8d0c2f1ad289fcd1169/src/components/search/SearchService.js#L7
 * https://map.veloland.ch/
 
 
 ## Exit-criteria
 
+The following should work in the search field:
+* 46 6
+* 6 46
+* 600000 200000
+* 200000 600000
+* 2600000 1200000
+* 1200000 2600000
+* 46.5 6.5
 
 ## Documents
 
