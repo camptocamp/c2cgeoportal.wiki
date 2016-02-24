@@ -13,6 +13,14 @@ Do we support degree minute coord system ?
 Remarque:
 With the projection system EPSG:21781, EPSG:2056, EPSG:4326 and by inversion the coordinates we never had a coverage in the Switzerland :-)
 
+
+Some info on the coordinate systems (attention: don't implement these hard values. They are just for information):
+* EPSG:21781 (Human readable name: LV03): Numbers range from 400'000 to 900'000 (or more) for the East-West-Axis and from 0 to 399'999 for the North-South-Axis.
+* EPSG:2056 (Human readable name: LV95): Numbers range from 2000'000 to 2999'999 (or more) for the East-West-Axis and from 1000'000 to 1999'999 for the North-South-Axis.
+* EPSG:4326 (Human readable name: WGS84): Numbers range from 0 to 15 for the East-West-Axis and from 30 to 50 (or more) for the North-South-Axis.
+
+
+
 Swisstopo has done something like this, see the link in the section below.
 
 
@@ -50,11 +58,6 @@ We could externalize  the "multi projection" recognition and conversion in anoth
 
 
 ## Exit-criteria
-
-Info on coordinate systems:
-* EPSG:21781 (Human readable name: LV03): Numbers range from 400'000 to 900'000 (or more) for the East-West-Axis and from 0 to 399'999 for the North-South-Axis.
-* EPSG:2056 (Human readable name: LV95): Numbers range from 2000'000 to 2999'999 (or more) for the East-West-Axis and from 1000'000 to 1999'999 for the North-South-Axis.
-* EPSG:4326 (Human readable name: WGS84): Numbers range from 0 to 15 for the East-West-Axis and from 30 to 50 (or more) for the North-South-Axis.
 
 
 The following should work in the search field:
