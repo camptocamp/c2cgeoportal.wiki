@@ -24,6 +24,7 @@
 
 ## Implementation Examples
 
+https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/WFSPermalink.js
 
 ## Exit-criteria
 
