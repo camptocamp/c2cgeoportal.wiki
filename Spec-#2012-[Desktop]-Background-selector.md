@@ -1,6 +1,6 @@
 ## Features
 
-* [ ] Bullet point
+* [ ] Be able to change the background layers
 
 ## Layout
 
