@@ -1,6 +1,6 @@
 ## Features
 
-* [ ] Bullet point
+* [ ] Display a modal disclamer when a Theme is selected
 
 ## Layout
 
@@ -13,6 +13,8 @@
 
 ## Configuration
 
+Theme UI Metadata:
+* disclamer: The text to display
 
 ## Implementation Examples
 
