@@ -69,15 +69,38 @@ Inspiration and code should be taken from GeoportailV3. See https://github.com/G
 
 ## Configuration
 
+minAzimuth: The minimum azimuth value, e.g. -180, default is 0.
+
+symbolizers: (optional) Styles of the features drawn on the map when measuring.
+If provided they will override the default styles.
+Possible symbolizer types are "Point", "Line" and "Polygon".
+Example:
+      symbolizers: {
+          "Point": {
+              pointRadius: 10,
+              graphicName: "square",
+              fillColor: "blue",
+              strokeWidth: 1,
+              strokeColor: "red"
+          }
+      }
+
+azimuthSymbolizers: (optional) Styles of the features drawn on the map when measuring
+azimuths. If provided they will override the default
+styles. Possible symbolizer types are "Point", "Line" and "Polygon".
+See ``symbolizers`` for an example.
 
 ## Implementation Examples
 
-Prototype: https://github.com/camptocamp/ngeo/compare/master...pgiraud:desktop_draw
+* https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Measure.js
+* https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Redlining.js
+* Prototype: https://github.com/camptocamp/ngeo/compare/master...pgiraud:desktop_draw
 
 ## Exit-criteria
 
 
 ## Documents
+
 
 ## Pending questions
 
