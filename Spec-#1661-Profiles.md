@@ -1,6 +1,8 @@
 ## Features
 
- * [ ] Altimetry profiles - Implementation as in map.geoadmin (D3 graph & 2D map interaction), For Desktop and tablet.
+* [ ] Altimetry profiles - Implementation as in map.geoadmin (D3 graph)
+* [ ] Two way map interaction
+* [ ] For Desktop and tablet.
 
 ## Layout
 
@@ -13,6 +15,30 @@
 
 ## Configuration
 
+As content in the index.html:
+serviceUrl: The url to the profile service.
+
+Other configuration:
+* style: The style to be applied to the control vector layer (optional).
+* rasterLayers: The list of raster layers.
+* nbPoints: The number of points to show in the charts (optional). Defaults to 100.
+* noDataValue: The number representing no data values in the raster layers. Default to null.
+* markerStyle: The style to be applied to the marker when hovering the chart (optional). e.-g.:
+```js
+    markerStyle: OpenLayers.Util.applyDefaults({
+        pointRadius: 4,
+        graphicName: "square",
+        fillColor: "yellow",
+        fillOpacity: 1,
+        strokeWidth: 1,
+        strokeOpacity: 1,
+        strokeColor: "#333333",
+        fontSize: 12,
+        fontColor: '#FF0000',
+        labelAlign: 'lt',
+        labelYOffset: 5
+    }, OpenLayers.Feature.Vector.style['default']),
+```
 
 ## Implementation Examples
 
