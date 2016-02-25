@@ -23,9 +23,9 @@ on the map when hovering the row in the grid (optional).
 Set `label` to `null` to hide labels.
 Defaults to ``...``.
 
-showUnqueriedLayers: Show or hide the unqueried layers in the tabpanel, default is true.
+* showUnqueriedLayers: Show or hide the unqueried layers in the tabpanel, default is true.
 
-openFeatures: The number of query results that will be expand in the grid
+* openFeatures: The number of query results that will be expand in the grid
 when loaded, default is 1.
 
 ## Implementation Examples
