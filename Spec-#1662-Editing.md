@@ -20,11 +20,11 @@ Simple editing
 ## Configuration
 
 Constants (index.html):
-layersURL: URL to the layers web service.
-mapserverUrl: The mapserver proxy URL, required when snapping is used.
+* layersURL: URL to the layers web service.
+* mapserverUrl: The mapserver proxy URL, required when snapping is used.
 
 Layer UI metadata:
-SnapResolutions: The range on witch one the layer should get the features (snap). If absent the snapping is disable.
+* SnapResolutions: The range on witch one the layer should get the features (snap). If absent the snapping is disable.
 
 ## Implementation Examples
 
