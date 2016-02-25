@@ -29,6 +29,7 @@ Constant in the index.html:
 * printURL: URL of the print proxy.
 * mapserverURL: URL of the print proxy.
 * fieldsExtraClientConfiguration: Field configuration
+```javascript
           fieldsExtraClientConfiguration: {
               "A4_portrait": {
                   "title": {
@@ -50,6 +51,7 @@ Constant in the index.html:
                   }
               }
           }
+```
 
 ## Implementation Examples
 
