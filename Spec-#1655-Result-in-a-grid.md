@@ -22,6 +22,36 @@
 
 ## Configuration
 
+globalSelection: If true, selection state are remembered across all result
+tabs when switching tab. Also the "select all", "select none" and "toggle" buttons act on all tabs
+and not only the active tab. This also enable global result in export pdf. Default is false.
+
+globalSelection: If true, selection state are remembered across all result
+tabs when switching tab. Also the "select all", "select none" and "toggle" buttons act on all tabs
+and not only the active tab. This also enable global result in export pdf. Default is false.
+
+autoSelectFirst: If true, the first row of every result grid is automatically selected. Default is true.
+
+pointRecenterZoom: Zoom level to use when recentering on point items (optional).
+
+maxFeatures: Maximum total number of features listed in all grids.
+Default is 200. If this plugin is combined to plugins that provide a
+``maxFeatures`` parameter, such as ``cgxp.plugins.QueryBuilder`` or
+``cgxp.plugins.GetFeature``, this value will be superseded by the
+value of the provided ``maxFeatures`` parameter.
+
+showUnqueriedLayers: show or hide the unqueried layers in the tabpanel, default is true.
+
+concatenateTabs: Merge each layer in one tab for each given array.
+All layers from one array must have only identical attributes.
+Exemple: concatenateTabs: {'tab_title': [layer1, ..., layerN]}
+
+defaultStyle:  A style properties object to be used to show all features on the map (optional).
+Defaults to ``...``.
+
+highlightStyle: A style properties object to be used to show features
+on the map when clicking on the rows in the grid (optional).
+Defaults to ``...``.
 
 ## Implementation Examples
 
