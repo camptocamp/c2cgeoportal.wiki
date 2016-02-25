@@ -25,9 +25,35 @@ Prototype: https://github.com/camptocamp/ngeo/compare/master...pgiraud:print_lay
 
 ## Configuration
 
+Constant in the index.html:
+* printURL: URL of the print proxy.
+* mapserverURL: URL of the print proxy.
+* fieldsExtraClientConfiguration: Field configuration
+          fieldsExtraClientConfiguration: {
+              "A4_portrait": {
+                  "title": {
+                      fieldAttributes: {
+                          fieldLabel: "${_("Name")}",
+                          emptyText: "${_("Name")}"
+                      }
+                  },
+                  "description": {
+                      useTextArea: true,
+                      fieldAttributes: {
+                          fieldLabel: "${_("Description")}",
+                          emptyText: "${_("Description")}",
+                          autoCreate: {maxLength: 200}
+                      }
+                  },
+                  "debug": {
+                      ignore: true
+                  }
+              }
+          }
 
 ## Implementation Examples
 
+https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Print.js
 
 ## Exit-criteria
 
