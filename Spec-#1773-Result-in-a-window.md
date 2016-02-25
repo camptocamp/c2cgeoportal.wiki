@@ -1,6 +1,6 @@
 ## Features
 
-* [ ] Bullet point
+* [ ] Display the query result in a window
 
 ## Layout
 
@@ -10,12 +10,27 @@
 
 ## Architecture
 
+Should we use the same component an on mobile? 
 
 ## Configuration
 
+* defaultStyle: A style properties object to be used to show all features on the map (optional).
+Set `label` to `null` to hide labels.
+Defaults to ``...``.
+
+* highlightStyle: A style properties object to be used to show features
+on the map when hovering the row in the grid (optional).
+Set `label` to `null` to hide labels.
+Defaults to ``...``.
+
+showUnqueriedLayers: Show or hide the unqueried layers in the tabpanel, default is true.
+
+openFeatures: The number of query results that will be expand in the grid
+when loaded, default is 1.
 
 ## Implementation Examples
 
+https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/FeaturesWindow.js
 
 ## Exit-criteria
 
