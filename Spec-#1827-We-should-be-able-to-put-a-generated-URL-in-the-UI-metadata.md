@@ -16,14 +16,18 @@ https://github.com/camptocamp/c2cgeoportal/blob/master/c2cgeoportal/lib/__init__
 ## Configuration
 
 ```yaml
-available_ui_metadata:
-  a_string:
+admin_interface:
+  available_metadata:
+  - a_string
+  - name: an_other_string:
     type: string
     regex: an expression to validate
-  a_number:
+  - name: a_number:
     type: number
-  an_url:
+  - name: an_url:
     type: url
+  available_functionalities:
+    # same...
 ```
 
 ## Implementation Examples
