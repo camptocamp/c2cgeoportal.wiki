@@ -1,6 +1,6 @@
 ## Features
 
-* [ ] Bullet point
+* [ ] Display a disclamer when we select a layer
 
 ## Layout
 
@@ -13,6 +13,8 @@
 
 ## Configuration
 
+Layer UI Metadata:
+* disclamer: The text to display
 
 ## Implementation Examples
 
