@@ -2,14 +2,14 @@
 
 Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metadata, Legend, Timeslider options as in GM 1.6
 
- * [ ] Ajout de couches WMS
- * [ ] Selectionner / deselectionner la couche
- * [ ] Ajout de couches WMTS
- * [ ] Visible par défaut
- * [ ] Grisé quand pas visible
+ * [x] Ajout de couches WMS
+ * [x] Selectionner / deselectionner la couche
+ * [x] Ajout de couches WMTS
+ * [x] Visible par défaut
+ * [x] Grisé quand pas visible
  * [ ] Zoom sur visibilité
- * [ ] Ouverture / fermeture des groupes
- * [ ] Ouvert par défaut
+ * [x] Ouverture / fermeture des groupes
+ * [ ] Définir Ouverture par défaut
  * [ ] Icon de la couche
  * [ ] Affichage de la legende
  * [ ] Legende ouverte par défaut
@@ -32,6 +32,9 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
 
 ## Architecture
 
+We probably needs components like:
+* https://github.com/angular-ui/ui-date
+* https://github.com/angular-ui/ui-slider
 
 ## Configuration
 
