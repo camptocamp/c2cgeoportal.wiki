@@ -48,7 +48,7 @@ A help message tooltip is displayed.
 
 #### Attributes view
 
-![page_page_1 1](https://cloud.githubusercontent.com/assets/319774/13458717/3b1332fc-e06f-11e5-89a7-c7e769865811.png)
+![page_page_1 1 1](https://cloud.githubusercontent.com/assets/319774/13458760/85c62566-e06f-11e5-860f-3f3e9d9045e0.png)
 
 Title and description can be added for an element. A default title is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...)
 
