@@ -56,7 +56,7 @@ The measure is displayed in the popup.
 
 #### Style editing view
 
-![page_2_3](https://cloud.githubusercontent.com/assets/319774/13457761/19bf6c10-e06a-11e5-9f10-6c90539a9e55.png)
+![page_2_3](https://cloud.githubusercontent.com/assets/319774/13458242/90bfeca2-e06c-11e5-950b-5d966d0d4999.png)
 
 Styling can be managed on the same popup by clicking on the brush icon.
 
