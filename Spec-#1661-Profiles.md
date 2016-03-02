@@ -8,6 +8,18 @@
 
 ![screenshot from 2016-03-02 15 23 29](https://cloud.githubusercontent.com/assets/319774/13463054/c12ec2c8-e08a-11e5-98f7-360633bcc617.png)
 
+The best place to show the profile chart is below the map.
+
+### When to show a profile chart?
+
+2 options (see questions):
+
+ - after a line is drawn using the draw tools
+
+![screenshot from 2016-03-02 15 31 26](https://cloud.githubusercontent.com/assets/319774/13463287/d87665fc-e08b-11e5-9adc-c5bd305e0671.png)
+
+ - with a dedicated tool in a tool panel.
+
 
 ## External Resources
 
