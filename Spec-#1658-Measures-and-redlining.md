@@ -48,11 +48,13 @@ A help message tooltip is displayed.
 
 #### Attributes view
 
-![](http://i.imgur.com/QzsrzFA.png)
+![page_page_1 1](https://cloud.githubusercontent.com/assets/319774/13458717/3b1332fc-e06f-11e5-89a7-c7e769865811.png)
 
 Title and description can be added for an element. A default title is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...)
 
 The measure(s) is (are) displayed in the popup.
+
+Exports to KML (or GPX) of the currently selected feature can be done via a dropdown menu within the vertical ellipsis button.
 
 #### Style editing view
 
