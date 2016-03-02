@@ -46,20 +46,33 @@ A help message tooltip is displayed.
 
 ### Popup for attributes and style editing
 
+#### Attributes view
+
+![](http://i.imgur.com/QzsrzFA.png)
+
 Title and description can be added for an element. A default title is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...)
 
 The measure is displayed in the popup.
 
-![](http://i.imgur.com/QzsrzFA.png)
+#### Style editing view
+
+![page_2_3](https://cloud.githubusercontent.com/assets/319774/13457761/19bf6c10-e06a-11e5-9f10-6c90539a9e55.png)
 
 Styling can be managed on the same popup by clicking on the brush icon.
 
-Clicking on "cancel" button gets back to previous styling.
+Styles are applied to feature on the map on-the-fly (ie. when changes are made by user in the form).
 
-![](http://i.imgur.com/eNtDgYN.png)
+Clicking on "cancel" button cancels styles change and gets back to "attributes" view.
 
+Clicking on "OK" button gets back to "attributes" view.
 
 [_Link to moqups project._](https://app.moqups.com/camptocamp/ZIt6XluK32)
+
+#### Additional notes
+
+Once the popup is closed (using the cross button), the feature keeps being selected. This can help geometry editing.
+
+The popup cannot be moved by the user.
 
 ## External Resources
 
