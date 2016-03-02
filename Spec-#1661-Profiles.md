@@ -6,6 +6,8 @@
 
 ## Layout
 
+![screenshot from 2016-03-02 14 58 18](https://cloud.githubusercontent.com/assets/319774/13462341/37ac3eb6-e087-11e5-90c8-517292fe0f48.png)
+
 
 ## External Resources
 
@@ -42,6 +44,9 @@ Other configuration:
 
 ## Implementation Examples
 
+GeoAdmin
+
+Luxembourg Geoportail V3
 
 ## Exit-criteria
 
