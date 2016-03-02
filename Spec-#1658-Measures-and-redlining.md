@@ -52,7 +52,7 @@ A help message tooltip is displayed.
 
 Title and description can be added for an element. A default title is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...)
 
-The measure is displayed in the popup.
+The measure(s) is (are) displayed in the popup.
 
 #### Style editing view
 
