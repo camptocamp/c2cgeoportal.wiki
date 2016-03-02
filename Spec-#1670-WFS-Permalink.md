@@ -28,6 +28,10 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/WFSP
 
 ## Exit-criteria
 
+Example of link that should works
+* https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?wfs_layer=fuel&wfs_osm_id=1420918679
+
+TODO complete
 
 ## Documents
 
