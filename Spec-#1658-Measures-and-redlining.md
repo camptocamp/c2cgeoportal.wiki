@@ -118,5 +118,3 @@ See ``symbolizers`` for an example.
 
 
 ## Pending questions
-
-Should measurement be optionally displayed on map once the feature is drawn?
