@@ -25,6 +25,7 @@
  - line,
  - polygon,
  - circle,
+ - rectangle,
  - text.
 
 ![](http://i.imgur.com/iCq3G43.png)
