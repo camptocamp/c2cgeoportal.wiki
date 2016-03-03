@@ -28,6 +28,8 @@ WIP
 
 ![screenshot from 2016-03-03 16 13 43](https://cloud.githubusercontent.com/assets/319774/13498607/fcefa69e-e15a-11e5-8cd3-db8a6d623d7d.png)
 
+https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_map_info?expand=1
+
 
 ## External Resources
 
