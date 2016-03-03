@@ -10,6 +10,8 @@
 
 The best place to show the profile chart is below the map.
 
+See https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_profile?expand=1
+
 ### When to show a profile chart?
 
 2 options (see questions):
