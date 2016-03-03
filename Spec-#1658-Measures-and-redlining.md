@@ -72,7 +72,7 @@ Clicking on "OK" button gets back to "attributes" view.
 
 #### Additional notes
 
-Once the popup is closed (using the cross button), the feature keeps being selected. This can help geometry editing.
+Once the popup is closed (using the cross button), the feature keeps being selected. This can help geometry editing. (See google mymaps)
 
 The popup cannot be moved by the user.
 
