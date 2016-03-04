@@ -13,6 +13,7 @@
 * [ ] User option to defined on label: Title, size and color.
 * [ ] Be able to move, resize and rotate the geometries.
 * [ ] For desktop and tablet (?)
+* [ ] Add tooltips to buttons with icons.
 
 ## Layout
 
@@ -78,6 +79,8 @@ Once the popup is closed (using the cross button), the feature keeps being selec
 The popup cannot be moved by the user.
 
 The popup should remain as small as possible.
+
+Tooltip should be used as much as possible to tell the user what each (iconic) button means.
 
 ## External Resources
 
