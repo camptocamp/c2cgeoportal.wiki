@@ -7,20 +7,20 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
  * [x] Ajout de couches WMTS
  * [x] Visible par défaut
  * [x] Grisé quand pas visible
- * [ ] Zoom sur visibilité
+ * [x] Zoom sur visibilité
  * [x] Ouverture / fermeture des groupes
  * [ ] Définir Ouverture par défaut
- * [ ] Icon de la couche
- * [ ] Affichage de la legende
- * [ ] Legende ouverte par défaut
+ * [x] Icon de la couche
+ * [x] Affichage de la legende
+ * [x] Legende ouverte par défaut
  * [ ] Definir l'opacité "layer interne"
  * [ ] Definir l'opacité "layer externe"
  * [ ] WMS-time curseur
  * [ ] WMS-time date picker
  * [ ] Defninir l'ordre
- * [ ] Ajout de couches depuis le Full-text search
- * [ ] Metadonnée
- * [ ] Layer disclamer ?
+ * [ ] <s>Ajout de couches depuis le Full-text search</s>
+ * [x] Metadonnée
+ * [ ] <s>Layer disclamer ?</s>
  * [ ] Loading icon
  * [ ] Remove Layers block
 
