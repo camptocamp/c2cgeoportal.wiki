@@ -29,7 +29,7 @@
  - rectangle,
  - text.
 
-![](http://i.imgur.com/iCq3G43.png)
+![page_main_layout 0](https://cloud.githubusercontent.com/assets/319774/13524817/d60691c0-e1fd-11e5-8704-cc55d3a19d8d.png)
 
 Modification of the geometry can be done any time by selecting the feature (either by clicking on the map or by clicking on the element in the list).
 
@@ -48,27 +48,15 @@ A help message tooltip is displayed.
 
 ### Popup for attributes and style editing
 
-#### Attributes view
+![page_page_1 1 2](https://cloud.githubusercontent.com/assets/319774/13524820/d731ae9a-e1fd-11e5-9f87-c9a382d12ba4.png)
 
-![page_page_1 1 1](https://cloud.githubusercontent.com/assets/319774/13458760/85c62566-e06f-11e5-860f-3f3e9d9045e0.png)
+A default title is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...)
 
-Title and description can be added for an element. A default title is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...)
-
-The measure(s) is (are) displayed in the popup.
+The measure(s) value is (are) displayed in the popup.
 
 Exports to KML (or GPX) of the currently selected feature can be done via a dropdown menu within the vertical ellipsis button.
 
-#### Style editing view
-
-![page_2_3](https://cloud.githubusercontent.com/assets/319774/13458242/90bfeca2-e06c-11e5-950b-5d966d0d4999.png)
-
-Styling can be managed on the same popup by clicking on the brush icon.
-
 Styles are applied to feature on the map on-the-fly (ie. when changes are made by user in the form).
-
-Clicking on "cancel" button cancels styles change and gets back to "attributes" view.
-
-Clicking on "OK" button gets back to "attributes" view.
 
 [_Link to moqups project._](https://app.moqups.com/camptocamp/ZIt6XluK32)
 
