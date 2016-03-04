@@ -77,6 +77,8 @@ Once the popup is closed (using the cross button), the feature keeps being selec
 
 The popup cannot be moved by the user.
 
+The popup should remain as small as possible.
+
 ## External Resources
 
 Inspiration and code should be taken from GeoportailV3. See https://github.com/Geoportail-Luxembourg/geoportailv3/tree/master/geoportailv3/static/js/draw
