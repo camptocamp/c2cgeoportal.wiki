@@ -26,6 +26,13 @@ See Questions section below.
 
 ## Exit-criteria
 
+* Select a "Theme".
+* The "Theme" should be added.
+* The `/theme/<theme>` shouldn't be added in the URL.
+* Select an other "Theme".
+* The new "Theme" should be added and the previous one should stay.
+* Reselect on of the previous "Theme".
+* A message should be visible, and ... hidden after a moment.
 
 ## Documents
 
