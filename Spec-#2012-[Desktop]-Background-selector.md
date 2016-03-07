@@ -1,6 +1,7 @@
 ## Features
 
-* [ ] Be able to change the background layers
+* [ ] Be able to change the background layers.
+* [ ] Have a blank background.
 
 ## Layout
 
@@ -30,11 +31,15 @@ Prototype:
 https://github.com/camptocamp/ngeo/compare/master...pgiraud:desktop_background?expand=1
 
 ## Exit-criteria
-What must be tested so one can say 'it's done', for example demo example (with checkboxes)
 
-*TODO*
+* Open the desktop application
+* Select an other background
+* The background should change
+* Select Blank layer
+* We should have en blank background
 
 ## Documents
+
 Documents to update: test cases, user doc, dev doc (with checkboxes)
 
 *TODO*
