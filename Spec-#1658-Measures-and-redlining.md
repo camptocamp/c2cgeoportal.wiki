@@ -72,19 +72,43 @@ Tooltip should be used as much as possible to tell the user what each (iconic) b
 
 ### Geometry editing
 
+#### Selection
+
 Cursor should be pointer when hovering a (non-selected) feature on the map.
 
 ![screenshot from 2016-03-07 13 16 18](https://cloud.githubusercontent.com/assets/319774/13569214/f999eedc-e466-11e5-94cb-67d69dbe15c1.png)
 
+#### Modify vertices
+
 Once a feature is selected, the vertices are displayed. Vertices can me moved. New vertices can be added.
 
 ![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569274/5c2ed95e-e467-11e5-919f-e0d9b25968d3.png)
+
+#### Move
 
 Once a feature is selected, it can be dragged around. Cursor should be "grab" when hovering the selected feature and grabbing while dragging.
 
 ![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569237/21ca4fdc-e467-11e5-8c16-d5e5435bf9bd.png)
 
 ![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569250/35ef2d02-e467-11e5-9709-24977a98dca2.png)
+
+#### Rotate
+
+After a selection of a feature, the user can rotate the feature with the following actions:
+
+ - pressing "R",
+
+ - moving the cursor around,
+
+ - clicking to finish.
+
+![feature_rotation 2](https://cloud.githubusercontent.com/assets/319774/13571539/e778a1d0-e475-11e5-8533-b75103844fbb.gif)
+
+Vertices should be hidden when the rotating interaction is active (user pressed 'R').
+
+User should be able to cancel rotation by pressing "Esc" when the interaction is active.
+
+_Idea taken from iD editor_
 
 #### Specific cases
 
