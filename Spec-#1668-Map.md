@@ -1,3 +1,4 @@
+# Info Bar
 ## Features
 
 * [ ] Information bar like in Lux.
