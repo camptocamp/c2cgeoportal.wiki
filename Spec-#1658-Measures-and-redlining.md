@@ -165,6 +165,63 @@ See ``symbolizers`` for an example.
 
 ## Exit-criteria
 
+* Draw a point
+* Change his size
+* Change his color
+* Display coordinate
+* Close: should stay
+
+* Draw a line
+* Change his color
+* Change his stroke size
+* Display the length
+* Close: should stay
+
+* Draw a polygon
+* Change his color
+* Change his stroke size
+* Display the area
+* Close: should stay
+
+* Draw a circle
+* Change his color
+* Change his stroke size
+* Change his radius
+* Display the area
+* Close: should stay
+
+* Draw a rectangle
+* Change his color
+* Change his stroke size
+* Display the area
+* Close: should stay
+
+* Draw a label
+* Change his title
+* Change his color
+* Change his size
+* Close: should stay
+
+* Edit a point
+* be able to move
+
+* Edit a line
+* Be able to move and add points
+
+* Edit a polygon
+* Be able to move and add points
+
+* Edit a circle
+* Be able to move and resize
+
+* Edit a rectangle
+* Be able to move and resize
+
+* Be able to rotate the polygon, the line and the rectangle 
+
+* Be able to extort as a KML
+
+* Be able to remove one feature or all features.
 
 ## Documents
 
