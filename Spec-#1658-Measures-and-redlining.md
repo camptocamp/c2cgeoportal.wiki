@@ -1,6 +1,6 @@
 ## Features
 
-* [ ] Design drawing tool to merge the booth tools.
+* [ ] Design drawing tool to merge the both tools.
 * [ ] Measure coordinates, length, area and azimut.
 * [ ] Delete one or all the geometries.
 * [ ] Export KML (one or all).
