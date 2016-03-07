@@ -29,7 +29,7 @@
  - rectangle,
  - text.
 
-![page_main_layout 0](https://cloud.githubusercontent.com/assets/319774/13524817/d60691c0-e1fd-11e5-8704-cc55d3a19d8d.png)
+![page_main_layout 0 1](https://cloud.githubusercontent.com/assets/319774/13572271/afdf2786-e479-11e5-9673-5f40650876f5.png)
 
 Modification of the geometry can be done any time by selecting the feature (either by clicking on the map or by clicking on the element in the list).
 
@@ -101,6 +101,8 @@ After a selection of a feature, the user can rotate the feature with the followi
  - moving the cursor around,
 
  - clicking to finish.
+
+Help tip should be displayed at the bottom of the drawing tools panel when a feature is selected.
 
 ![feature_rotation 2](https://cloud.githubusercontent.com/assets/319774/13571539/e778a1d0-e475-11e5-8533-b75103844fbb.gif)
 
