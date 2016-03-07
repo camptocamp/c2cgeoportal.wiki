@@ -25,6 +25,36 @@
 
 ## Exit-criteria
 
+* Open the example
+
+* Should snap on the layer every time
+
+* Draw a point
+* Edit a point
+
+* Draw a line
+* Edit a line
+* Move a point
+* Add a point
+* Move the line
+* Rotate the line
+
+* Draw a polygon
+* Edit a polygon
+* Move a point
+* Add a point
+* Move the polygon
+* Rotate the polygon
+
+* Draw a circle (snapping ?)
+* Edit a circle
+* Move it (snapping ?)
+* Resize it (snapping ?)
+
+* Draw a rectangle
+* Edit a rectangle
+* move it
+* Rotate it
 
 ## Documents
 
