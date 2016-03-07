@@ -11,7 +11,7 @@
 * [ ] User option to defined on polygon: Stroke size and color.
 * [ ] User option to defined on rectangle: Stroke size and color.
 * [ ] User option to defined on label: Title, size and color.
-* [ ] Be able to move, resize and rotate the geometries.
+* [ ] Be able to move, resize (square and circles) and rotate the geometries.
 * [ ] For desktop and tablet (?)
 * [ ] Add tooltips to buttons with icons.
 
@@ -69,6 +69,38 @@ The popup cannot be moved by the user.
 The popup should remain as small as possible.
 
 Tooltip should be used as much as possible to tell the user what each (iconic) button means.
+
+### Geometry editing
+
+Cursor should be pointer when hovering a (non-selected) feature on the map.
+
+![screenshot from 2016-03-07 13 16 18](https://cloud.githubusercontent.com/assets/319774/13569214/f999eedc-e466-11e5-94cb-67d69dbe15c1.png)
+
+Once a feature is selected, the vertices are displayed. Vertices can me moved. New vertices can be added.
+
+![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569274/5c2ed95e-e467-11e5-919f-e0d9b25968d3.png)
+
+Once a feature is selected, it can be dragged around. Cursor should be "grab" when hovering the selected feature and grabbing while dragging.
+
+![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569237/21ca4fdc-e467-11e5-8c16-d5e5435bf9bd.png)
+
+![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569250/35ef2d02-e467-11e5-9709-24977a98dca2.png)
+
+#### Specific cases
+
+ - Circles:
+
+Circles can be resized. A point should appear when hovering the circle border. When dragging this point, the circle can be resized. (See Geoportail v3).
+
+The vertices (of the real polygon) should be hidden when the circle is selected. But "how user knows that the circle is selected?".
+
+![screenshot from 2016-03-07 13 37 07](https://cloud.githubusercontent.com/assets/319774/13569774/4d8be510-e46a-11e5-8292-73c5eb2afdc6.png)
+
+ - Rectangles:
+
+Vertices of each corner is displayed when feature is selected. Dragging any vertex resizes the rectangle.
+
+![screenshot from 2016-03-07 14 03 08](https://cloud.githubusercontent.com/assets/319774/13570223/5655a57a-e46d-11e5-8cc6-9f39e4947d7c.png)
 
 ## External Resources
 
