@@ -66,6 +66,12 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Prin
 
 ## Exit-criteria
 
+* Select some layer, do some redlining.
+* Open The print panel.
+* Fill the fields.
+* Rotate the map.
+* Do the print.
+* See it the result is complete.
 
 ## Documents
 
