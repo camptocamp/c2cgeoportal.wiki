@@ -8,10 +8,6 @@ In the "add" mode, there's no visual information telling that a theme as been ad
 
 See Questions section below.
 
-[WIP]
-
-
-
 ## External Resources
 
 
