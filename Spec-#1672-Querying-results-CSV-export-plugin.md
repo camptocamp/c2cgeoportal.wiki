@@ -14,12 +14,12 @@
 
 ## Configuration
 
-* csvSeparator: Specifies the separator character for the exported CSV docs. Default is ',' (comma).
-* csvIncludeHeader: Specifies if the header row has to be included in the CSV. Default is True.
-* csvQuote: Specifies the character to delimit strings in the exported CSV docs. Default is '"' (double quote).
-* csvExtension: The extension to use for the exported csv file. Default is 'csv'.
-* csvEncoding:  encoding to use for the exported csv file. Default is 'UTF-8'.
-* csvExportLikeCurrentGrid: If true, export only the visible columns and in
+* `csvSeparator`: Specifies the separator character for the exported CSV docs. Default is ',' (comma).
+* `csvIncludeHeader`: Specifies if the header row has to be included in the CSV. Default is True.
+* `csvQuote`: Specifies the character to delimit strings in the exported CSV docs. Default is '"' (double quote).
+* `csvExtension`: The extension to use for the exported csv file. Default is 'csv'.
+* `csvEncoding`:  encoding to use for the exported csv file. Default is 'UTF-8'.
+* `csvExportLikeCurrentGrid`: If true, export only the visible columns and in
   the same order as in the featureGrid. Default is false.
 
 ## Implementation Examples
