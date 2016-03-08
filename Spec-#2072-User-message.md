@@ -7,6 +7,8 @@ Can be used when:
 * save success in the editing.
 * query an unqueryable layer.
 * print failure.
+* map query without results.
+* all? errors.
 
 ## Layout
 
