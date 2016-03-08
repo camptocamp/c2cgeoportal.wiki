@@ -4,7 +4,11 @@
 
 ## Layout
 
-In the "add" mode, there's no visual information telling that a theme as been added.
+In the "add" mode, there's no visual information telling that a theme as been added. It should behave the same as the "standard" theme selector but without the "active" style.
+
+The tree should show a message talking about "groups" instead of themes.
+For example: "The groups 'group 1', 'group 2' as already been added".
+Note: the theme selector is not responsible of managing the messages.
 
 See Questions section below.
 
@@ -31,18 +35,3 @@ See Questions section below.
 * A message should be visible, and ... hidden after a moment.
 
 ## Documents
-
-## Questions
-
-**What should happen when clicking on a theme already added?**
-
-Problem: what does theme already added mean?
-See ![](http://i.imgur.com/gdMN5pz.gif)
-
-Answer: The tree should show a message talking about "groups" instead of themes.
-
-For example: "The groups 'group 1', 'group 2' as already been added".
-
-**Do we need to tell which themes have already been added?**
-
-Answer: No
