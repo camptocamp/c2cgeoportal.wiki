@@ -2,6 +2,12 @@
 
 * [ ] Having a way to display a user message
 
+Can be used when:
+* when a user is logged in.
+* save success in the editing.
+* query an unqueryable layer.
+* print failure.
+
 ## Layout
 
 
