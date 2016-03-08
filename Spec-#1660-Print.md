@@ -7,12 +7,15 @@
 
 ## Features
 
-* [ ] Based on Mapfish Print V3
-* [ ] Generate the form based on the capabilities (support types string, integer, double?, boolean)
-* [ ] Rotation
-* [ ] Desktop and tablet
-* [ ] Gets that's done for Luxembourg
-* [ ] The template combobox should be display only if there is more than one template (Same for all other combobox)
+* [ ] Based on Mapfish Print V3.
+* [ ] Generate the form based on the capabilities (support types string, integer, double?, boolean).
+* [ ] Rotation.
+* [ ] Desktop and tablet.
+* [ ] Gets that's done for Luxembourg.
+* [ ] The template combobox should be display only if there is more than one template (Same for all other combobox).
+* [ ] Convert the WMTS layers into WMS layer base on the `wmsUrl` and `wmsLayers` UI metadata.
+* [ ] Support the vector layers.
+* [ ] The template without a map should be hidden.
 
 ## Layout
 
