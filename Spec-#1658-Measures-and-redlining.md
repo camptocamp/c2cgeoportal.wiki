@@ -118,9 +118,9 @@ _Idea taken from iD editor_
 
 Circles can be resized. A point should appear when hovering the circle border. When dragging this point, the circle can be resized. (See Geoportail v3).
 
-The vertices (of the real polygon) should be hidden when the circle is selected. But "how user knows that the circle is selected?".
+![screenshot from 2016-03-08 10 19 24](https://cloud.githubusercontent.com/assets/319774/13597170/568cacf0-e517-11e5-98e2-d14385fd7641.png)
 
-![screenshot from 2016-03-07 13 37 07](https://cloud.githubusercontent.com/assets/319774/13569774/4d8be510-e46a-11e5-8292-73c5eb2afdc6.png)
+Nice-to-have: the vertices (of the real polygon) should be hidden when the circle is selected. Though we need to know that the circle is selected (halo?). To be taken into account in a future evolution.
 
  - Rectangles:
 
