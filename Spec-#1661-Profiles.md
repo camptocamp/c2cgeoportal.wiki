@@ -1,3 +1,11 @@
+## Questions
+
+ - Should the profile be integrated in the draw/measure tools?
+
+> [pgiraud] It's probably better to have a tool panel dedicated to profiles. 2 advantages:
+>  - Showing a profile is advanced feature. It's better to isolate it.
+>  - Customers with several profile tools will take them into account more easily.
+
 ## Features
 
 * [ ] Altimetry profiles - Implementation as in map.geoadmin (D3 graph)
@@ -67,10 +75,3 @@ Luxembourg Geoportail V3
 
 ## Documents
 
-## Questions
-
- - Should the profile be integrated in the draw/measure tools?
-
-> [pgiraud] It's probably better to have a tool panel dedicated to profiles. 2 advantages:
->  - Showing a profile is advanced feature. It's better to isolate it.
->  - Customers with several profile tools will take them into account more easily.
