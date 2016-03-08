@@ -8,6 +8,7 @@
 * [ ] Zoom on the selection.
 * [ ] Display witch layer isn't queryable.
 * [ ] Be able to sort on a column.
+* [ ] Double click on a feature to center on it.
 * [ ] To be defined...
 
 ## Layout
@@ -22,34 +23,30 @@
 
 ## Configuration
 
-globalSelection: If true, selection state are remembered across all result
+* `globalSelection`: If true, selection state are remembered across all result
 tabs when switching tab. Also the "select all", "select none" and "toggle" buttons act on all tabs
 and not only the active tab. This also enable global result in export pdf. Default is false.
 
-globalSelection: If true, selection state are remembered across all result
-tabs when switching tab. Also the "select all", "select none" and "toggle" buttons act on all tabs
-and not only the active tab. This also enable global result in export pdf. Default is false.
+* `autoSelectFirst`: If true, the first row of every result grid is automatically selected. Default is true.
 
-autoSelectFirst: If true, the first row of every result grid is automatically selected. Default is true.
+* `pointRecenterZoom`: Zoom level to use when recentering on point items (optional).
 
-pointRecenterZoom: Zoom level to use when recentering on point items (optional).
-
-maxFeatures: Maximum total number of features listed in all grids.
+* `maxFeatures`: Maximum total number of features listed in all grids.
 Default is 200. If this plugin is combined to plugins that provide a
 ``maxFeatures`` parameter, such as ``cgxp.plugins.QueryBuilder`` or
 ``cgxp.plugins.GetFeature``, this value will be superseded by the
 value of the provided ``maxFeatures`` parameter.
 
-showUnqueriedLayers: show or hide the unqueried layers in the tabpanel, default is true.
+* `showUnqueriedLayers`: show or hide the unqueried layers in the tabpanel, default is true.
 
-concatenateTabs: Merge each layer in one tab for each given array.
+* `concatenateTabs`: Merge each layer in one tab for each given array.
 All layers from one array must have only identical attributes.
-Exemple: concatenateTabs: {'tab_title': [layer1, ..., layerN]}
+Exemple: `concatenateTabs: {'tab_title': [layer1, ..., layerN]}`
 
-defaultStyle:  A style properties object to be used to show all features on the map (optional).
+* `defaultStyle`:  A style properties object to be used to show all features on the map (optional).
 Defaults to ``...``.
 
-highlightStyle: A style properties object to be used to show features
+* `highlightStyle`: A style properties object to be used to show features
 on the map when clicking on the rows in the grid (optional).
 Defaults to ``...``.
 
@@ -59,6 +56,16 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Feat
 https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?grid
 
 ## Exit-criteria
+
+* Select more than one layer in the layer tree.
+* Do a query on features of more than one layer.
+* The features should be display in deferent tabs.
+* In a tab we should have a table.
+* We should be able to sort on a column.
+* Select a line in the table.
+* The corresponding feature should be visible on the map.
+* Double click on  a feature.
+* The map should center on the feature.
 
 
 ## Documents
