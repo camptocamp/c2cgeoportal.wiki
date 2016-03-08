@@ -19,6 +19,31 @@
 
 ## Configuration
 
+[wip] The drawing/ editing tools should be configurable:
+```
+draw: {
+  point: {
+    
+  },
+  line: {
+
+  },
+  polygon: {
+    snaping: true
+  }
+}
+```
+```
+edit: {
+  line: {
+    rotate: false,
+    translate: true
+  },
+  polygon: {
+    rotate: true
+  }
+}
+```
 
 ## Implementation Examples
 
