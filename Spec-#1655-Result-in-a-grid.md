@@ -7,6 +7,7 @@
 * [ ] Synchronizer the selection with the map.
 * [ ] Zoom on the selection.
 * [ ] Display witch layer isn't queryable.
+* [ ] Display: the maximal number of results, the total number of results, the number of result in the current tab.
 * [ ] Be able to sort on a column.
 * [ ] Double click on a feature to center on it.
 * [ ] To be defined...
@@ -66,6 +67,8 @@ https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?grid
 * The corresponding feature should be visible on the map.
 * Double click on  a feature.
 * The map should center on the feature.
+* If using the Ctrl-drag on many features  we should have a message like:
+  maximal number of results (200) - number of results: 7454 - 136 results (in the current tab) 
 
 
 ## Documents
