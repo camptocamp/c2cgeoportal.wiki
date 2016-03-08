@@ -27,6 +27,10 @@
 
 ## Exit-criteria
 
+* Do a query.
+* Select some lines.
+* Export as CSV.
+* The selected lines should be exported.
 
 ## Documents
 
