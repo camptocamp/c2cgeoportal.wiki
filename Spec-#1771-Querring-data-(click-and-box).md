@@ -23,6 +23,10 @@
 
 ## Exit-criteria
 
+* Do a Ctrl drag.
+* All the feature in the box should be in the results.
+* If using with the grid we should have a message like:
+  maximal number of results (200) - number of results: 7454 - 136 results (in the current tab) 
 
 ## Documents
 
