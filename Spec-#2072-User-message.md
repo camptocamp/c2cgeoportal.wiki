@@ -9,6 +9,7 @@ Can be used when:
 * print failure.
 * map query without results.
 * all? errors.
+* display the discalmer.
 
 ## Layout
 
