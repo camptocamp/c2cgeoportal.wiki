@@ -41,6 +41,9 @@ edit: {
   },
   polygon: {
     rotate: true
+  },
+  circle: {
+    resize: true
   }
 }
 ```
