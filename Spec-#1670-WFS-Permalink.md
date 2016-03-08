@@ -21,7 +21,12 @@
 
 ## Configuration
 
-
+* `WFSTypes`: The types we should we able to query.
+* `WFSURL`: The WFS server URL.
+* `maxFeatures`: Maximum number of features returned.
+* `srsName`: Projection code.
+* `pointRecenterZoom`: Zoom level to use when result is a single point feature. If
+   not set the map is not zoomed to a specific zoom level. Optional.
 
 ## Implementation Examples
 
