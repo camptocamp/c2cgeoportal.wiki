@@ -10,8 +10,6 @@ The tree should show a message talking about "groups" instead of themes.
 For example: "The groups 'group 1', 'group 2' as already been added".
 Note: the theme selector is not responsible of managing the messages.
 
-See Questions section below.
-
 ## External Resources
 
 
