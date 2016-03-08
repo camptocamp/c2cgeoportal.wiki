@@ -30,7 +30,6 @@ Layer UI Metadata:
 * Deselect the layers
 * Select an other layer
 * no disclamer
-
 * Open like: https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?tree_group_layers_Transport=&baselayer_ref=blank
 * No disclamer
 * Select a layer
@@ -39,7 +38,6 @@ Layer UI Metadata:
 * Deselect the layer
 * Select an other layer
 * no disclamer
-
 * Open like: https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?tree_group_layers_Transport=&baselayer_ref=blank
 * No disclamer
 * Select a base layer layer
