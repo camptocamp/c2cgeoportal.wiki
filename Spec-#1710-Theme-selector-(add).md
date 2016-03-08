@@ -17,7 +17,7 @@ Note: the theme selector is not responsible of managing the messages.
 
 
 ## Configuration
-
+ * `gmf-layertree-flush-mode`: Enable the flush mode. Default is true, if false enable the add mode
 
 ## Implementation Examples
 
