@@ -17,6 +17,7 @@
 
 ## Implementation Examples
 
+See http://getbootstrap.com/javascript/#modals-options: the modal component can take a `remote` (href) option 
 
 ## Exit-criteria
 
