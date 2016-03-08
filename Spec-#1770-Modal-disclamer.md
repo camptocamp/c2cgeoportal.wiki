@@ -1,6 +1,6 @@
 ## Features
 
-* [ ] Display a modal disclamer when a Theme is selected
+Same as disclamer but in a modal window
 
 ## Layout
 
@@ -14,13 +14,15 @@
 ## Configuration
 
 Theme UI Metadata:
-* disclamer: The text to display
+* `disclamer`: The text to display
 
 ## Implementation Examples
 
+https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/ModalDisclaimer.js
 
 ## Exit-criteria
 
+Same as disclamer but in a modal window
 
 ## Documents
 
