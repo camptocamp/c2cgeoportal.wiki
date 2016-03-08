@@ -1,14 +1,18 @@
 ## Question
 
 * [ ] Queue like in CGXP? Or one job like in Luxembourg?
+    => one job like in Luxembourg.
+
+* [ ] Should we be able to change the DPI ?
 
 ## Features
 
 * [ ] Based on Mapfish Print V3
-* [ ] Generate the form based on the capabilities
+* [ ] Generate the form based on the capabilities (support types string, integer, double?, boolean)
 * [ ] Rotation
 * [ ] Desktop and tablet
 * [ ] Gets that's done for Luxembourg
+* [ ] The template combobox should be display only if there is more than one template (Same for all other combobox)
 
 ## Layout
 
