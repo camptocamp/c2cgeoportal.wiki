@@ -20,6 +20,10 @@
 
 ## Exit-criteria
 
+* Select the layer OSM/OSM function/osm_open
+* Do a query on it
+* Click open
+* The window should open (the content dependencies don't work)
 
 ## Documents
 
