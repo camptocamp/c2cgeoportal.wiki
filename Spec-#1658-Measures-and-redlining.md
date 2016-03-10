@@ -87,6 +87,10 @@ Cursor should be pointer when hovering a (non-selected) feature on the map.
 
 ![screenshot from 2016-03-07 13 16 18](https://cloud.githubusercontent.com/assets/319774/13569214/f999eedc-e466-11e5-94cb-67d69dbe15c1.png)
 
+Once the feature is selected, a contextual menu with actions appears.
+
+![page_feature_actions_menu 5](https://cloud.githubusercontent.com/assets/319774/13670123/397a9912-e6c8-11e5-9c9f-1547a5ea10d2.png)
+
 #### Modify vertices
 
 Once a feature is selected, the vertices are displayed. Vertices can me moved. New vertices can be added.
@@ -103,23 +107,11 @@ Once a feature is selected, it can be dragged around. Cursor should be "grab" wh
 
 #### Rotate
 
-After a selection of a feature, the user can rotate the feature with the following actions:
+After a selection of a feature, the user can rotate the feature by clicking on the "rotate" button in the contextual menu. Once the rotation active, the menu disappears, the feature rotates when mouse is moved. User can click to stop rotation.
 
- - pressing "R",
-
- - moving the cursor around,
-
- - clicking to finish.
-
-Help tip should be displayed at the bottom of the drawing tools panel when a feature is selected.
-
-![feature_rotation 2](https://cloud.githubusercontent.com/assets/319774/13571539/e778a1d0-e475-11e5-8533-b75103844fbb.gif)
-
-Vertices should be hidden when the rotating interaction is active (user pressed 'R').
+Vertices should be hidden when the rotating interaction is active.
 
 User should be able to cancel rotation by pressing "Esc" when the interaction is active.
-
-_Idea taken from iD editor_
 
 #### Specific cases
 
