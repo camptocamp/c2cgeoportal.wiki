@@ -8,7 +8,7 @@
 Let's keep it silly simple for now.
 A simple button with a customizable image and a dropdown with the list of available background layers.
 
-![screenshot from 2016-02-09 09 08 35](https://cloud.githubusercontent.com/assets/319774/12910710/28120796-cf0d-11e5-9da1-29558e605383.png)
+![screenshot from 2016-03-10 16 11 06](https://cloud.githubusercontent.com/assets/319774/13673751/cbcb763a-e6da-11e5-86c4-fcd90b55c848.png)
 
 ## External Resources
 
