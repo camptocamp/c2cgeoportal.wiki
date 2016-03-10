@@ -31,7 +31,8 @@
 
 ![page_main_layout 0 1](https://cloud.githubusercontent.com/assets/319774/13572271/afdf2786-e479-11e5-9673-5f40650876f5.png)
 
-Modification of the geometry can be done any time by selecting the feature (either by clicking on the map or by clicking on the element in the list). Selection of features should prevent any query on the map (to be approved after user testing).
+Modification of the geometry can be done any time by selecting the feature (either by clicking on the map or by clicking on the element in the list). Selection of features should only be possible when the drawing panel is open (see geoadmin or gmf1.6).
+Selection of features should prevent any query on the map. Query should not be possible when drawing is open.
 
 ### Measure while drawing
 
@@ -46,29 +47,37 @@ A help message tooltip is displayed.
 
 ![](http://i.imgur.com/ayhiBau.png)
 
-### Popup for attributes and style editing
+### Attributes and style editing
 
-![page_page_1 1 2](https://cloud.githubusercontent.com/assets/319774/13524820/d731ae9a-e1fd-11e5-9f87-c9a382d12ba4.png)
+Drawing panel shows the attributes (label for now) and style editor when a feature is selected or when a new feature is drawn (tools and list are replaced).
 
-A default title is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...)
+![page_feature_selected 1](https://cloud.githubusercontent.com/assets/319774/13669173/d2f673ba-e6c1-11e5-8578-0a7835cb107e.png)
 
-The measure(s) value is (are) displayed in the popup.
+A default label is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...).
 
-Exports to KML (or GPX) of the currently selected feature can be done via a dropdown menu within the vertical ellipsis button.
+The label is editable in place (ie. text turns into text input on click).
+
+The measure(s) value is (are) displayed in the panel.
+
+Exports to KML (or GPX) of the currently selected feature can be done via the export button (with dropdown menu if there are several formats available).
+
+Feature can be removed using the "delete" button.
 
 Styles are applied to feature on the map on-the-fly (ie. when changes are made by user in the form).
+
+Feature can be deselected by click-out on the map.
 
 [_Link to moqups project._](https://app.moqups.com/camptocamp/ZIt6XluK32)
 
 #### Additional notes
 
-Once the popup is closed (using the cross button), the feature keeps being selected. This can help geometry editing. (See google mymaps)
-
-The popup cannot be moved by the user.
-
-The popup should remain as small as possible.
-
 Tooltip should be used as much as possible to tell the user what each (iconic) button means.
+
+### Style editing
+
+The style editor adapts to type of geometry.
+
+![page_style_editing 2](https://cloud.githubusercontent.com/assets/319774/13669467/0423e13c-e6c4-11e5-96ec-ff8965326578.png)
 
 ### Geometry editing
 
