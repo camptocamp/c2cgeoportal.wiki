@@ -10,6 +10,8 @@ A simple button with a customizable image and a dropdown with the list of availa
 
 ![screenshot from 2016-03-10 16 11 06](https://cloud.githubusercontent.com/assets/319774/13673751/cbcb763a-e6da-11e5-86c4-fcd90b55c848.png)
 
+Demo: https://pgiraud.github.io/ngeo/desktop_background/examples/contribs/gmf/apps/desktop/
+
 ## External Resources
 
 The `themeservice::getBgLayers` should be used.
