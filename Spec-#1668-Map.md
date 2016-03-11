@@ -22,14 +22,16 @@
 
 ## Layout
 
+https://pgiraud.github.io/ngeo/design_map_info/examples/contribs/gmf/apps/desktop/
+Code: https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_map_info?expand=1
+
 Elements in the bar should be static (stay in place) as much as possible (for example update of coordinates should not change the position of other elements). It's weird to see elements moving while hovering the map.
 It's important to use a monospace font for mouse position display.
 
-WIP
+![screenshot from 2016-03-11 17 31 48](https://cloud.githubusercontent.com/assets/319774/13708489/28c9be62-e7af-11e5-9048-42bfc38a9318.png)
 
-![screenshot from 2016-03-03 16 13 43](https://cloud.githubusercontent.com/assets/319774/13498607/fcefa69e-e15a-11e5-8cd3-db8a6d623d7d.png)
 
-https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_map_info?expand=1
+![screenshot from 2016-03-11 17 32 53](https://cloud.githubusercontent.com/assets/319774/13708521/4f23c3fa-e7af-11e5-83d3-c98975bf51d0.png)
 
 
 ## External Resources
