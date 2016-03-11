@@ -19,10 +19,19 @@
 
 ## Layout
 
-![screenshot from 2016-02-25 15 28 33](https://cloud.githubusercontent.com/assets/319774/13322688/df81d99a-dbd5-11e5-8a8c-72d201557af2.png)
-![screenshot from 2016-02-25 15 35 25](https://cloud.githubusercontent.com/assets/319774/13322621/92d45f50-dbd5-11e5-8102-6c40e464d9e2.png)
+![screenshot from 2016-03-11 14 29 13](https://cloud.githubusercontent.com/assets/319774/13703349/ae0f40c0-e795-11e5-9042-42c21763d661.png)
+![screenshot from 2016-03-11 14 28 16](https://cloud.githubusercontent.com/assets/319774/13703346/ac85cfc6-e795-11e5-92d8-3490a3c29b2f.png)
 
+Demo: https://pgiraud.github.io/ngeo/print_layout/examples/contribs/gmf/apps/desktop
 Prototype: https://github.com/camptocamp/ngeo/compare/master...pgiraud:print_layout?expand=1
+
+### Additional notes
+
+The rotation will be possible either using the slider or by using a rotate interaction on the map (Alt-Shift-Drag). A help tooltip is displayed when hovering the rotation slider.
+
+![screenshot from 2016-03-11 14 23 39](https://cloud.githubusercontent.com/assets/319774/13703527/0c1d7442-e797-11e5-96ae-423d4ffba40d.png)
+
+Rotation of the map is expected to be reset to zero and interaction deactivated when the print panel is closed.
 
 ## External Resources
 
