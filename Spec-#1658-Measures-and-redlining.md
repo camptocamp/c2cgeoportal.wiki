@@ -29,7 +29,7 @@
  - rectangle,
  - text.
 
-![page_main_layout 0 1](https://cloud.githubusercontent.com/assets/319774/13572271/afdf2786-e479-11e5-9673-5f40650876f5.png)
+![page_main_layout 0 1](https://cloud.githubusercontent.com/assets/319774/13703650/cba0bcd4-e797-11e5-9fe8-0aa01da70397.png)
 
 Modification of the geometry can be done any time by selecting the feature (either by clicking on the map or by clicking on the element in the list). Selection of features should only be possible when the drawing panel is open (see geoadmin or gmf1.6).
 Selection of features should prevent any query on the map. Query should not be possible when drawing is open.
