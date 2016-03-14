@@ -24,11 +24,17 @@ Prototype: https://github.com/camptocamp/ngeo/compare/master...pgiraud:print_lay
 
 ### Additional notes
 
+#### Rotation
 The rotation will be possible either using the slider or by using a rotate interaction on the map (Alt-Shift-Drag). A help tooltip is displayed when hovering the rotation slider.
 
 ![screenshot from 2016-03-11 14 23 39](https://cloud.githubusercontent.com/assets/319774/13703527/0c1d7442-e797-11e5-96ae-423d4ffba40d.png)
 
 Rotation of the map is expected to be reset to zero and interaction deactivated when the print panel is closed.
+
+#### Form fields
+
+Since the configuration of fields can defer from one format to an other, the UI may change if the user changes the format. Comment field only for landscape for example.
+In this case, values already set for fields that are available in both formats should be kept. Values for fields that don't appear in the second format are lost. And user will have to retype in case the format is set back to first value.
 
 ## External Resources
 
