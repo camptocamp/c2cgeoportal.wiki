@@ -23,6 +23,10 @@ It's important to use a monospace font for mouse position display.
 
 ![screenshot from 2016-03-11 17 32 53](https://cloud.githubusercontent.com/assets/319774/13708521/4f23c3fa-e7af-11e5-83d3-c98975bf51d0.png)
 
+Optional elevation could be displayed like in the image below.
+
+![screenshot from 2016-03-14 17 22 11](https://cloud.githubusercontent.com/assets/319774/13751221/6ce6cb06-ea09-11e5-81f2-d1caef05f70b.png)
+
 
 ## External Resources
 
