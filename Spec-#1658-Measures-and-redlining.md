@@ -17,8 +17,6 @@
 
 ## Layout
 
-[WIP]
-
 ### General layout
 
 6 tools available:
