@@ -22,13 +22,12 @@ Can be used when:
 We can get inspiration from the notify service of geoportail v3.
 https://github.com/Geoportail-Luxembourg/geoportailv3/blob/master/geoportailv3/static/js/notifyservice.js
 
-All kind of alerts should be supported (ie. http://getbootstrap.com/components/#alerts)
-
 ## Architecture
 
 
 ## Configuration
 
+All kind of alerts should be supported (ie. http://getbootstrap.com/components/#alerts). The notify service should be able to be called with the type of alert.
 
 ## Implementation Examples
 
