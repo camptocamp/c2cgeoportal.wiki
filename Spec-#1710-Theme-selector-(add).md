@@ -14,11 +14,13 @@ Note: the theme selector is not responsible of managing the messages.
 
 
 ## Architecture
+Creation d'un nouveau service qui gère les groupes de couche. Ce service est configuré pour fonctionner un mode add ou flush.
 
+Fonctions:
+ - `setTheme(groups)`: ajoute ou remplace les groupes.
+ - `addGroup(group)`: ajoute un group dans la liste existante (utilisé par le add_group du search)
 
 ## Configuration
- * `gmf-layertree-flush-mode`: Enable the flush mode. Default is true, if false enable the add mode
-
 ## Implementation Examples
 http://geoportail-demo.epfl.ch/
 login: pierre.giraud@camptocamp.com / FP1234
