@@ -1,8 +1,5 @@
 ## Question
 
-* [ ] Queue like in CGXP? Or one job like in Luxembourg?
-    => one job like in Luxembourg.
-
 * [ ] Should we be able to change the DPI ?
 
 ## Features
