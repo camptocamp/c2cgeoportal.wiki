@@ -97,6 +97,22 @@ Once a feature is selected, the vertices are displayed. Vertices can me moved. N
 
 ![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569274/5c2ed95e-e467-11e5-919f-e0d9b25968d3.png)
 
+##### Specific cases
+
+ - Circles:
+
+Circles can be resized. A point should appear when hovering the circle border. When dragging this point, the circle can be resized. (See Geoportail v3).
+
+![screenshot from 2016-03-08 10 19 24](https://cloud.githubusercontent.com/assets/319774/13597170/568cacf0-e517-11e5-98e2-d14385fd7641.png)
+
+Nice-to-have: the vertices (of the real polygon) should be hidden when the circle is selected. Though we need to know that the circle is selected (halo?). To be taken into account in a future evolution.
+
+ - Rectangles:
+
+Vertices of each corner is displayed when feature is selected. Dragging any vertex resizes the rectangle.
+
+![screenshot from 2016-03-07 14 03 08](https://cloud.githubusercontent.com/assets/319774/13570223/5655a57a-e46d-11e5-8cc6-9f39e4947d7c.png)
+
 #### Move
 
 After a selection of a feature, the user can rotate the feature by clicking on the "move" button in the contextual menu. Once the move interaction is active, the menu disappears, a move control appears at the mid point of the geometry. User can drag the control to move the feature.
@@ -125,28 +141,13 @@ After the rotation interaction is deactivated, the feature is again selected for
 ![polygon_rotate](https://cloud.githubusercontent.com/assets/319774/13742668/77d9bde2-e9dd-11e5-86c0-8d8b96d295ec.png)
 ![line_rotate](https://cloud.githubusercontent.com/assets/319774/13742676/8388c994-e9dd-11e5-993a-8f2808fdba6e.png)
 
-#### Specific cases
-
- - Circles:
-
-Circles can be resized. A point should appear when hovering the circle border. When dragging this point, the circle can be resized. (See Geoportail v3).
-
-![screenshot from 2016-03-08 10 19 24](https://cloud.githubusercontent.com/assets/319774/13597170/568cacf0-e517-11e5-98e2-d14385fd7641.png)
-
-Nice-to-have: the vertices (of the real polygon) should be hidden when the circle is selected. Though we need to know that the circle is selected (halo?). To be taken into account in a future evolution.
-
- - Rectangles:
-
-Vertices of each corner is displayed when feature is selected. Dragging any vertex resizes the rectangle.
-
-![screenshot from 2016-03-07 14 03 08](https://cloud.githubusercontent.com/assets/319774/13570223/5655a57a-e46d-11e5-8cc6-9f39e4947d7c.png)
-
 ## External Resources
 
 Inspiration and code should be taken from GeoportailV3. See https://github.com/Geoportail-Luxembourg/geoportailv3/tree/master/geoportailv3/static/js/draw
 
 
 Move control (draggable button) should be placed at the flat mid point. See https://github.com/Geoportail-Luxembourg/geoportailv3/blob/bd1ebc56156a047cc0eaebd63ec92b6d326cba5e/geoportailv3/static/js/draw/featurepopupservice.js#L225.
+
 
 ## Architecture
 
