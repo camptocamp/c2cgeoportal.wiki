@@ -8,7 +8,7 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
  * [x] Visible par défaut
  * [x] Grisé quand pas visible
  * [x] Zoom sur visibilité
- * [x] Ouverture / fermeture des groupes
+ * [ ] Ouverture / fermeture des groupes
  * [ ] Définir Ouverture par défaut [SBN]
  * [x] Icon de la couche
  * [x] Affichage de la legende
