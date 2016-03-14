@@ -21,7 +21,7 @@
 
 ### General layout
 
-5 tools available:
+6 tools available:
  - point,
  - line,
  - polygon,
