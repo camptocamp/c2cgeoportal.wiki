@@ -115,31 +115,27 @@ Vertices of each corner is displayed when feature is selected. Dragging any vert
 
 #### Move
 
-After a selection of a feature, the user can rotate the feature by clicking on the "move" button in the contextual menu. Once the move interaction is active, the menu disappears, a move control appears at the mid point of the geometry. User can drag the control to move the feature.
+After a selection of a feature, the user can move the feature by clicking on the "move" button in the contextual menu. Once the move interaction is active, the menu disappears, an icon appears at the mid point of the geometry (telling the user that the interaction is active). User can click-drag the feature to move it.
 
-Vertices should be hidden when the move interaction is active.
+Vertices should stay visible when the move interaction is active.
 
-User should be able to cancel move by pressing "Esc" when the interaction is active or by clicking somewhere else than the move control.
+User should be able to cancel move by pressing "Esc" when the interaction is active or by clicking ou the feature.
 Move interaction is deactivated once the control is finished dragging.
 
-After the move interaction is deactivated, the feature is again selected for modification.
-
-![polygon_move](https://cloud.githubusercontent.com/assets/319774/13742699/9e02d648-e9dd-11e5-95eb-2ee24eff4e6e.png)
-![line_move](https://cloud.githubusercontent.com/assets/319774/13742701/9f856ba2-e9dd-11e5-9b8d-f0d2ef90ec73.png)
+![line_move](https://cloud.githubusercontent.com/assets/319774/13749907/a105cfaa-ea03-11e5-9580-d7ff7d281799.png)
+![polygon_move](https://cloud.githubusercontent.com/assets/319774/13749912/a4b15bec-ea03-11e5-8a11-0af7fcfab5a4.png)
 
 #### Rotate
 
-After a selection of a feature, the user can rotate the feature by clicking on the "rotate" button in the contextual menu. Once the rotation active, the menu disappears, a rotate control appears at the last vertex of the geometry. User can drag the control to rotate the feature.
+After a selection of a feature, the user can rotate the feature by clicking on the "rotate" button in the contextual menu. Once the rotate interaction is active, the menu disappears, an icon appears at the mid point of the geometry (telling the user that the interaction is active). User can click-drag anywhere on the feature to rotate it.
 
-Vertices should be hidden when the rotating interaction is active.
+Vertices should stay visible when the rotating interaction is active.
 
 User should be able to cancel rotation by pressing "Esc" when the interaction is active or by clicking somewhere else than the rotate control.
 Rotation interaction is deactivated once the control is finished dragging.
 
-After the rotation interaction is deactivated, the feature is again selected for modification.
-
-![polygon_rotate](https://cloud.githubusercontent.com/assets/319774/13742668/77d9bde2-e9dd-11e5-86c0-8d8b96d295ec.png)
-![line_rotate](https://cloud.githubusercontent.com/assets/319774/13742676/8388c994-e9dd-11e5-993a-8f2808fdba6e.png)
+![line_rotate](https://cloud.githubusercontent.com/assets/319774/13749909/a21db5c4-ea03-11e5-95aa-7616a2b64b1e.png)
+![polygon_rotate](https://cloud.githubusercontent.com/assets/319774/13749915/a6582868-ea03-11e5-8e52-4978ca626c72.png)
 
 ## External Resources
 
