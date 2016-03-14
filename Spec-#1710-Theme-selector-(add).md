@@ -19,6 +19,10 @@ Creation d'un nouveau service qui gère les groupes de couche. Ce service est co
 Fonctions:
  - `setTheme(groups)`: ajoute ou remplace les groupes.
  - `addGroup(group)`: ajoute un group dans la liste existante (utilisé par le add_group du search)
+ - `getGroups()`: ?
+
+Ce service est utilisé par le layertree, le search, le permalink.
+Il remplace l'utilisation de la variable `mainCtrl.theme` (a valider)
 
 ## Configuration
 ## Implementation Examples
