@@ -99,19 +99,31 @@ Once a feature is selected, the vertices are displayed. Vertices can me moved. N
 
 #### Move
 
-Once a feature is selected, it can be dragged around. Cursor should be "grab" when hovering the selected feature and grabbing while dragging.
+After a selection of a feature, the user can rotate the feature by clicking on the "move" button in the contextual menu. Once the move interaction is active, the menu disappears, a move control appears at the mid point of the geometry. User can drag the control to move the feature.
 
-![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569237/21ca4fdc-e467-11e5-8c16-d5e5435bf9bd.png)
+Vertices should be hidden when the move interaction is active.
 
-![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569250/35ef2d02-e467-11e5-9709-24977a98dca2.png)
+User should be able to cancel rotation by pressing "Esc" when the interaction is active or by clicking somewhere else than the move control.
+Move interaction is deactivated once the control is finished dragging.
+
+After the move interaction is deactivated, the feature is again selected for modification.
+
+![polygon_move](https://cloud.githubusercontent.com/assets/319774/13742699/9e02d648-e9dd-11e5-95eb-2ee24eff4e6e.png)
+![line_move](https://cloud.githubusercontent.com/assets/319774/13742701/9f856ba2-e9dd-11e5-9b8d-f0d2ef90ec73.png)
 
 #### Rotate
 
-After a selection of a feature, the user can rotate the feature by clicking on the "rotate" button in the contextual menu. Once the rotation active, the menu disappears, the feature rotates when mouse is moved. User can click to stop rotation.
+After a selection of a feature, the user can rotate the feature by clicking on the "rotate" button in the contextual menu. Once the rotation active, the menu disappears, a rotate control appears at the last vertex of the geometry. User can drag the control to rotate the feature.
 
 Vertices should be hidden when the rotating interaction is active.
 
-User should be able to cancel rotation by pressing "Esc" when the interaction is active.
+User should be able to cancel rotation by pressing "Esc" when the interaction is active or by clicking somewhere else than the rotate control.
+Rotation interaction is deactivated once the control is finished dragging.
+
+After the rotation interaction is deactivated, the feature is again selected for modification.
+
+![polygon_rotate](https://cloud.githubusercontent.com/assets/319774/13742668/77d9bde2-e9dd-11e5-86c0-8d8b96d295ec.png)
+![line_rotate](https://cloud.githubusercontent.com/assets/319774/13742676/8388c994-e9dd-11e5-993a-8f2808fdba6e.png)
 
 #### Specific cases
 
@@ -132,6 +144,9 @@ Vertices of each corner is displayed when feature is selected. Dragging any vert
 ## External Resources
 
 Inspiration and code should be taken from GeoportailV3. See https://github.com/Geoportail-Luxembourg/geoportailv3/tree/master/geoportailv3/static/js/draw
+
+
+Move control (draggable button) should be placed at the flat mid point. See https://github.com/Geoportail-Luxembourg/geoportailv3/blob/bd1ebc56156a047cc0eaebd63ec92b6d326cba5e/geoportailv3/static/js/draw/featurepopupservice.js#L225.
 
 ## Architecture
 
