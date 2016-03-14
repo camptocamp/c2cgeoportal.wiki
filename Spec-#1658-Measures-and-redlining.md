@@ -119,7 +119,7 @@ After a selection of a feature, the user can rotate the feature by clicking on t
 
 Vertices should be hidden when the move interaction is active.
 
-User should be able to cancel rotation by pressing "Esc" when the interaction is active or by clicking somewhere else than the move control.
+User should be able to cancel move by pressing "Esc" when the interaction is active or by clicking somewhere else than the move control.
 Move interaction is deactivated once the control is finished dragging.
 
 After the move interaction is deactivated, the feature is again selected for modification.
