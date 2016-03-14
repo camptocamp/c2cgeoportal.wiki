@@ -1,15 +1,15 @@
 ## Features
 
-* [ ] Having a way to display a user message
+* [ ] Having a way to display a user notification message
 
 Can be used when:
-* when a user is logged in.
-* save success in the editing.
-* query an unqueryable layer.
-* print failure.
-* map query without results.
+* display the disclaimer.
+* query an unqueryable layer (no queryable layer?).
 * all? errors.
-* display the discalmer.
+* ~~when a user is logged in~~ -> should be managed in the login panel
+* ~~print failure~~ -> should be managed in the print panel
+* ~~map query without results~~ -> should be managed in the results component (window or grid).
+* ~~save success in the editing~~ -> should be managed in the dedicated panel.
 
 ## Layout
 
