@@ -25,9 +25,6 @@ Ce service est utilisé par le layertree, le search, le permalink.
 Il remplace l'utilisation de la variable `mainCtrl.theme` (a valider)
 
 ## Configuration
-## Implementation Examples
-http://geoportail-demo.epfl.ch/
-login: pierre.giraud@camptocamp.com / FP1234
 
 ## Exit-criteria
 
