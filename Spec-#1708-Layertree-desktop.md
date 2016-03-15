@@ -32,7 +32,7 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
 
 ## Architecture
 
-We probably needs components like:
+We probably need components like:
 * https://github.com/angular-ui/ui-date
 * https://github.com/angular-ui/ui-slider
 
