@@ -145,6 +145,52 @@ Move control (draggable button) should be placed at the flat mid point. See http
 
 ## Architecture
 
+Many services and directives are needed to implement this feature.
+Most part of the work should be shared in `ngeo`.
+
+### Service for the datas (drawn features).
+As many other features in `ngeo` and `gmf`, we need a structure to store and share datas, here the **features**. We can have in a `value` an array of features, that gonna be 
+* feed when drawing 
+* changed on action (delete, edit)
+* read from the list. 
+
+As it might be a bit more complex than just an array, we could have a `service`, initiazed with some options, that contains the drawn features and several methods to interact with them (add, remove, export, import etc...).
+This has to be in ngeo.
+
+### Create feature directive
+
+I would like to have a directive that handles the drawing of a feature, with a type as argument.
+For ligne and polygon, we need to use measure interactions instead of drawing interactions.
+All of these interactions are bound in a `ngeoBtnGroup`.
+
+### Styling
+
+* A directive that display a style form for a given feature (on init or on editing).
+* A structure is defined to match the styling form.
+* The style is stored in the feature, but not as a real style (because it's gonna mess the editing style). So either we save an `ol.style.Style` in a property of the feature (not with `setStyle` but `set('style_')`), or we save all form model values in the layer properties (`feature.set('color'); feature.set('width')` ...).
+
+### Editing
+
+Use a select and modify interaction. We need to create a new [modify interaction for the circle](https://github.com/Geoportail-Luxembourg/geoportailv3/blob/master/geoportailv3/static/js/draw/modifycircleinteraction.js).
+
+The styleFn of the select should change the inner feature style (add point on vertex and make it more opaque).
+
+The contextual menu on feature click: probably a directivement for that, maybe we can handle that with simple overlays ?
+
+### Features List
+
+Directly mapped on the angular value/service used for the drawn features. Provides some interaction (hover, click) that will share the context action menu.
+
+### Draw directive
+
+This might be in `gmf`, but i would like that all components of this directive are in `ngeo`. So we might need also a service in `ngeo` that handles most of the actions needed by this directive.
+
+This directive manages the whole picture of drawing, the template, how other directives are displayed etc..
+
+Hopefully, using external angular values for drawn features will avoid to have mendatory objects stored in the controller of this directive, because the directive is specific `gmf` and we want all components of the drawing can work together in an independant way: try to externalize everything you can.
+
+Further analyses will come on monday.
+
 ## Configuration
 
 minAzimuth: The minimum azimuth value, e.g. -180, default is 0.
