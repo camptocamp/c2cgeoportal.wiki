@@ -16,13 +16,20 @@
 
 ## Layout
 
-![screenshot from 2016-03-11 14 29 13](https://cloud.githubusercontent.com/assets/319774/13703349/ae0f40c0-e795-11e5-9042-42c21763d661.png)
-![screenshot from 2016-03-11 14 28 16](https://cloud.githubusercontent.com/assets/319774/13703346/ac85cfc6-e795-11e5-92d8-3490a3c29b2f.png)
+![screenshot from 2016-03-18 15 05 14](https://cloud.githubusercontent.com/assets/319774/13880078/e551299c-ed1a-11e5-8997-59e7ac9fa077.png)
 
 Demo: https://pgiraud.github.io/ngeo/print_layout/examples/contribs/gmf/apps/desktop
 Prototype: https://github.com/camptocamp/ngeo/compare/master...pgiraud:print_layout?expand=1
 
 ### Additional notes
+
+#### Autoscale
+
+The scale adapts automatically to map zoom when the print panel is open.
+
+Conversely the map zoom adapts to scale when the value is changed in the form.
+
+In other words, print mask should always automatically fit the current view.
 
 #### Rotation
 The rotation will be possible either using the slider or by using a rotate interaction on the map (Alt-Shift-Drag). A help tooltip is displayed when hovering the rotation slider.
