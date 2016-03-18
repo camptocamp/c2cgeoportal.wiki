@@ -71,7 +71,7 @@ Feature can be removed using the "delete" button.
 
 Styles are applied to feature on the map on-the-fly (ie. when changes are made by user in the form).
 
-Feature can be deselected by click-out on the map.
+Feature can be deselected by click-out on the map. The list is shown again.
 
 [_Link to moqups project._](https://app.moqups.com/camptocamp/ZIt6XluK32)
 
