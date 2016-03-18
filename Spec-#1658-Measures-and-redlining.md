@@ -290,3 +290,13 @@ See ``symbolizers`` for an example.
 
 
 ## Pending questions
+
+ * **Rotate**: Would it make more sense to display an icon on the top-right corner of the extent of the feature we want to rotate and, when dragged, the position follows the position of the cursor?  It would make lines easier to rotate, in my opinion  -- @adube
+
+ * **Move**: It's not specified in the spec, but I think it would be nice if one could Move a feature by either dragging the icon or the feature itself.  -- @adube
+
+ * **Mobile?**: Is this only for Desktop or for Mobile as well? -- @adube
+
+ * **Data Service**: Would it make sense to use an `ol.Collection` to store the `ol.Feature` objects?  It already features every events we need to manage added/removed elements. -- @adube
+
+ * **Styling**: I think we could directly use the `ol.style.Style` of the feature, if only the opacity of it isn't synced. An opened discussion would be welcome. -- @adube
