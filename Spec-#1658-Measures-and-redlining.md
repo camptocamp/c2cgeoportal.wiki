@@ -45,11 +45,19 @@ A help message tooltip is displayed.
 
 ![](http://i.imgur.com/ayhiBau.png)
 
+### Geometry editing
+
+Vertices can be moved (drag).
+
+New vertices can be added by simply moving the cursor close to a segment and then drag the vertex which appears.
+
+Vertices can be deleted by a simple click without drag. (default OL3 behavior).
+
 ### Attributes and style editing
 
 Drawing panel shows the attributes (label for now) and style editor when a feature is selected or when a new feature is drawn (tools and list are replaced).
 
-![page_feature_selected 1](https://cloud.githubusercontent.com/assets/319774/13669173/d2f673ba-e6c1-11e5-8578-0a7835cb107e.png)
+![page_draw_-_feature_selected 1](https://cloud.githubusercontent.com/assets/319774/13872972/82e75f8c-ecee-11e5-81e5-b72dfc2da22b.png)
 
 A default label is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...).
 
@@ -75,7 +83,7 @@ Tooltip should be used as much as possible to tell the user what each (iconic) b
 
 The style editor adapts to type of geometry.
 
-![page_style_editing 2](https://cloud.githubusercontent.com/assets/319774/13669467/0423e13c-e6c4-11e5-96ec-ff8965326578.png)
+![page_draw_-_style_editing 2](https://cloud.githubusercontent.com/assets/319774/13872953/65255490-ecee-11e5-82ba-da081058a361.png)
 
 ### Geometry editing
 
