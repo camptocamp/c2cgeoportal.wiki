@@ -6,9 +6,9 @@
 ## Layout
 
 Let's keep it silly simple for now.
-A simple button with a customizable image and a dropdown with the list of available background layers.
+A simple button with a customizable image and a dropdown with the list of available background layers (with thumbnails).
 
-![screenshot from 2016-03-10 16 11 06](https://cloud.githubusercontent.com/assets/319774/13673751/cbcb763a-e6da-11e5-86c4-fcd90b55c848.png)
+![screenshot from 2016-03-18 13 55 31](https://cloud.githubusercontent.com/assets/319774/13878371/2237f00c-ed11-11e5-974e-0262386fb28e.png)
 
 Demo: https://pgiraud.github.io/ngeo/desktop_background/examples/contribs/gmf/apps/desktop/
 
