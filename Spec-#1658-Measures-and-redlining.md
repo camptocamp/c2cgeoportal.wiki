@@ -49,7 +49,7 @@ A help message tooltip is displayed.
 
 Drawing panel shows the attributes (label for now) and style editor when a feature is selected or when a new feature is drawn (tools and list are replaced).
 
-![page_draw_-_feature_selected 1](https://cloud.githubusercontent.com/assets/319774/13872972/82e75f8c-ecee-11e5-81e5-b72dfc2da22b.png)
+![page_draw_-_feature_selected 1 1](https://cloud.githubusercontent.com/assets/319774/13877453/265f6396-ed0b-11e5-8989-fbf7af4b992a.png)
 
 A default label is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...).
 
@@ -64,6 +64,8 @@ Feature can be removed using the "delete" button.
 Styles are applied to feature on the map on-the-fly (ie. when changes are made by user in the form).
 
 Feature can be deselected by click-out on the map. The list is shown again.
+
+Also a link to go back to list is available in the panel.
 
 [_Link to moqups project._](https://app.moqups.com/camptocamp/ZIt6XluK32)
 
