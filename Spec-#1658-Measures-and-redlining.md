@@ -45,14 +45,6 @@ A help message tooltip is displayed.
 
 ![](http://i.imgur.com/ayhiBau.png)
 
-### Geometry editing
-
-Vertices can be moved (drag).
-
-New vertices can be added by simply moving the cursor close to a segment and then drag the vertex which appears.
-
-Vertices can be deleted by a simple click without drag. (default OL3 behavior).
-
 ### Attributes and style editing
 
 Drawing panel shows the attributes (label for now) and style editor when a feature is selected or when a new feature is drawn (tools and list are replaced).
@@ -99,7 +91,11 @@ Once the feature is selected, a contextual menu with actions appears.
 
 #### Modify vertices
 
-Once a feature is selected, the vertices are displayed. Vertices can me moved. New vertices can be added.
+Once a feature is selected, the vertices are displayed. Vertices can me moved.
+
+New vertices can be added by simply moving the cursor close to a segment and then drag the vertex which appears.
+
+Vertices can be deleted by a simple click without drag. (default OL3 behavior).
 
 ![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569274/5c2ed95e-e467-11e5-919f-e0d9b25968d3.png)
 
