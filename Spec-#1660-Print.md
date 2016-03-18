@@ -1,7 +1,3 @@
-## Question
-
-* [ ] Should we be able to change the DPI ?
-
 ## Features
 
 * [ ] Based on Mapfish Print V3.
