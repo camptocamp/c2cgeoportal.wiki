@@ -38,6 +38,12 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
 
 ![page_layertree_1 14](https://cloud.githubusercontent.com/assets/319774/13913653/30858eb4-ef49-11e5-93fa-501cf70d6794.png)
 
+### Loading
+
+![page_layertree_2 14](https://cloud.githubusercontent.com/assets/319774/13916023/663f798e-ef58-11e5-9954-aacaf8f5c535.png)
+
+A loading (animated) icon replaces the "state" icon when the layer is loaded. Can be either at the group or leaf level.
+
 ### Reordering
 
 ![layertree_-_reorder](https://cloud.githubusercontent.com/assets/319774/13913362/3a16a830-ef46-11e5-8403-6e77338c3d33.png)
