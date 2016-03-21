@@ -32,6 +32,45 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
 
 ## Layout
 
+![layertree](https://cloud.githubusercontent.com/assets/319774/13913357/36718cf4-ef46-11e5-8f48-4408dc6b76a9.png)
+
+### Not selected & not visible at current scale
+
+![page_layertree_1 14](https://cloud.githubusercontent.com/assets/319774/13913653/30858eb4-ef49-11e5-93fa-501cf70d6794.png)
+
+### Reordering
+
+![layertree_-_reorder](https://cloud.githubusercontent.com/assets/319774/13913362/3a16a830-ef46-11e5-8403-6e77338c3d33.png)
+
+The reordering of groups can be done by drap&drop. The handle is the group header (ie. clicking anywhere in the header bar except on buttons).
+
+### Extra actions
+
+Additional actions are available by clicking on the "cog" icon.
+
+![layertree_-_group_actions](https://cloud.githubusercontent.com/assets/319774/13913358/37f880b4-ef46-11e5-9cc3-5f02622d8f39.png)
+
+For leaf nodes, the actions button is displayed only on hover.
+
+![layertree_-_layer_actions](https://cloud.githubusercontent.com/assets/319774/13913360/38f08a0c-ef46-11e5-82fd-63cfdbd40cb5.png)
+
+The possible extra actions are:
+ - opacity/transparency,
+ - deletion,
+ - more info (metadata),
+ - zoom to,
+ - show/hide legend,
+
+The list of actions may differ from one node to an other.
+
+### Time data
+
+For groups or layers with time parameter, a "clock" icon should appear along with the label.
+
+The icon tells the user that the corresponding "layer" has a specific behavior. When clicked a popover with a time slider or a time picker appears.
+
+![layertree_-_time_group](https://cloud.githubusercontent.com/assets/319774/13913364/3c681d12-ef46-11e5-9127-9d76371842cf.png)
+![layertree_-_time_layer](https://cloud.githubusercontent.com/assets/319774/13913366/3e60a530-ef46-11e5-86f0-6295505788d9.png)
 
 ## External Resources
 
