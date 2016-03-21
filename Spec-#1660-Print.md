@@ -41,6 +41,7 @@ In this case, values already set for fields that are available in both formats s
 
 ## External Resources
 
+print capabilities: https://geomapfish-demo.camptocamp.net/2.0/wsgi/printproxy/capabilities.json
 
 ## Architecture
 
