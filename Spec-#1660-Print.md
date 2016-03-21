@@ -9,6 +9,7 @@
 * [ ] Convert the WMTS layers into WMS layer base on the `wmsUrl` and `wmsLayers` UI metadata.
 * [ ] Support the vector layers.
 * [ ] The template without a map should be hidden.
+* [ ] It's possible to cancel a print
 
 ## Layout
 
