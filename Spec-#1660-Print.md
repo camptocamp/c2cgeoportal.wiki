@@ -36,7 +36,7 @@ Rotation of the map is expected to be reset to zero and interaction deactivated 
 
 #### Form fields
 
-Since the configuration of fields can defer from one format to an other, the UI may change if the user changes the format. Comment field only for landscape for example.
+Since the configuration of fields can differ from one format to an other, the UI may change if the user changes the format. Comment field only for landscape for example.
 In this case, values already set for fields that are available in both formats should be kept. Values for fields that don't appear in the second format are lost. And user will have to retype in case the format is set back to first value.
 
 ## External Resources
