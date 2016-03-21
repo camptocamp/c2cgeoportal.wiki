@@ -38,7 +38,7 @@ Example of link that should works
 * https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?wfs_layer=fuel&wfs_osm_id=1420918679
 * One feature is visible in the result panel and we are center on it.
 * https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?wfs_layer=fuel&wfs_osm_id=1420918679,441134960
-* Two features is visible in the result panel and we are center on them.
+* Two features are visible in the result panel and we are center on them.
 * https://geomapfish-demo.camptocamp.net/sbrunner16/theme/OSM?map_zoom=7&tree_group_layers_Group=osm&wfs_layer=osm_scale&wfs_highway=bus_stop&wfs_name=Grand-Pont&wfs_operator=TL
 * Two features are visible in the result panel and we are center on them.
 * https://geomapfish-demo.camptocamp.net/sbrunner16/theme/Transport?map_zoom=7&tree_group_layers_Group=osm&wfs_layer=osm_scale&wfs_ngroups=2&wfs_0_ele=380&wfs_0_highway=bus_stop&wfs_0_operator=TL&wfs_1_highway=bus_stop&wfs_1_name=Grand-Pont&wfs_1_operator=TL
