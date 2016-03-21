@@ -59,7 +59,7 @@ The second screenshot has been taken at the bottom of the HTML page. As shown, t
 
 _Weakness:_
 
-*  There is not configuration by default to dismiss the popover **only** by clicking anywhere on the page but its content.
+*  There is no configuration to dismiss the popover **only** by clicking anywhere on the page but its content.
 
 **Dropdown**
 
