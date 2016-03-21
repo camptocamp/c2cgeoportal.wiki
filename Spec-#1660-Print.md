@@ -48,9 +48,9 @@ In this case, values already set for fields that are available in both formats s
 ## Configuration
 
 Constant in the index.html:
-* printURL: URL of the print proxy.
-* mapserverURL: URL of the print proxy.
-* fieldsExtraClientConfiguration: Field configuration
+* `printURL`: URL of the print proxy.
+* `mapserverURL`: URL of the print proxy.
+* `fieldsExtraClientConfiguration`: Field configuration
 ```javascript
           fieldsExtraClientConfiguration: {
               "A4_portrait": {
