@@ -53,13 +53,13 @@ _Strength:_
 <img width="241" alt="capture d ecran 2016-03-17 a 14 35 13" src="https://cloud.githubusercontent.com/assets/8366681/13847462/918a5374-ec4d-11e5-89ca-9c31eccc146f.png">
 ![capture d ecran 2016-03-17 a 14 36 42](https://cloud.githubusercontent.com/assets/8366681/13847478/b5bfbe5a-ec4d-11e5-88b7-0c8703fd6f4e.png)
 
-The second screenshot has been taken at the bottom of the HTML page. As shown, the popover content is expanded on the right and toward the top 
+The second screenshot has been taken at the bottom of the HTML page. As shown, the popover content is expanded on the right and toward the top.
 
-* There is a property called placement which accept a value named "auto". Therefor the component choose itself if it should be displayed on the right, left, bottom, top of its anchor point  
+* There is a property called placement which accept a value named "auto". Therefore the component chooses itself if it should be displayed on the right, left, bottom, top of its anchor point.
 
 _Weakness:_
 
-*  There is not configuration by default to dismiss the popover **only** by clicking anywhere on the page but its content
+*  There is not configuration by default to dismiss the popover **only** by clicking anywhere on the page but its content.
 
 **Dropdown**
 
