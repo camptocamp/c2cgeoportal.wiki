@@ -3,6 +3,7 @@
 * [ ] Having a way to display a user notification message
 
 Can be used when:
+* geolocation failure
 * display the disclaimer.
 * query an unqueryable layer (no queryable layer?).
 * all? errors.
