@@ -11,6 +11,9 @@
 * [ ] The template without a map should be hidden.
 * [ ] It's possible to cancel a print
 
+## Questions
+* How to let the user choose an output format ? Buttons can be used if there's a limited number of format (~2)
+
 ## Layout
 
 ![screenshot from 2016-03-18 15 05 14](https://cloud.githubusercontent.com/assets/319774/13880078/e551299c-ed1a-11e5-8997-59e7ac9fa077.png)
