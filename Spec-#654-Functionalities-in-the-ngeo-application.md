@@ -6,6 +6,7 @@
 * [ ] Use a user functionality to define the default theme (`default_theme`).
 * [ ] Use a user or theme functionality to define the default basemap (`default_basemap`).
 * [ ] Use a user functionality to define the layers to query (`queryer_layers`).
+* [ ] (to validate) Whether the layer tree works in flush or add mode
 * [ ] Other ?
 
 ## Layout
