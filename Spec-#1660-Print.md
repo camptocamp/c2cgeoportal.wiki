@@ -89,5 +89,9 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Prin
 * Do the print.
 * See it the result is complete.
 
+* Close the print panel
+* The print mask is no more visible
+* The map rotation is 0
+
 ## Documents
 
