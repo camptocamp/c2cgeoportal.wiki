@@ -32,9 +32,6 @@ Hovering the chart shows the corresponding values (distance and elevation) on th
 2 options (see questions):
 
  - after a line is drawn using the draw tools
-
-![screenshot from 2016-03-02 15 31 26](https://cloud.githubusercontent.com/assets/319774/13463287/d87665fc-e08b-11e5-9adc-c5bd305e0671.png)
-
  - with a dedicated tool in a tool panel.
 
 
