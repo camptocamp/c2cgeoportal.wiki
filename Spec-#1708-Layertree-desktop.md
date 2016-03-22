@@ -24,12 +24,6 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
  * [ ] Loading icon
  * [ ] Remove Layers block
 
-## Questions
-
- * In 1.6, the actions buttons are only visible on mouse over; they are always visible in 2.0. Is it correct?
- * Is the remove layer group button always present ? or it depends on the flush/add mode ?
-
-
 ## Layout
 
 ![layertree](https://cloud.githubusercontent.com/assets/319774/13913357/36718cf4-ef46-11e5-8f48-4408dc6b76a9.png)
