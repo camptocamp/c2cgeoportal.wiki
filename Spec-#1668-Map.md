@@ -18,12 +18,19 @@ Code: https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_map_inf
 Elements in the bar should be static (stay in place) as much as possible (for example update of coordinates should not change the position of other elements). It's weird to see elements moving while hovering the map.
 It's important to use a monospace font for mouse position display.
 
-![screenshot from 2016-03-14 17 29 09](https://cloud.githubusercontent.com/assets/319774/13751409/55c91946-ea0a-11e5-9589-8505c70dc6ab.png)
-![screenshot from 2016-03-14 17 29 25](https://cloud.githubusercontent.com/assets/319774/13751410/56d06524-ea0a-11e5-88e0-049b09e138c6.png)
+![screenshot from 2016-03-22 11 58 28](https://cloud.githubusercontent.com/assets/319774/13949461/776f11b0-f025-11e5-9813-209040128a23.png)
+
+The info bar is collapsed by default. A button in the bottom right corner of the map allows user to display the info bar.
+
+![screenshot from 2016-03-22 12 00 56](https://cloud.githubusercontent.com/assets/319774/13949506/c1484360-f025-11e5-914b-ada7341b8665.png)
 
 Optional elevation could be displayed like in the image below.
 
-![screenshot from 2016-03-14 17 22 11](https://cloud.githubusercontent.com/assets/319774/13751221/6ce6cb06-ea09-11e5-81f2-d1caef05f70b.png)
+![screenshot from 2016-03-22 12 00 17](https://cloud.githubusercontent.com/assets/319774/13949492/af9dd2ce-f025-11e5-9f8c-538aa137818d.png)
+
+The coordinates system (SRS) can be chosen using a dropup menu. Same applies for the elevation if several services are available.
+
+![screenshot from 2016-03-22 12 03 49](https://cloud.githubusercontent.com/assets/319774/13950827/7e6814e6-f02d-11e5-8b45-ba15e358419f.png)
 
 
 ## External Resources
