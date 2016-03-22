@@ -20,6 +20,13 @@ The best place to show the profile chart is below the map.
 
 See https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_profile?expand=1
 
+### Map - profile interaction
+
+Hovering the chart shows the corresponding values (distance and elevation) on the chart as well as in the map and vice-versa.
+
+![profile_chart](https://cloud.githubusercontent.com/assets/319774/13945237/fe0a319c-f00b-11e5-9490-ac44c1fa9e64.png)
+![profile_line](https://cloud.githubusercontent.com/assets/319774/13945209/c35160a2-f00b-11e5-8622-24ae32643590.png)
+
 ### When to show a profile chart?
 
 2 options (see questions):
