@@ -17,7 +17,14 @@ Can be used when:
 ![screenshot from 2016-03-14 14 21 52](https://cloud.githubusercontent.com/assets/319774/13745877/b8711e3c-e9f0-11e5-971f-da76580f7de6.png)
 ![screenshot from 2016-03-14 14 22 21](https://cloud.githubusercontent.com/assets/319774/13745879/b95d28a4-e9f0-11e5-81d7-95a8c2900d03.png)
 
+Components should have their own messaging system as much as possible. For example, the login or print components show errors in their dedicated panel.
+
 Any message (warnings, info, errors) should be displayed with a consistent style throughout the application. Developers should use the [bootstrap helper classes](http://getbootstrap.com/css/#helper-classes-colors) (or [alerts](http://getbootstrap.com/components/#alerts)) as much as possible.
+
+The global notification system should be used when:
+ - components don't have a dedicated panel,
+ - when actions have an influence on several elements of the interface (layertree + map for example), 
+ - when the message is global (geolocation error message).
 
 ## External Resources
 
