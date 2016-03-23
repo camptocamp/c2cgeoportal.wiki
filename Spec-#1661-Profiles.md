@@ -1,16 +1,9 @@
 ## Questions
 
- - Should the profile be integrated in the draw/measure tools?
-
-> [pgiraud] It's probably better to have a tool panel dedicated to profiles. 2 advantages:
->  - Showing a profile is advanced feature. It's better to isolate it.
->  - Customers with several profile tools will take them into account more easily.
-
 ## Features
 
 * [ ] Altimetry profiles - Implementation as in map.geoadmin (D3 graph)
 * [ ] Two way map interaction
-* [ ] For Desktop and tablet.
 
 ## Layout
 
@@ -34,11 +27,14 @@ Hovering the chart shows the corresponding values (distance and elevation) on th
  - after a line is drawn using the draw tools
  - with a dedicated tool in a tool panel.
 
+The component responsible for displaying the profile and interacting with the map should be independent from any tool.
+
 
 ## External Resources
 
 
 ## Architecture
+
 
 
 ## Configuration
@@ -78,4 +74,3 @@ Luxembourg Geoportail V3
 
 
 ## Documents
-
