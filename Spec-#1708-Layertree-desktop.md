@@ -26,7 +26,7 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
 
 ## Layout
 
-![layertree](https://cloud.githubusercontent.com/assets/319774/13913357/36718cf4-ef46-11e5-8f48-4408dc6b76a9.png)
+![page_layertree 13](https://cloud.githubusercontent.com/assets/319774/14014826/526077e2-f1b5-11e5-801f-bd9220f8a524.png)
 
 ### Not selected & not visible at current scale
 
