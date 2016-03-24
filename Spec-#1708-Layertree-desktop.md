@@ -51,6 +51,10 @@ A loading (animated) icon replaces the "state" icon when the layer is loaded.
 
 The reordering of groups can be done by drap&drop. The handle is the group header (ie. clicking anywhere in the header bar except on buttons).
 
+The cursor changes when hovering the group header (grab).
+
+The cursor changes when the group is dragged (grabbing).
+
 ### Extra actions
 
 Additional actions are available by clicking on the "cog" icon.
