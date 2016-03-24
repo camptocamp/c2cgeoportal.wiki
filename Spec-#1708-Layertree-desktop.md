@@ -28,6 +28,13 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
 
 ![page_layertree 13](https://cloud.githubusercontent.com/assets/319774/14014826/526077e2-f1b5-11e5-801f-bd9220f8a524.png)
 
+### Collapse / expand
+
+Groups can be collapsed or expanded using the chevron arrow.
+
+![page_layertree_-_collapse 14](https://cloud.githubusercontent.com/assets/319774/14019380/ce4a75c0-f1d2-11e5-9458-077a66d0086d.png)
+
+
 ### Not selected & not visible at current scale
 
 ![page_layertree_1 14](https://cloud.githubusercontent.com/assets/319774/13913653/30858eb4-ef49-11e5-93fa-501cf70d6794.png)
