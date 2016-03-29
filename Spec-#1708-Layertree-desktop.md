@@ -26,28 +26,34 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
 
 ## Layout
 
-![page_layertree 13](https://cloud.githubusercontent.com/assets/319774/14014826/526077e2-f1b5-11e5-801f-bd9220f8a524.png)
+![layertree_2](https://cloud.githubusercontent.com/assets/319774/14109644/5009dc4c-f5c3-11e5-8677-16649dfd8c59.png)
 
 ### Collapse / expand
 
 Groups can be collapsed or expanded using the chevron arrow.
 
-![page_layertree_-_collapse 14](https://cloud.githubusercontent.com/assets/319774/14019380/ce4a75c0-f1d2-11e5-9458-077a66d0086d.png)
+![layertree_2_-_collapse](https://cloud.githubusercontent.com/assets/319774/14109861/58d7d8c8-f5c4-11e5-9548-87c69374bf6f.png)
 
 
 ### Not selected & not visible at current scale
 
-![page_layertree_1 14](https://cloud.githubusercontent.com/assets/319774/13913653/30858eb4-ef49-11e5-93fa-501cf70d6794.png)
+When the groups or layers are not selected, they are grayed out (opacity is lowered).
+
+When some of but not all the layers of a group are selected, the group state icon is specific.
+
+When a layer is not visible at current scale, a magnifier icon appears after the layer label. A click on the icon zooms the map to visibility.
+
+![layertree_2_-_selected__in_scale](https://cloud.githubusercontent.com/assets/319774/14109877/68eefbec-f5c4-11e5-99bf-8f91078cfff1.png)
 
 ### Loading
 
-![page_layertree_-_loading 14](https://cloud.githubusercontent.com/assets/319774/14019252/1ef4b612-f1d2-11e5-9277-eb14b3665ebd.png)
+![layertree_2_-_loading](https://cloud.githubusercontent.com/assets/319774/14109996/f9cff8d2-f5c4-11e5-885e-90f88682838f.png)
 
-A loading (animated) icon replaces the "state" icon when the layer is loaded.
+A loading (animated) icon replaces the "state" icon when the OpenLayers layer(s) is loading.
 
 ### Reordering
 
-![layertree_-_reorder](https://cloud.githubusercontent.com/assets/319774/13913362/3a16a830-ef46-11e5-8403-6e77338c3d33.png)
+![layertree_2_-_reorder](https://cloud.githubusercontent.com/assets/319774/14110059/2b5587c8-f5c5-11e5-9e49-b63d380b3280.png)
 
 The reordering of groups can be done by drap&drop. The handle is the group header (ie. clicking anywhere in the header bar except on buttons).
 
@@ -59,11 +65,11 @@ The cursor changes when the group is dragged (grabbing).
 
 Additional actions are available by clicking on the "cog" icon.
 
-![layertree_-_group_actions](https://cloud.githubusercontent.com/assets/319774/13913358/37f880b4-ef46-11e5-9cc3-5f02622d8f39.png)
+![layertree_2_-_group_actions](https://cloud.githubusercontent.com/assets/319774/14110079/4736a31e-f5c5-11e5-84a7-1b628c8b1d32.png)
 
 For leaf nodes, the actions button is displayed only on hover.
 
-![layertree_-_layer_actions](https://cloud.githubusercontent.com/assets/319774/13913360/38f08a0c-ef46-11e5-82fd-63cfdbd40cb5.png)
+![layertree_2_-_layer_actions](https://cloud.githubusercontent.com/assets/319774/14110081/48bbd13c-f5c5-11e5-9e33-7c0ad8d1f66d.png)
 
 The possible extra actions are:
  - opacity/transparency,
@@ -80,8 +86,8 @@ For groups or layers with time parameter, a "clock" icon should appear along wit
 
 The icon tells the user that the corresponding "layer" has a specific behavior. When clicked a popover with a time slider or a time picker appears.
 
-![layertree_-_time_group](https://cloud.githubusercontent.com/assets/319774/13913364/3c681d12-ef46-11e5-9127-9d76371842cf.png)
-![layertree_-_time_layer](https://cloud.githubusercontent.com/assets/319774/13913366/3e60a530-ef46-11e5-86f0-6295505788d9.png)
+![layertree_2_-_time_group](https://cloud.githubusercontent.com/assets/319774/14110097/5ebb7f96-f5c5-11e5-9810-9c6f9e2aa6d9.png)
+![layertree_2_-_time_layer](https://cloud.githubusercontent.com/assets/319774/14110098/5ebbee9a-f5c5-11e5-8baf-1259c9b0fe19.png)
 
 ## External Resources
 
