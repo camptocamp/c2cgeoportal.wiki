@@ -49,7 +49,7 @@ A help message tooltip is displayed.
 
 Drawing panel shows the attributes (label for now) and style editor when a feature is selected or when a new feature is drawn (tools and list are replaced).
 
-![page_draw_-_feature_selected 1 2](https://cloud.githubusercontent.com/assets/319774/13945825/aad40340-f010-11e5-9e14-ec498dbcb019.png)
+![page_draw_-_feature_selected 1](https://cloud.githubusercontent.com/assets/319774/14112975/40060560-f5d1-11e5-8bf2-355b1c87ac75.png)
 
 A default label is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...).
 
