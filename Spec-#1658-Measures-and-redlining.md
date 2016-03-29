@@ -79,6 +79,8 @@ The style editor adapts to type of geometry.
 
 ![page_draw_-_style_editing 2](https://cloud.githubusercontent.com/assets/319774/13872953/65255490-ecee-11e5-82ba-da081058a361.png)
 
+![page_draw_-_feature_selected_display_area 2](https://cloud.githubusercontent.com/assets/319774/14112838/a2125818-f5d0-11e5-81a1-c9ab2768300a.png)
+
 ### Geometry editing
 
 #### Selection
