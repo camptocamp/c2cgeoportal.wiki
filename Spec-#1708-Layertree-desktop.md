@@ -41,9 +41,9 @@ When the groups or layers are not selected, they are grayed out (opacity is lowe
 
 When some of but not all the layers of a group are selected, the group state icon is specific.
 
-When a layer is not visible at current scale, a magnifier icon appears after the layer label. A click on the icon zooms the map to visibility.
+When a layer is not visible at current scale, the label is in italic and a magnifier icon appears after the layer label. A click on the icon zooms the map to visibility (ideally with transition effect).
 
-![layertree_2_-_selected__in_scale](https://cloud.githubusercontent.com/assets/319774/14109877/68eefbec-f5c4-11e5-99bf-8f91078cfff1.png)
+![page_layertree_2_-_selected__in_scale 26](https://cloud.githubusercontent.com/assets/319774/14202125/96d652d8-f7f6-11e5-813b-ceff4f0df037.png)
 
 ### Loading
 
