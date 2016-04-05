@@ -16,7 +16,7 @@ I'm still not sure about what we should do in case of coordinates search. Should
 
 ## External Resources
 
-A color wheel image example: http://projects.haskell.org/diagrams/haddock/diagrams/src_Data_Colour_Palette_ColorSet_rybWheel.s
+A color wheel image example: http://projects.haskell.org/diagrams/haddock/diagrams/src_Data_Colour_Palette_ColorSet_rybWheel.svg
 
 ## Architecture
 
