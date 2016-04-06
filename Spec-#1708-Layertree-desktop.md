@@ -154,5 +154,41 @@ We probably need components like:
 
 ## Exit-criteria
 
+Check that the features will work correctly:
+
+WMS:
+ * [ ] Ajout de couches WMS
+ * [ ] Selectionner / deselectionner la couche
+ * [ ] Visible par défaut
+ * [ ] Grisé quand pas visible
+ * [ ] Zoom sur visibilité
+ * [ ] Icon de la couche
+ * [ ] Affichage de la legende
+ * [ ] Legende ouverte par défaut
+ * [ ] Definir l'opacité
+ * [ ] WMS-time curseur
+ * [ ] WMS-time date picker
+ * [ ] Affichage de Metadonnée
+ * [ ] Loading icon
+
+Testes à effectuer sur un group pure WMS et mixte.
+
+Groupes:
+ * [ ] Ouverture / fermeture des groupes
+ * [ ] Définir Ouverture par défaut
+ * [ ] Defninir l'ordre
+ * [ ] Remove Layers block
+
+WMTS
+ * [ ] Loading icon
+ * [ ] Ajout de couches WMTS
+ * [ ] Selectionner / deselectionner la couche
+ * [ ] Visible par défaut
+ * [ ] Icon de la couche
+ * [ ] Affichage de la legende
+ * [ ] Legende ouverte par défaut
+ * [ ] Definir l'opacité
+ * [ ] Affichage de Metadonnée
+
 
 ## Documents
