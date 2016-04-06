@@ -4,6 +4,7 @@ Same as disclamer but in a modal window
 
 ## Layout
 
+![page_disclaimer_modal 38 1](https://cloud.githubusercontent.com/assets/319774/14310927/e7aae376-fbe4-11e5-9f9a-4f3b008eba2d.png)
 
 ## External Resources
 
