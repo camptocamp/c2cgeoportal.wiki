@@ -45,11 +45,15 @@ servers:
 
 | admin | theme |
 |---|---|
-| static:///icon.png |  |
-| static://c2cgeoportal/icon.png |  |
-| static://project:img/icon.png |  |
+| static:///icon.png | https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>/icon.png |
+| static://c2cgeoportal:static/icon.png | https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>/static/icon.png |
+| static://project:static/img/icon.png | https://geomapfish-demo.camptocamp.net/2.1/wsgi/proj/<cache>//img/icon.png |
 | config://server | http://examle.com/test |
 | config://server/index.html | http://examle.com/test/index.html |
+| http://example.com/icon.png | http://example.com/icon.png |
+| https://example.com/icons.png | https://example.com/icons.png |
+| https | => an error in the theme |
+
 
 
 ## Documents
