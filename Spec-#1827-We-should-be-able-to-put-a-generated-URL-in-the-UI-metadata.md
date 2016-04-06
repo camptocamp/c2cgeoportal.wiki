@@ -46,10 +46,10 @@ servers:
 | admin | theme |
 |---|---|
 | static:///icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>/icon.png` |
-| static://c2cgeoportal/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/c2cgeoportal/<cache>/static/icon.png` |
-| static://project/img/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>//img/icon.png` |
-| static://c2cgeoportal:static/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/c2cgeoportal/<cache>/static/icon.png` |
-| static://project:static/img/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>//img/icon.png` |
+| static://static/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/c2cgeoportal/static/<cache>/icon.png` |
+| static://cgxp/img/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static-cgxp/<cache>/img/icon.png` |
+| static://project:static/img/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>/img/icon.png` |
+| static://project:cgxp/img/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static-cgxp/<cache>/img/icon.png` |
 | config://server | `http://examle.com/test` |
 | config://server/index.html | `http://examle.com/test/index.html` |
 | http://example.com/icon.png | `http://example.com/icon.png` |
