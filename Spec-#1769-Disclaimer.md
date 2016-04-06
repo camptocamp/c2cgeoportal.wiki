@@ -7,6 +7,9 @@
 
 ## Layout
 
+Disclaimer message should be displayed as dismissible alert boxes in the bottom left corner of the map.
+
+![screenshot from 2016-04-06 11 34 28](https://cloud.githubusercontent.com/assets/319774/14312924/dc7e56a4-fbee-11e5-8c6f-baaa7605f50d.png)
 
 ## External Resources
 
