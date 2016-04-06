@@ -46,6 +46,8 @@ servers:
 | admin | theme |
 |---|---|
 | static:///icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>/icon.png` |
+| static://c2cgeoportal/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/c2cgeoportal/<cache>/static/icon.png` |
+| static://project/img/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>//img/icon.png` |
 | static://c2cgeoportal:static/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/c2cgeoportal/<cache>/static/icon.png` |
 | static://project:static/img/icon.png | `https://geomapfish-demo.camptocamp.net/2.1/wsgi/static/<cache>//img/icon.png` |
 | config://server | `http://examle.com/test` |
