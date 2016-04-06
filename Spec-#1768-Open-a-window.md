@@ -17,7 +17,7 @@
 
 ## Implementation Examples
 
-See http://getbootstrap.com/javascript/#modals-options: the modal component can take a `remote` (href) option 
+~~See http://getbootstrap.com/javascript/#modals-options: the modal component can take a `remote` (href) option~~ `remote` option is deprecated. Use JQuery instead.
 
 ## Exit-criteria
 
