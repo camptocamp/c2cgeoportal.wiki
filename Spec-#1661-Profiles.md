@@ -72,5 +72,13 @@ Luxembourg Geoportail V3
 
 ## Exit-criteria
 
+* Open the measure / edligning panel
+* Draw a line
+* Click on the profile button
+* Move the mouse on the profile
+* The distance and elevation will be visible on the profile and on the map at the right place
+* Move the mouse on the map along the line
+* The distance and elevation will be visible on the profile and on the map at the right place
+
 
 ## Documents
