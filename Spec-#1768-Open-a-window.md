@@ -5,19 +5,20 @@
 
 ## Layout
 
+![page_info_popup 37](https://cloud.githubusercontent.com/assets/319774/14310180/e156fdb0-fbe0-11e5-904a-f51063946519.png)
 
 ## External Resources
 
 
 ## Architecture
 
+We should use the `ngeo.createPopup` service as we already do in the layertree example. https://github.com/camptocamp/ngeo/blob/master/examples/layertree.js
 
 ## Configuration
 
 
 ## Implementation Examples
 
-~~See http://getbootstrap.com/javascript/#modals-options: the modal component can take a `remote` (href) option~~ `remote` option is deprecated. Use JQuery instead.
 
 ## Exit-criteria
 
