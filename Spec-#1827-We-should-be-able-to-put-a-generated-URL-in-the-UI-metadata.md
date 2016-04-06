@@ -35,6 +35,22 @@ admin_interface:
 
 ## Exit-criteria
 
+* In the vars.yaml define:
+```yaml
+servers:
+   test: http://examle.com/test
+```
+* In the admin interface add a metadata
+* In the we will get the right value
+
+| admin | theme |
+|---|---|
+| static:///icon.png |  |
+| static://c2cgeoportal/icon.png |  |
+| static://project:img/icon.png |  |
+| config://server | http://examle.com/test |
+| config://server/index.html | http://examle.com/test/index.html |
+
 
 ## Documents
 
