@@ -47,6 +47,19 @@ The coordinates system (SRS) can be chosen using a dropup menu. Same applies for
 
 ## Exit-criteria
 
+* Be able to see the infobar
+* To hide it
+* See the scale
+* Change the scale
+* The map should zoom on the new scale
+* See the mouse coordinates
+* Change the projection
+* The mouse coordinates should use the new projections
+* See the elevation
+* Change the elevation source
+* See the new value
+* Right click on the map
+* Be able to see and select the coordinates, and the elevation
 
 ## Documents
 
