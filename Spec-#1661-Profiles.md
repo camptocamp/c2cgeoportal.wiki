@@ -35,7 +35,11 @@ The component responsible for displaying the profile and interacting with the ma
 
 ## Architecture
 
+The idea is to develop an autonomous profile component. See ngeo example.
 
+For the first implementation, we'll add a new tool in the right panel dedicated to profile. This tool would show how to use the profile component. There would be a simple draw line interaction button available in the tool panel.
+
+In the future, there could be a "display profile" button/link associated to the draw/measure line tool.
 
 ## Configuration
 
