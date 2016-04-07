@@ -22,7 +22,7 @@ Hovering the chart shows the corresponding values (distance and elevation) on th
 
 ### When to show a profile chart?
 
-2 options (see questions):
+2 options:
 
  - after a line is drawn using the draw tools
  - with a dedicated tool in a tool panel.
