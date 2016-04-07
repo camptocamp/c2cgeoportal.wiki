@@ -51,13 +51,15 @@ A loading (animated) icon replaces the "state" icon when the OpenLayers layer(s)
 
 ### Reordering
 
+![page_layertree_2_-_reorder 27](https://cloud.githubusercontent.com/assets/319774/14353840/30ce5ae6-fcdb-11e5-8e98-5bdcc0a1a0ef.png)
+![page_layertree_2_-_reorder_dragging 28](https://cloud.githubusercontent.com/assets/319774/14353852/39c37582-fcdb-11e5-88d2-f66e4d0918b5.png)
 ![layertree_2_-_reorder](https://cloud.githubusercontent.com/assets/319774/14202624/53f9bc68-f7f9-11e5-80e1-9de2c264f542.png)
 
-The reordering of groups can be done by drap&drop. The handle is the group header (ie. clicking anywhere in the header bar except on buttons).
+The reordering of groups can be done by drap&drop. The handle shows up when hovering the group header.
 
-The cursor changes when hovering the group header (grab).
+The grabbed group is collapsed while dragging.
 
-The cursor changes when the group is dragged (grabbing).
+A ghost block shows where the group can be dropped.
 
 ### Extra actions
 
