@@ -35,6 +35,7 @@ https://github.com/Geoportail-Luxembourg/geoportailv3/blob/master/geoportailv3/s
 
 We should probably have:
 - something to manage a message that is display a certain time
+- something to manage to display more than one message displayed at the same time
 - less class to have the message at the good default places
 - other less classes come from bootstrap
 
