@@ -11,6 +11,7 @@
 
 ## Architecture
 
+* We should do it as a plugin to be able to add more functionalities
 
 ## Configuration
 
