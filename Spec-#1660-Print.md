@@ -48,7 +48,24 @@ In this case, values already set for fields that are available in both formats s
 print capabilities: https://geomapfish-demo.camptocamp.net/2.0/wsgi/printproxy/capabilities.json
 
 ## Architecture
+A `gmf.PrintController`, `gmf.printDirective` and also a print partial will be created. These components should use the `ngeo.CreatePrint` service to manage the print (print, cancel a print, encode layers, etc.).
 
+### form (print panel)
+Capabilities of the print server must be received from the getCapabilities function of the `ngeo.CreatePrint` service. The form must be generated from these capabilities.
+Each time than the form panel is open, the capabilities must be got. If the capabilities document was already asked, it will be retrived from the cache and that take no time to make this request. Otherwise, it's pleasant (dev purpose or in case of problem) to can ask this document just by opening once again the print panel.
+Opening the print panel should start to listen print relative user events. Closing it should stop to listen them.
+
+### Overlays
+Overlays (search result, getFeature highlights, etc.) Should be added like Luxembourg does it. By gotten the layer of the `ngeo.FeatureOverlayMgr` service, encoding it and adding it to the list of the printed layers.
+
+### Rotation and print mask
+The print mask should be generated using the `ngeo.PrintUtils` service. The draw mask methodes of this service  must be adapted to handle a rotation angle. The angle to use will be calculated in the gmf print components.
+
+### Legend
+The methods to get/generate a WMTS or WMS legend URL already exists in the `gmf.LayertreeController`. They must be moved in the `ngeo.layerHelper` service and reused in the gmf prints components to generate the legend object for the print report.
+
+### Selected features
+To do.
 
 ## Configuration
 
@@ -97,4 +114,3 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Prin
 * The map rotation is 0
 
 ## Documents
-
