@@ -50,7 +50,7 @@ print capabilities: https://geomapfish-demo.camptocamp.net/2.0/wsgi/printproxy/c
 ## Architecture
 A `gmf.PrintController`, `gmf.printDirective` and also a print partial will be created. These components should use the `ngeo.CreatePrint` service to manage the print (print, cancel a print, encode layers, etc.).
 
-### form (print panel)
+### Form (print panel)
 Capabilities of the print server must be received from the getCapabilities function of the `ngeo.CreatePrint` service. The form must be generated from these capabilities.
 Each time than the form panel is open, the capabilities must be got. If the capabilities document was already asked, it will be retrived from the cache and that take no time to make this request. Otherwise, it's pleasant (dev purpose or in case of problem) to can ask this document just by opening once again the print panel.
 Opening the print panel should start to listen print relative user events. Closing it should stop to listen them.
