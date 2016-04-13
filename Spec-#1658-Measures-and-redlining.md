@@ -92,7 +92,13 @@ Cursor should be pointer when hovering a (non-selected) feature on the map.
 
 ![screenshot from 2016-03-07 13 16 18](https://cloud.githubusercontent.com/assets/319774/13569214/f999eedc-e466-11e5-94cb-67d69dbe15c1.png)
 
-Once the feature is selected, a contextual menu with actions appears.
+A feature can be selected either by clicking on the geometry on the map or by clicking on an item in the list.
+
+Once the feature is clicked (on the map), a contextual menu with actions appears.
+
+If the user selects the feature using the list, a click on the feature allows to show the actions menu.
+
+The action menu is dismissible. If dismissed, it can be displayed once again by clicking on the feature.
 
 ![page_feature_actions_menu 5](https://cloud.githubusercontent.com/assets/319774/13670123/397a9912-e6c8-11e5-9c9f-1547a5ea10d2.png)
 
