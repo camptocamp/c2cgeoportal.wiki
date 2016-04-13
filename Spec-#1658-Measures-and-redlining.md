@@ -49,7 +49,8 @@ A help message tooltip is displayed.
 
 Drawing panel shows the attributes (label for now) and style editor when a feature is selected or when a new feature is drawn (tools and list are replaced).
 
-![page_draw_-_feature_selected 1](https://cloud.githubusercontent.com/assets/319774/14112975/40060560-f5d1-11e5-8bf2-355b1c87ac75.png)
+![draw_-_feature_selected](https://cloud.githubusercontent.com/assets/319774/14488338/0aac2f32-0168-11e6-973f-49178a9cb272.png)
+
 
 A default label is chosen automatically. The default value corresponds to the type of geometry + an iterator (ie. Point 1, Line 1, etc...).
 
@@ -81,7 +82,7 @@ The style editor adapts to type of geometry.
 
 When the "display length/area/coordinates" is checked, the measure is displayed on the map using OL3 text.
 
-![page_draw_-_feature_selected_display_area 2](https://cloud.githubusercontent.com/assets/319774/14112838/a2125818-f5d0-11e5-81a1-c9ab2768300a.png)
+![draw_-_feature_selected_display_area](https://cloud.githubusercontent.com/assets/319774/14488340/0bbbeda4-0168-11e6-92a1-402c3cecd501.png)
 
 ### Geometry editing
 
