@@ -5,6 +5,8 @@
 
 ## Layout
 
+`validated`
+
 Let's keep it silly simple for now.
 A simple button with a customizable image and a dropdown with the list of available background layers (with thumbnails).
 
