@@ -12,6 +12,8 @@
 
 ## Layout
 
+`validated`
+
 https://pgiraud.github.io/ngeo/design_map_info/examples/contribs/gmf/apps/desktop/
 Code: https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_map_info?expand=1
 
@@ -20,7 +22,7 @@ It's important to use a monospace font for mouse position display.
 
 ![screenshot from 2016-03-22 11 58 28](https://cloud.githubusercontent.com/assets/319774/13949461/776f11b0-f025-11e5-9813-209040128a23.png)
 
-The info bar is collapsed by default. A button in the bottom right corner of the map allows user to display the info bar.
+The info bar is collapsed or open by default (configurable). A button in the bottom right corner of the map allows user to display the info bar.
 
 ![screenshot from 2016-03-22 12 00 56](https://cloud.githubusercontent.com/assets/319774/13949506/c1484360-f025-11e5-914b-ada7341b8665.png)
 
@@ -41,6 +43,8 @@ The coordinates system (SRS) can be chosen using a dropup menu. Same applies for
 
 ## Configuration
 
+ * Open or closed by default
+ * Render variables like prefix suffix separatornumDigits like in 1.6
 
 ## Implementation Examples
 
