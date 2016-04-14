@@ -5,6 +5,12 @@
 
 ## Layout
 
+`validated`
+
+Parameters are the same as in 1.6.
+
+Content is scrollable if too big for the window.
+
 ![page_info_popup 37 1](https://cloud.githubusercontent.com/assets/319774/14310750/efa6cfb4-fbe3-11e5-8b5a-786d4c1c1e2d.png)
 
 ## External Resources
