@@ -1,5 +1,3 @@
-`validated`
-
 ## Features
 
 * [ ] Display a disclamer (small window) when we select a layer.
@@ -8,6 +6,8 @@
 * [ ] The same disclaimer should be visible only one time.
 
 ## Layout
+
+`validated`
 
 Disclaimer message should be displayed as dismissible alert boxes in the bottom left corner of the map.
 
