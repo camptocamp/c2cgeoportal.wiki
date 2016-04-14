@@ -14,6 +14,8 @@ Can be used when:
 
 ## Layout
 
+`validated`
+
 ![screenshot from 2016-03-14 14 21 52](https://cloud.githubusercontent.com/assets/319774/13745877/b8711e3c-e9f0-11e5-971f-da76580f7de6.png)
 ![screenshot from 2016-03-14 14 22 21](https://cloud.githubusercontent.com/assets/319774/13745879/b95d28a4-e9f0-11e5-81d7-95a8c2900d03.png)
 
