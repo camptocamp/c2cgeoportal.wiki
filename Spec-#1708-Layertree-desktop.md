@@ -74,7 +74,7 @@ Additional parameters (transparency) are available by clicking on the "cog" icon
 
 Actions icons (metadata information, additional parameters) appear on hover.
 
-![page_layertree_2_-_layer_actions 29](https://cloud.githubusercontent.com/assets/319774/14203112/3a97a638-f7fc-11e5-9ca3-4ca0a03d1fa7.png)
+![layertree_2_-_layer_actions](https://cloud.githubusercontent.com/assets/319774/14532399/3bd3b8f6-0261-11e6-855f-8f72ff41fba5.png)
 
 The possible additional actions are:
  - opacity/transparency (if relevant ie. WMTS layers),
