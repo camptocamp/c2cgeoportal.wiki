@@ -1,3 +1,5 @@
+`validated`
+
 ## Features
 
 * [ ] Display a disclamer (small window) when we select a layer.
