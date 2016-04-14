@@ -19,6 +19,9 @@ Modal disclaimer is an alternative to standard disclaimer (see https://github.co
 Theme UI Metadata:
 * `disclamer`: The text to display
 
+HTML (attributes):
+* `title`, `width`, `height`
+
 ## Implementation Examples
 
 https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/ModalDisclaimer.js
