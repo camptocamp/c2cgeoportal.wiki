@@ -14,13 +14,14 @@
 
 ## Layout
 
+![screenshot from 2016-04-15 16 23 50](https://cloud.githubusercontent.com/assets/319774/14564554/572a6a48-0327-11e6-98f3-6507373e0163.png)
+![screenshot from 2016-04-15 16 24 06](https://cloud.githubusercontent.com/assets/319774/14564555/573c779c-0327-11e6-8d18-412fa32adbab.png)
 
 ## External Resources
 
+Prototype: https://pgiraud.github.io/ngeo/design_results_grid/examples/contribs/gmf/apps/desktop/
 
 ## Architecture
-
-* We should choose a generic component like https://github.com/samu/angular-table
 
 ## Configuration
 
