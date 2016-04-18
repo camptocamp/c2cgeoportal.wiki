@@ -16,6 +16,21 @@
 
 ## Architecture
 
+### WFS getFeature
+
+- Create a new format for WFS Filter encoding. We decided to implement it in ol3, because we need to update the `writeGetFeature` from WFS format.
+- Add support of WFS in `ngeoQuerier`
+  - create `wfsSource` object on `ngeoQuerier` sources (no spec yet on this object)
+  - add `issueWFSGetFeatureRequest` that parse all layers, check for `wfsSource` on them and call the request.
+- See what need to be done as well for the `ngeoQueryResult`, is the format of this object still adapted ?
+- Create a `desktopDisplayQueries` directive
+
+### WFS Permalink
+
+- Add a method in permalink service `getWfs` to retrieve `WFS` parameters.
+- Create `ngeoQuerier` wfs sources for the queries.
+- Implement a method (in a specific service or in `ngeoQuerier`) to transform wfs sources into WFS Filter Encoding and build the XML post content of the GetFeature request.
+- Issue the request with the url params filters.
 
 ## Configuration
 
@@ -43,4 +58,3 @@ Example of link that should works
 * 5 features are visible in the result panel and we are center on them.
 
 ## Documents
-
