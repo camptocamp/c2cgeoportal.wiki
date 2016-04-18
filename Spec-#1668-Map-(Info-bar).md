@@ -32,6 +32,8 @@ Optional elevation could be displayed like in the image below.
 
 The coordinates system (SRS) can be chosen using a dropup menu. Same applies for the elevation if several services are available.
 
+Integrator can configure the prefix, separator and suffix.
+
 ![screenshot from 2016-03-22 12 03 49](https://cloud.githubusercontent.com/assets/319774/13950827/7e6814e6-f02d-11e5-8b45-ba15e358419f.png)
 
 The integrator is able to decide if the info bar is expanded (open) or collapsed (closed) by default when the application is loaded.
