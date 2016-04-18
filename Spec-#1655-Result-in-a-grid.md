@@ -2,7 +2,7 @@
 
 * [ ] Result in a grid.
 * [ ] A tab per feature type.
-* [ ] Be able to merge deferent type name (same structure).
+* [ ] Be able to merge different type name (same structure).
 * [ ] Be able to have some HTML, link, image, open popup, ...
 * [ ] Synchronizer the selection with the map.
 * [ ] Zoom on the selection.
