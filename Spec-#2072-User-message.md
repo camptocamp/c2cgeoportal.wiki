@@ -28,6 +28,8 @@ The global notification system should be used when:
  - when actions have an influence on several elements of the interface (layertree + map for example), 
  - when the message is global (geolocation error message).
 
+If there are several messages at the same time, they will be displayed on top of each other. The latest below the oldest.
+
 ## External Resources
 
 We can get inspiration from the notify service of geoportail v3.
