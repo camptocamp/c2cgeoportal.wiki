@@ -23,12 +23,26 @@
 - See what need to be done as well for the `ngeoQueryResult`, is the format of this object still adapted ?
 - Create a `desktopDisplayQueries` directive
 
-### Query BOX
+### Querying
 
-- Create `ngeoQuerier` wfs sources for the queries.
-- Implement a method (in a specific service or in `ngeoQuerier`) to transform wfs sources into WFS Filter Encoding BBOX and build the XML post content of the GetFeature request.
-- Issue the request with the given BBOX.
+We should use WFS GetFeature on map click instead of WMS GetFeatureInfo if WFS is available for the layer.
+For query Box, we use WFS GetFeature.
 
+WFS GetFeature is available if
+- layer is queryable
+- wfsSupport is true
+- maybe we should check scale range as well ?
+
+To handle the querying we need a `desktopQuery` directive (probably in gmf, depends on overall specificity).
+- listen on map click and call `ngeoQuerier`
+- the querier dispatch, depending of layer config, to right service (WFS or WMS)
+- result are store same way in `ngeoQueryResults`
+
+The `ngeoQuerier` must be changed to manage both kind of service. Also, need to check the input(if it's a point or an array).
+- if point we send either WMS GFI or WFS GF (with a small bbox around the clicked point)
+- if array we send WFS GF only
+
+For both GFI and GF, one request per layer will be send.
 
 ## Configuration
 
@@ -44,4 +58,3 @@
   maximal number of results (200) - number of results: 7454 - 136 results (in the current tab) 
 
 ## Documents
-
