@@ -301,9 +301,3 @@ See ``symbolizers`` for an example.
 
 
 ## Pending questions
-
- * **Rotate**: Would it make more sense to display an icon on the top-right corner of the extent of the feature we want to rotate and, when dragged, the position follows the position of the cursor?  It would make lines easier to rotate, in my opinion  -- @adube
-
- * **Data Service**: Would it make sense to use an `ol.Collection` to store the `ol.Feature` objects?  It already features every events we need to manage added/removed elements. -- @adube
-
- * **Styling**: I think we could directly use the `ol.style.Style` of the feature, if only the opacity of it isn't synced. An opened discussion would be welcome. -- @adube
