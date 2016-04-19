@@ -103,6 +103,10 @@ Each queriable layer is queried individually. Here are the proposed steps for a 
 
 ![screenshot from 2016-04-18 13 24 30](https://cloud.githubusercontent.com/assets/319774/14602572/f3cae038-0568-11e6-8da2-c5e379d9f074.png)
 
+#### Close grid
+
+A close button (top right corner) allows user to close the panel. Results are cleared on the map.
+
 ## External Resources
 
 Prototype: https://pgiraud.github.io/ngeo/design_results_grid/examples/contribs/gmf/apps/desktop/
