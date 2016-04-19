@@ -15,6 +15,47 @@
 ## Layout
 
 ![screenshot from 2016-04-15 16 23 50](https://cloud.githubusercontent.com/assets/319774/14564554/572a6a48-0327-11e6-98f3-6507373e0163.png)
+
+### Nb of results
+
+The number of results is displayed in the tab title.
+
+![screenshot from 2016-04-19 09 21 57](https://cloud.githubusercontent.com/assets/319774/14630802/3d7981ba-0610-11e6-963c-fb31b6739528.png)
+
+*New in 2.1*
+
+### Sorting
+
+Each column of the grid table is sortable. Clicking on the column header sorts the column or reverses the sorting order.
+
+![screenshot from 2016-04-19 09 25 16](https://cloud.githubusercontent.com/assets/319774/14630912/ef7ff088-0610-11e6-8ab5-e6e27d1fae66.png)
+
+![grid_-_sorting](https://cloud.githubusercontent.com/assets/319774/14630906/e68dc932-0610-11e6-8975-63713656213b.png)
+
+*Same as in 1.6*
+
+### Selection
+
+#### How to select
+
+Selection of items can be done by clicking on a row.
+
+With Ctrl+Click or Shift-Click user can select multiple rows.
+
+*Same behavior as in 1.6*
+
+#### Map highlight
+
+The selection of the current tab is displayed on the map by highlighting the selected items.
+
+Only the elements of the current tab are highlighted.
+
+*Behavior in 1.6: When setting `globalSelection` to true, all the selection from all the tab where highlighted on the map. It's better to show on the map what the user can see in the current tab.*
+
+#### Retention of the selection
+
+The selection is kept for a tab.
+
 ![screenshot from 2016-04-15 16 24 06](https://cloud.githubusercontent.com/assets/319774/14564555/573c779c-0327-11e6-8d18-412fa32adbab.png)
 
 ![screenshot from 2016-04-18 13 24 30](https://cloud.githubusercontent.com/assets/319774/14602572/f3cae038-0568-11e6-8da2-c5e379d9f074.png)
