@@ -88,10 +88,18 @@ We could possibly propose an "auto select all" feature instead. But it should ta
 
 #### Max features limit
 
-Each 
+Each queriable layer is queried individually. Here are the proposed steps for a query:
 
-
-![screenshot from 2016-04-15 16 24 06](https://cloud.githubusercontent.com/assets/319774/14564555/573c779c-0327-11e6-8d18-412fa32adbab.png)
+ - request to get the number of results (hits) for a layer,
+ - tab created for the layer,
+ - number of results (hits) displayed in the tab title,
+ - if number of results > limit (maxFeatures):
+  - a "*" is displayed next to the number of results in tab title,
+  - information message is displayed in the tab,
+  - no request to get the feature
+ - if number of results < limit:
+  - request is sent to server
+  - results are displayed in the grid and in the map.
 
 ![screenshot from 2016-04-18 13 24 30](https://cloud.githubusercontent.com/assets/319774/14602572/f3cae038-0568-11e6-8da2-c5e379d9f074.png)
 
