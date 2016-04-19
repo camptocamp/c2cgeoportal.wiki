@@ -40,9 +40,11 @@ Each column of the grid table is sortable. Clicking on the column header sorts t
 
 Selection of items can be done by clicking on a row.
 
-With Ctrl+Click or Shift-Click user can select multiple rows.
+With Shift-Click user can select consecutive rows.
 
-*Same behavior as in 1.6*
+Behavior to be the same as in gmail.
+
+*Behavior in 1.6: single click selects only one row, ctrl-click can add row to select or deselect row, shift-click can select consecutive rows*
 
 #### Map highlight
 
@@ -54,7 +56,40 @@ Only the elements of the current tab are highlighted.
 
 #### Retention of the selection
 
-The selection is kept for a tab.
+The selection is kept for a tab. This means that if a user makes a selection in one tab, goes to an other tab and gets back to the first one, the selection remains the same.
+
+*Same behavior as in 1.6 when `globalSelection` is true*
+
+#### Programmatic selection
+
+A button with menu allows to select all/none or reverse selection. This applies to the current tab only.
+
+![screenshot from 2016-04-19 09 48 29](https://cloud.githubusercontent.com/assets/319774/14631481/e3203ac0-0613-11e6-8163-35370d376ade.png)
+
+*Behavior in 1.6: When setting `globalSelection` to true the selection applies to all tabs. This causes misleading with actions on selection.*
+
+#### Actions on selection
+
+When there is at least one element selected in the current tab, "zoom to selection" and "export as CSV" links appear.
+
+![screenshot from 2016-04-19 10 01 24](https://cloud.githubusercontent.com/assets/319774/14631841/b0cc15ba-0615-11e6-9de2-a51d72c32e7b.png)
+
+*Behavior in 1.6: the actions are available any time even if there's no selection.*
+
+*When no element is selected, all results for current tab can be exported. This is misleading since the button label is "actions on selection".*
+
+If people want to export results, they will most probably find the "select" button and the associated "export link".
+
+#### Auto select
+
+We don't think that auto selecting the first feature is good idea. It's misleading and conflicts with selection retention.
+
+We could possibly propose an "auto select all" feature instead. But it should take retention of selection into account.
+
+#### Max features limit
+
+Each 
+
 
 ![screenshot from 2016-04-15 16 24 06](https://cloud.githubusercontent.com/assets/319774/14564555/573c779c-0327-11e6-8d18-412fa32adbab.png)
 
