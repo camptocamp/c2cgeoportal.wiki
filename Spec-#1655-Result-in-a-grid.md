@@ -84,7 +84,7 @@ If people want to export results, they will most probably find the "select" butt
 
 We don't think that auto selecting the first feature is good idea. It's misleading and conflicts with selection retention.
 
-We could possibly propose an "auto select all" feature instead. But it should take retention of selection into account.
+We could possibly propose an "auto select all" feature instead. But it must take retention of selection into account.
 
 #### Max features limit
 
