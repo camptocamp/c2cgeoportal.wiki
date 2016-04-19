@@ -34,15 +34,15 @@ WFS GetFeature is available if
 - maybe we should check scale range as well ?
 
 To handle the querying we need a `desktopQuery` directive (probably in gmf, depends on overall specificity).
-- listen on map click and call `ngeoQuerier`
+- listen on map click or drag end to call `ngeoQuerier`
 - the querier dispatch, depending of layer config, to right service (WFS or WMS)
-- result are store same way in `ngeoQueryResults`
+- result are stored same way in `ngeoQueryResults`
 
 The `ngeoQuerier` must be changed to manage both kind of service. Also, need to check the input(if it's a point or an array).
 - if point we send either WMS GFI or WFS GF (with a small bbox around the clicked point)
 - if array we send WFS GF only
 
-For both GFI and GF, one request per layer will be send.
+For both GFI and GF, one request per layer will be send. We can then manage count and result separatly and improve user experience.
 
 ## Configuration
 
