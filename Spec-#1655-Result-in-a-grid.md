@@ -14,7 +14,8 @@
 
 ## Layout
 
-![screenshot from 2016-04-15 16 23 50](https://cloud.githubusercontent.com/assets/319774/14564554/572a6a48-0327-11e6-98f3-6507373e0163.png)
+![screenshot from 2016-04-19 11 00 12](https://cloud.githubusercontent.com/assets/319774/14633440/e6c7bbd0-061d-11e6-8438-3a5a0a4139c6.png)
+
 
 ### Nb of results
 
