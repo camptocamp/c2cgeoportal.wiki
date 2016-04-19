@@ -23,7 +23,7 @@ Doc: https://camptocamp.github.io/c2cgeoportal/master/developer/webservices.html
 
 ## Architecture
 
-*TODO*
+See Mobile Background selector
 
 ## Configuration
 
