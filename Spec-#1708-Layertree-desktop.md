@@ -25,6 +25,9 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
  * [ ] Remove Layers block
 
 ## Layout
+
+`validated`
+
 ![layertree_2](https://cloud.githubusercontent.com/assets/319774/14202627/53fb4fe2-f7f9-11e5-8e54-2028230cb9a7.png)
 
 ### Collapse / expand
