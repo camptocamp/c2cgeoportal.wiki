@@ -11,6 +11,10 @@ Simple editing
 ## Layout
 
 
+### Feature selected
+
+The save button is disabled until a modification is made either on geometry or attributes.
+
 ## External Resources
 
 
