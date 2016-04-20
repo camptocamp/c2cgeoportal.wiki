@@ -43,6 +43,9 @@ We should probably have:
 - less class to have the message at the good default places
 - other less classes come from bootstrap
 
+A `notifyService` same as https://github.com/Geoportail-Luxembourg/geoportailv3/blob/master/geoportailv3/static/js/notifyservice.js
+
+But define a `service` instead of a `factory`, and add methods for danger, warning, success etc..
 ## Configuration
 
 All kind of alerts should be supported (ie. http://getbootstrap.com/components/#alerts). The notify service should be able to be called with the type of alert.
