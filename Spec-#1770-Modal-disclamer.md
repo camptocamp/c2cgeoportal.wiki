@@ -15,6 +15,10 @@ Modal disclaimer is an alternative to standard disclaimer (see https://github.co
 
 ## Architecture
 
+- Create a new service like ngeo popup service.
+- Maybe change ngeo Modal directive to have HTML template for modal-body (to set content and title).
+- Update modal style to override boostrap one and do like ngeo popup
+- Modal should be destroyed on closing.
 
 ## Configuration
 
