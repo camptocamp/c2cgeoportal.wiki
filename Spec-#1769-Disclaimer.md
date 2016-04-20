@@ -18,6 +18,12 @@ Disclaimer message should be displayed as dismissible alert boxes in the bottom 
 
 ## Architecture
 
+Same as user message (Notifier), see https://github.com/camptocamp/c2cgeoportal/wiki/Spec-%232072-User-message
+
+- Create a disclaimer service that adds a `<div class="disclaimer"></div>` in body.
+- On user message push, add a dissmissible bootstrap alert message, see http://getbootstrap.com/components/#alerts-dismissible
+- Manage different colors like the notifier
+
 
 ## Configuration
 
