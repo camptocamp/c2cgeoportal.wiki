@@ -45,7 +45,7 @@ With Shift-Click user can select consecutive rows.
 
 Behavior to be the same as in gmail.
 
-*Behavior in 1.6: single click selects only one row, ctrl-click can add row to select or deselect row, shift-click can select consecutive rows*
+*Behavior in 1.6: single click selects only one row, ctrl-click adds row to selection or deselects selected row, shift-click can select consecutive rows*
 
 #### Map highlight
 
