@@ -53,7 +53,9 @@ The selection of the current tab is displayed on the map by highlighting the sel
 
 Only the elements of the current tab are highlighted.
 
-*Behavior in 1.6: When setting `globalSelection` to true, all the selection from all the tab where highlighted on the map. It's better to show on the map what the user can see in the current tab.*
+*Behavior in 1.6: When setting `globalSelection` to true, all the selections from all the tabs are highlighted on the map.*
+
+It's better to show on the map what the user can see in the current tab.
 
 #### Retention of the selection
 
