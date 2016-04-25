@@ -23,7 +23,9 @@ Doc: https://camptocamp.github.io/c2cgeoportal/master/developer/webservices.html
 
 ## Architecture
 
-See Mobile Background selector
+See if mobile background layer directive can be used for desktop.
+If so, then change its name to `gmf-backgroundlayerselector` and use the same directive for both mobile and desktop apps.
+Eventually some css classes will be specific depending on the app.
 
 ## Configuration
 
