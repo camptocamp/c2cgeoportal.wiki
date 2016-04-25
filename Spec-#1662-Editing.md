@@ -10,10 +10,77 @@ Simple editing
 
 ## Layout
 
+![editing](https://cloud.githubusercontent.com/assets/319774/14776730/a27cd1a4-0ac8-11e6-8b26-1b28ecda2fe2.png)
+
+### Select layer
+
+![editing_-_select_layer](https://cloud.githubusercontent.com/assets/319774/14776738/a87d9912-0ac8-11e6-8d0c-08553916c615.png)
+
+The user needs to select a layer before he can edit features. Since we're not using an editing dedicated interface anymore, this will avoid confusion by forcing the user to be more aware of his actions. .
+
+_Behavior in 1.6: Any feature of any editable and visible layer can be selected on the map and edited._
+
+### Layer selected
+
+Once the layer is selected:
+ - the user can select feature on the map or draw a new feature for this layer.
+ - a pen icon appears next to the edited layer in the layer tree.
+ - the user can stop editing.
+
+![editing_-_layer_selected](https://cloud.githubusercontent.com/assets/319774/14776739/aa11c0c8-0ac8-11e6-9791-daa48d3fb322.png)
 
 ### Feature selected
 
-The save button is disabled until a modification is made either on geometry or attributes.
+Once the feature is selected:
+ - The vertices of the geometry appears on the map.
+ - The attributes appears in the right panel. The user can modify them. The type of input depend on the type of attribute.
+ - The save button is disabled until a modification is made either on geometry or attributes.
+
+![editing_-_feature_selected](https://cloud.githubusercontent.com/assets/319774/14776743/ac291b2c-0ac8-11e6-8ce6-e3bceea91e63.png)
+
+### Geometry actions
+
+Once the feature is selected an actions menu may appear where the user clicked. See drawing tools.
+
+If relevant, additional actions (like "cut geometry") may appear in the menu.
+
+![editing_-_geometry_actions](https://cloud.githubusercontent.com/assets/319774/14776746/b061052e-0ac8-11e6-9d40-bb7f8f9c054f.png)
+
+### Actions
+
+If relevant, additional actions may be made available to the user.
+
+![editing_-_actions](https://cloud.githubusercontent.com/assets/319774/14776747/b1cd8464-0ac8-11e6-9465-f1530b736aaa.png)
+
+### Cut geometry
+
+(If relevant) Once the user clicked the "cut geometry" button, the user can:
+ - directly click on the map to select an other polygon,
+ - or activate the draw tool to draw a new polygon.
+
+![editing_-_cut_geometry](https://cloud.githubusercontent.com/assets/319774/14776749/b38e4b1c-0ac8-11e6-9b3f-983a33eeb22f.png)
+
+### Feature modified
+
+Once the feature is modified (either geometry, or attributes), the save button is activated.
+
+![editing_-_feature_modified](https://cloud.githubusercontent.com/assets/319774/14776757/bd04b6a4-0ac8-11e6-8440-bb7904915894.png)
+
+### Unsaved modifications
+
+In case the feature is going to be unselected and there are unsaved modifications, the user is notified.
+ - "continue without saving" will go forward without saving modifications,
+ - "cancel" will close the modal without going further,
+ - "Save" will go forward after saving the modifications.
+
+![editing_-_unsaved_modifications](https://cloud.githubusercontent.com/assets/319774/14776759/c0706bd0-0ac8-11e6-922d-cdb8058d0e9e.png)
+
+### Delete feature
+
+When trying to delete a feature, the user is asked for confirmation.
+
+![editing_-_delete_feature](https://cloud.githubusercontent.com/assets/319774/14776765/c5a6fbb4-0ac8-11e6-810f-635e0aa67b19.png)
+
 
 ## External Resources
 
@@ -62,4 +129,3 @@ Test also on a tablete.
 Same with a snapped layer enable
 
 ## Documents
-
