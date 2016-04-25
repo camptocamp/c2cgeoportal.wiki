@@ -107,18 +107,14 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Edit
 * Select an point layer
 * Create a new point
 * Fill the attributes
-* Save
-
--> feature is added to layer
+* Save -> feature is added to layer
 
 ### Select existing feature
 
 * Click on the map on the new feature
 * The attributes will be open with the right values
 * Move the point
-* Save
-
--> modifications are saved
+* Save -> modifications are saved
 
 ### Cancel modifications
 
@@ -132,7 +128,9 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Edit
 * Click on the map on the feature
 * Delete -> feature is not be visible on the map
 
-Same for a line layer and a polygone layer
+### Miscelaneous
+
+Same for a line layer and a polygon layer
 
 Test also on a tablet.
 
