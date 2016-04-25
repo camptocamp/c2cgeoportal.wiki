@@ -128,6 +128,25 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Edit
 * Click on the map on the feature
 * Delete -> feature is not be visible on the map
 
+### Stop editing
+
+* Select layer to edit
+* Select feature for this layer
+* Stop editing -> Layer is not editable anymore
+
+### Stop editing bis
+
+* Select layer to edit
+* Draw feature
+* Stop editing -> Message notifying for unsaved changes appears
+
+### Stop editing ter
+
+* Select layer to edit
+* Select feature
+* Modify attributes or geometry
+* Stop editing -> Message notifying for unsaved changes appears
+
 ### Miscelaneous
 
 Same for a line layer and a polygon layer
