@@ -23,6 +23,8 @@ Components should have their own messaging system as much as possible. For examp
 
 Any message (warnings, info, errors) should be displayed with a consistent style throughout the application. Developers should use the [bootstrap helper classes](http://getbootstrap.com/css/#helper-classes-colors) (or [alerts](http://getbootstrap.com/components/#alerts)) as much as possible.
 
+![screenshot from 2016-04-25 16 02 10](https://cloud.githubusercontent.com/assets/319774/14786417/1585a37a-0aff-11e6-87da-947a695fe699.png)
+
 The global notification system should be used when:
  - components don't have a dedicated panel,
  - when actions have an influence on several elements of the interface (layertree + map for example), 
