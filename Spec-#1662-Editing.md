@@ -14,11 +14,11 @@ Simple editing
 
 ### Select layer
 
-![editing_-_select_layer](https://cloud.githubusercontent.com/assets/319774/14776738/a87d9912-0ac8-11e6-8d0c-08553916c615.png)
-
 The user needs to select a layer before he can edit features. Since we're not using an editing dedicated interface anymore, this will avoid confusion by forcing the user to be more aware of his actions. .
 
 _Behavior in 1.6: Any feature of any editable and visible layer can be selected on the map and edited._
+
+![editing_-_select_layer](https://cloud.githubusercontent.com/assets/319774/14776738/a87d9912-0ac8-11e6-8d0c-08553916c615.png)
 
 ### Layer selected
 
