@@ -103,28 +103,38 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Edit
 
 ## Exit-criteria
 
+### Create new feature
 * Select an point layer
 * Create a new point
 * Fill the attributes
 * Save
+
+-> feature is added to layer
+
+### Select existing feature
+
 * Click on the map on the new feature
-* The attibutes will be open with the right values
+* The attributes will be open with the right values
 * Move the point
-* Modify them
 * Save
+
+-> modifications are saved
+
+### Cancel modifications
+
 * Click on the map on the feature
-* The attibutes will be open with the new values
+* The attributes will be open with the new values
 * Move the point
-* Modify them
-* Cancel
+* Cancel -> User is notified that modifications are not saved
+
+### Delete feature
+
 * Click on the map on the feature
-* The attibutes will be open with the old values
-* Delete
-* The feature will not be visible on the map
+* Delete -> feature is not be visible on the map
 
 Same for a line layer and a polygone layer
 
-Test also on a tablete.
+Test also on a tablet.
 
 Same with a snapped layer enable
 
