@@ -27,6 +27,30 @@ Attribute (index.html):
 
 https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Permalink.js
 
+### Dropbox
+
+![screenshot from 2016-04-25 16 45 50](https://cloud.githubusercontent.com/assets/319774/14787875/aac38140-0b05-11e6-98ee-00a36049e2bb.png)
+
+Modal window.
+Shareable URL (already shortened?).
+Send link by email (with recipients and message).
+
+### Amazon
+
+![screenshot from 2016-04-25 16 45 10](https://cloud.githubusercontent.com/assets/319774/14787887/b91826ec-0b05-11e6-9e00-30316d3cc421.png)
+
+Modal window.
+Shareable permalink (already shortened).
+Send link by email (with recipients and message).
+
+### Google maps
+
+![screenshot from 2016-04-25 17 05 45](https://cloud.githubusercontent.com/assets/319774/14788410/fb8f18ee-0b07-11e6-871b-d4414220f84f.png)
+
+Modal window.
+URL to copy
+Possibility to shorten.
+
 ## Exit-criteria
 
 * Click on the button
