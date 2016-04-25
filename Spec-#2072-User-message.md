@@ -48,6 +48,9 @@ We should probably have:
 A `notifyService` same as https://github.com/Geoportail-Luxembourg/geoportailv3/blob/master/geoportailv3/static/js/notifyservice.js
 
 But define a `service` instead of a `factory`, and add methods for danger, warning, success etc..
+
+On notifier call, if a element is given then display in this element, otherwise display in body.
+
 ## Configuration
 
 All kind of alerts should be supported (ie. http://getbootstrap.com/components/#alerts). The notify service should be able to be called with the type of alert.
