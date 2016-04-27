@@ -36,6 +36,8 @@ Once the feature is selected:
  - The attributes appears in the right panel. The user can modify them. The type of input depend on the type of attribute.
  - The save button is disabled until a modification is made either on geometry or attributes.
 
+Attribute editing is supposed to work exactly the same as in 1.6. Input can be of type "text", "number", "list of values", etc...
+
 ![editing_-_feature_selected](https://cloud.githubusercontent.com/assets/319774/14776743/ac291b2c-0ac8-11e6-8ce6-e3bceea91e63.png)
 
 ### Geometry actions
