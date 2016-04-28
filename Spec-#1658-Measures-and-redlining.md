@@ -98,19 +98,21 @@ Once the feature is clicked (on the map), a contextual menu with actions appears
 
 If the user selects the feature using the list, a click on the feature allows to show the actions menu.
 
-The action menu is dismissible. If dismissed, it can be displayed once again by clicking on the feature.
+The action menu is dismissed automatically on any click outside the menu. If dismissed, it can be displayed once again by clicking on the feature.
 
-![page_feature_actions_menu 5](https://cloud.githubusercontent.com/assets/319774/13670123/397a9912-e6c8-11e5-9c9f-1547a5ea10d2.png)
+![screenshot from 2016-04-28 17 52 58](https://cloud.githubusercontent.com/assets/319774/14892218/198323b8-0d6a-11e6-8e1f-24b87b140476.png)
 
 #### Modify vertices
 
-Once a feature is selected, the vertices are displayed. Vertices can me moved.
+Once a feature is selected, the vertices are displayed (as well as virtual vertices).
 
-New vertices can be added by simply moving the cursor close to a segment and then drag the vertex which appears.
+Vertices can me moved.
+
+New vertices can be added by simply moving dragging virtual vertices that display at the middle of each segment.
 
 Vertices can be deleted by a simple click without drag. (default OL3 behavior).
 
-![screenshot from 2016-03-07 13 11 55](https://cloud.githubusercontent.com/assets/319774/13569274/5c2ed95e-e467-11e5-919f-e0d9b25968d3.png)
+![screenshot from 2016-04-28 17 54 16](https://cloud.githubusercontent.com/assets/319774/14892247/3f733e1e-0d6a-11e6-807c-60a7c2cb246c.png)
 
 ##### Specific cases
 
