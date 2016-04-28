@@ -8,8 +8,8 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
  * [x] Visible par défaut
  * [x] Grisé quand pas visible
  * [x] Zoom sur visibilité
- * [ ] Ouverture / fermeture des groupes
- * [ ] Définir Ouverture par défaut
+ * [x] Ouverture / fermeture des groupes
+ * [x] Définir Ouverture par défaut
  * [x] Icon de la couche
  * [x] Affichage de la legende
  * [x] Legende ouverte par défaut
@@ -22,7 +22,7 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
  * [x] Metadonnée
  * [ ] <s>Layer disclamer ?</s>
  * [ ] Loading icon
- * [ ] Remove Layers block
+ * [x] Remove Layers block
 
 ## Layout
 
