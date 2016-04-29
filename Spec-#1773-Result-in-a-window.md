@@ -8,6 +8,9 @@
 
 ## Layout
 
+![features_window](https://cloud.githubusercontent.com/assets/319774/14915764/abc6c2ba-0e15-11e6-87e2-ed9c25fb0103.png)
+
+We'll use the same component for displaying query results as in the mobile application. The only difference is that the panel cannot be collapsed or expanded.
 
 ## External Resources
 
