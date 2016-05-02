@@ -22,6 +22,8 @@ User can also type an e-mail address as well as a message so that the link is se
 
 Modal is closed by clicking anywhere on the mask which surrounds the window.
 
+Prototype: https://pgiraud.github.io/ngeo/design_share/examples/contribs/gmf/apps/desktop
+
 ## External Resources
 
 https://camptocamp.github.io/c2cgeoportal/master/developer/webservices.html
