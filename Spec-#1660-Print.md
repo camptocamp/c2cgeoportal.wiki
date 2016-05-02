@@ -97,6 +97,10 @@ Constant in the index.html:
           }
 ```
 
+HTML attributes used to configure the print:
+
+`gmf-print-rotatemask` boolean that serve to define if, on rotation, the map rotate or if it's the mask. If not specified or if the value is something else that `true`, the map will rotates.
+
 ## Implementation Examples
 
 https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Print.js
