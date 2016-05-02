@@ -8,12 +8,22 @@
 
 ## Layout
 
-![features_window](https://cloud.githubusercontent.com/assets/319774/14915764/abc6c2ba-0e15-11e6-87e2-ed9c25fb0103.png)
+![features_window_-_police_1_ filter _2](https://cloud.githubusercontent.com/assets/319774/14959041/dadb62de-108d-11e6-8f40-f912f7110a0a.png)
 
 We'll use the same component for displaying query results as in the mobile application. The only difference is that the panel cannot be collapsed or expanded.
 
-## External Resources
+Also we'll add a filter button with menu allowing user to only show the results for a given layer.
 
+![screenshot from 2016-05-02 17 39 01](https://cloud.githubusercontent.com/assets/319774/14958924/5b72e5f8-108d-11e6-98e1-752958de122f.png)
+![screenshot from 2016-05-02 17 39 43](https://cloud.githubusercontent.com/assets/319774/14958929/5f1a52fe-108d-11e6-8577-a7017af4baef.png)
+![screenshot from 2016-05-02 17 39 53](https://cloud.githubusercontent.com/assets/319774/14958930/5f2d782a-108d-11e6-97e1-2fc815e5916a.png)
+![screenshot from 2016-05-02 17 40 11](https://cloud.githubusercontent.com/assets/319774/14958931/5f36f580-108d-11e6-9449-844032f993e7.png)
+![screenshot from 2016-05-02 17 40 21](https://cloud.githubusercontent.com/assets/319774/14958932/5f3732f2-108d-11e6-9fc0-d57836dcc218.png)
+
+The idea is to keep this simple feature as simple as possible for the end-user.
+The "results in a grid" component is better suited for advanced results rendering.
+
+## External Resources
 
 ## Architecture
 
