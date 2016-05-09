@@ -1,10 +1,11 @@
 ## Features
 
-* [ ] Plug in system to add action function on both view (grid or window)
+* [ ] Plug in system to add action function on grid view only
 * [ ] CSV-Export (as existing in CGXP)
 
 ## Layout
 
+See https://github.com/camptocamp/c2cgeoportal/wiki/Spec-%231655-Result-in-a-grid
 
 ## External Resources
 
