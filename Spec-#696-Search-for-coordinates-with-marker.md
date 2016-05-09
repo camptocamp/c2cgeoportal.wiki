@@ -69,5 +69,7 @@ The following should work in the search field:
 * 1200000 2600000
 * 46.5 6.5
 
+All are as for a text search except that recenter is automatic (no dropdown)
+
 ## Documents
 
