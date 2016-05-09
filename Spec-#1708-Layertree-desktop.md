@@ -194,5 +194,7 @@ WMTS
  * [ ] Definir l'opacité
  * [ ] Affichage de Metadonnée
 
+Miscelaneous
+* Translations are made
 
 ## Documents
