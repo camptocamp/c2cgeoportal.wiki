@@ -83,6 +83,7 @@ Luxembourg Geoportail V3
 * The distance and elevation will be visible on the profile and on the map at the right place
 * Move the mouse on the map along the line
 * The distance and elevation will be visible on the profile and on the map at the right place
+* Translations are made
 
 
 ## Documents
