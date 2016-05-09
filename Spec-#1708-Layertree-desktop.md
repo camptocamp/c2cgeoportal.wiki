@@ -13,15 +13,15 @@ Be aware of the flush and non-flush modes DESKTOP : Transparency, Zoomto, Metada
  * [x] Icon de la couche
  * [x] Affichage de la legende
  * [x] Legende ouverte par défaut
- * [ ] Definir l'opacité "layer interne"
- * [ ] Definir l'opacité "layer externe"
+ * [x] Definir l'opacité "layer interne"
+ * [x] Definir l'opacité "layer externe"
  * [ ] WMS-time curseur
  * [ ] WMS-time date picker
- * [ ] Defninir l'ordre
+ * [x] Defninir l'ordre
  * [ ] <s>Ajout de couches depuis le Full-text search</s>
  * [x] Metadonnée
  * [ ] <s>Layer disclamer ?</s>
- * [ ] Loading icon
+ * [x] Loading icon
  * [x] Remove Layers block
 
 ## Layout
