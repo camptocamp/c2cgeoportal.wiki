@@ -14,6 +14,8 @@ We'll use the same component for displaying query results as in the mobile appli
 
 Also we'll add a filter button with menu allowing user to only show the results for a given layer.
 
+The filter settings are cleared when a new query is done.
+
 ![screenshot from 2016-05-02 17 39 01](https://cloud.githubusercontent.com/assets/319774/14958924/5b72e5f8-108d-11e6-98e1-752958de122f.png)
 ![screenshot from 2016-05-02 17 39 43](https://cloud.githubusercontent.com/assets/319774/14958929/5f1a52fe-108d-11e6-8577-a7017af4baef.png)
 ![screenshot from 2016-05-02 17 39 53](https://cloud.githubusercontent.com/assets/319774/14958930/5f2d782a-108d-11e6-97e1-2fc815e5916a.png)
