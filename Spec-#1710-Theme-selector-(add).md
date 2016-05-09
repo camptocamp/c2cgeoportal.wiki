@@ -39,5 +39,6 @@ Il remplace l'utilisation de la variable `mainCtrl.theme` (a valider)
 * The new "Theme" should be added and the previous one should stay.
 * Reselect on of the previous "Theme".
 * A message should be visible, and ... hidden after a moment.
+* Translations are made
 
 ## Documents
