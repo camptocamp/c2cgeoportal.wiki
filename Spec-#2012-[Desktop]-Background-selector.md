@@ -43,6 +43,7 @@ https://github.com/camptocamp/ngeo/compare/master...pgiraud:desktop_background?e
 * The background should change
 * Select Blank layer
 * We should have en blank background
+* Translations are made
 
 ## Documents
 
