@@ -38,7 +38,7 @@ admin_interface:
 * In the vars.yaml define:
 ```yaml
 servers:
-   test: http://examle.com/test
+   test: http://example.com/test
 ```
 * In the admin interface add a metadata
 * In the we will get the right value
