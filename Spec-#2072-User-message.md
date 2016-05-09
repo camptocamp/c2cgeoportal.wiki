@@ -66,6 +66,7 @@ All kind of alerts should be supported (ie. http://getbootstrap.com/components/#
 * A message will be display.
 * Wait.
 * The message will be hidden.
+* Translations are made
 
 ## Documents
 
