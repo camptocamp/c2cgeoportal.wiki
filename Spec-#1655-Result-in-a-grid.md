@@ -152,17 +152,17 @@ https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?grid
 
 ## Exit-criteria
 
-* Select more than one layer in the layer tree.
-* Do a query on features of more than one layer.
-* The features should be display in deferent tabs.
-* In a tab we should have a table.
-* We should be able to sort on a column.
-* Select a line in the table.
-* The corresponding feature should be visible on the map.
-* Double click on  a feature.
-* The map should center on the feature.
-* If using the Ctrl-drag on many features  we should have a message like:
-  maximal number of results (200) - number of results: 7454 - 136 results (in the current tab) 
+1. Select more than one layer in the layer tree.
+1. Do a query on features of more than one layer.
+1. The features should be display in deferent tabs.
+1. In a tab we should have a table.
+1. We should be able to sort on a column.
+1. Select a line in the table.
+1. The corresponding feature should be visible on the map.
+1. Double click on  a feature.
+1. The map should center on the feature.
+1. If using the Ctrl-drag on many features  we should have a message like:
+1. maximal number of results (200) - number of results: 7454 - 136 results (in the current tab) 
 
 
 ## Documents
