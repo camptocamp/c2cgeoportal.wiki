@@ -22,6 +22,10 @@ User can also type an e-mail address as well as a message so that the link is se
 
 Modal is closed by clicking anywhere on the mask which surrounds the window.
 
+Using a modal instead of a right panel has two advantages:
+ - it prevents issues with the url shortener (ie. not up-to-date urls, or too much url generated),
+ - it leaves space for the for fields.
+
 Prototype: https://pgiraud.github.io/ngeo/design_share/examples/contribs/gmf/apps/desktop
 
 ## External Resources
