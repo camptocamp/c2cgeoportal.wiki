@@ -53,6 +53,7 @@ Layer UI Metadata:
 * No disclamer
 * Select a base layer layer
 * Disclamer
+* Translations are made
 
 ## Documents
 
