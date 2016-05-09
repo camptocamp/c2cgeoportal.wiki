@@ -67,6 +67,7 @@ The integrator is able to decide if the info bar is expanded (open) or collapsed
 * See the new value
 * Right click on the map
 * Be able to see and select the coordinates, and the elevation
+* Translations are made
 
 ## Documents
 
