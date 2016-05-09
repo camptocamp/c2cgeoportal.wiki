@@ -43,6 +43,7 @@ Add a `setSize` method in the popup that override the style `max-width`, `width`
 * Do a query on it
 * Click open
 * The window should open (the content dependencies don't work)
+* Translations are made
 
 ## Documents
 
