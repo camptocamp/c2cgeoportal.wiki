@@ -162,6 +162,7 @@ https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?grid
 1. Double click on  a feature.
 1. The map should center on the feature.
 1. If using the Ctrl-drag on many features  we should have a message like: maximal number of results (200) - number of results: 7454 - 136 results (in the current tab) 
+1. Translations are made
 
 
 ## Documents
