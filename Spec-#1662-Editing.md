@@ -157,4 +157,6 @@ Test also on a tablet.
 
 Same with a snapped layer enable
 
+Translations are made
+
 ## Documents
