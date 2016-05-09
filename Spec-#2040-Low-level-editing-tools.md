@@ -84,5 +84,7 @@ edit: {
 * move it
 * Rotate it
 
+* Translations are made
+
 ## Documents
 
