@@ -57,6 +57,7 @@ https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Feat
 * A window should be open with the result.
 * Only the first feature should be open.
 * We should have a way to display a specific feature on the map.
+* Translations are made
 
 ## Documents
 
