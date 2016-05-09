@@ -299,6 +299,8 @@ See ``symbolizers`` for an example.
 
 * Be able to remove one feature or all features.
 
+Translations are made
+
 ## Documents
 
 
