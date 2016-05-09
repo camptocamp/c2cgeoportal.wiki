@@ -78,6 +78,7 @@ Possibility to shorten.
 * Copy the link
 * Open a new tab and past the link
 * We should be forward to the same URL as we will be, and see the same map
+* Translations are made
 
 ## Documents
 
