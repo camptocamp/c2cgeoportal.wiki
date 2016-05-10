@@ -1,17 +1,17 @@
 ## Features
 
-* [ ] Design drawing tool to merge the both tools.
+* [x] Design drawing tool to merge the both tools.
 * [ ] Measure coordinates, length, area and azimut.
-* [ ] Delete one or all the geometries.
-* [ ] Export KML (one or all).
-* [ ] User option to display the final measure.
-* [ ] User option to defined on point: Size and color.
+* [x] Delete one or all the geometries.
+* [x] Export KML (one or all).
+* [x] User option to display the final measure.
+* [x] User option to defined on point: Size and color.
 * [ ] User option to defined on circle: Radius, stroke size and color.
-* [ ] User option to defined on line: Stroke size and color.
-* [ ] User option to defined on polygon: Stroke size and color.
-* [ ] User option to defined on rectangle: Stroke size and color.
-* [ ] User option to defined on label: Title, size and color.
-* [ ] Be able to move, resize (square and circles) and rotate the geometries.
+* [x] User option to defined on line: Stroke size and color.
+* [x] User option to defined on polygon: Stroke size and color.
+* [x] User option to defined on rectangle: Stroke size and color.
+* [x] User option to defined on label: Title, size and color.
+* [x] Be able to move, resize (square and circles) and rotate the geometries.
 * [ ] For desktop and tablet (?)
 * [ ] Add tooltips to buttons with icons.
 
