@@ -5,6 +5,8 @@
 
 ## Layout
 
+`validated`
+
 See https://github.com/camptocamp/c2cgeoportal/wiki/Spec-%231655-Result-in-a-grid
 
 ## External Resources
