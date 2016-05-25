@@ -16,11 +16,11 @@ Also we'll add a filter button with menu allowing user to only show the results 
 
 The filter settings are cleared when a new query is done.
 
-![screenshot from 2016-05-02 17 39 01](https://cloud.githubusercontent.com/assets/319774/14958924/5b72e5f8-108d-11e6-98e1-752958de122f.png)
-![screenshot from 2016-05-02 17 39 43](https://cloud.githubusercontent.com/assets/319774/14958929/5f1a52fe-108d-11e6-8577-a7017af4baef.png)
-![screenshot from 2016-05-02 17 39 53](https://cloud.githubusercontent.com/assets/319774/14958930/5f2d782a-108d-11e6-97e1-2fc815e5916a.png)
-![screenshot from 2016-05-02 17 40 11](https://cloud.githubusercontent.com/assets/319774/14958931/5f36f580-108d-11e6-9449-844032f993e7.png)
-![screenshot from 2016-05-02 17 40 21](https://cloud.githubusercontent.com/assets/319774/14958932/5f3732f2-108d-11e6-9fc0-d57836dcc218.png)
+![features_window_-_police_1_ filter _2](https://cloud.githubusercontent.com/assets/319774/15537733/50e8bb24-2278-11e6-8389-1cc9b0682584.png)
+![features_window_-_police_1_ filter _3](https://cloud.githubusercontent.com/assets/319774/15537732/50e555ba-2278-11e6-9fa8-2bbd0fdb2ec2.png)
+![features_window_-_police_2_ filter](https://cloud.githubusercontent.com/assets/319774/15537731/50e5188e-2278-11e6-8c20-7c7cc747c187.png)
+![features_window_-_restaurant_1_ filter](https://cloud.githubusercontent.com/assets/319774/15537735/50fa0848-2278-11e6-9353-ae3e50584d6f.png)
+![features_window_-_restaurant_1_ filter _1](https://cloud.githubusercontent.com/assets/319774/15537734/50f9c8d8-2278-11e6-97e6-9ea966b72b81.png)
 
 The idea is to keep this simple feature as simple as possible for the end-user.
 The "results in a grid" component is better suited for advanced results rendering.
