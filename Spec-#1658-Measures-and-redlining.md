@@ -32,6 +32,10 @@
 Modification of the geometry can be done any time by selecting the feature (either by clicking on the map or by clicking on the element in the list). Selection of features should only be possible when the drawing panel is open (see geoadmin or gmf1.6).
 Selection of features should prevent any query on the map. Query should not be possible when drawing is open.
 
+When selecting a feature clicking in items in the list, if the feature is not visible in the current view extent (even partially) the map should be centered (with pan animation) to the geometry (mid point for lines, interior point for polygons) with no zoom change.
+
+See example: http://plnkr.co/edit/KNTG7OqGZW2sdGbloubK
+
 ### Measure while drawing
 
 Measure is displayed while drawing.
