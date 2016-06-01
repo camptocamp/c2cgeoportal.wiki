@@ -8,6 +8,8 @@
 
 ## Layout
 
+`validated`
+
 ![features_window_-_police_1_ filter _2](https://cloud.githubusercontent.com/assets/319774/14959041/dadb62de-108d-11e6-8f40-f912f7110a0a.png)
 
 We'll use the same component for displaying query results as in the mobile application. The only difference is that the panel cannot be collapsed or expanded.
