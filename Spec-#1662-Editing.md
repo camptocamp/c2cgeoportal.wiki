@@ -10,6 +10,8 @@ Simple editing
 
 ## Layout
 
+`validated`
+
 ![editing](https://cloud.githubusercontent.com/assets/319774/14776730/a27cd1a4-0ac8-11e6-8b26-1b28ecda2fe2.png)
 
 ### Select layer
