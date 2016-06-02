@@ -16,7 +16,7 @@ A text field (readonly) shows the permalink short url. The text of this field is
 
 User can also type an e-mail address as well as a message so that the link is sent by e-mail. Success and error message are displayed in the modal window.
 
-![screenshot from 2016-05-02 11 01 52](https://cloud.githubusercontent.com/assets/319774/14950860/4c7ad502-1055-11e6-958e-13c9a44b1023.png)
+![screenshot from 2016-06-02 14 48 24](https://cloud.githubusercontent.com/assets/319774/15745234/1571e322-28d1-11e6-94f1-94b789e1ddb9.png)
 
 ![screenshot from 2016-05-02 11 06 33](https://cloud.githubusercontent.com/assets/319774/14950982/2259df10-1056-11e6-84e1-0b7a577ccb5b.png)
 
