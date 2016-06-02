@@ -7,12 +7,13 @@
 
 ## Layout
 
-TODO: Add CSV export!
 `validated`
 
-![screenshot from 2016-03-02 15 23 29](https://cloud.githubusercontent.com/assets/319774/13463054/c12ec2c8-e08a-11e5-98f7-360633bcc617.png)
+![localhost-3000-contribs-gmf-apps-desktop-theme-osm-lang en baselayer_ref map 4](https://cloud.githubusercontent.com/assets/319774/15744823/98c59d70-28ce-11e6-90bc-cc93e8276060.png)
 
 The best place to show the profile chart is below the map.
+
+![screenshot from 2016-06-02 14 31 50](https://cloud.githubusercontent.com/assets/319774/15744848/c92fe3e4-28ce-11e6-8fbe-e7b4faa9d632.png)
 
 See https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_profile?expand=1
 
