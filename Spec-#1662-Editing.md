@@ -105,8 +105,16 @@ For each layer, the attributes configuration can be found at (see `layersURL` va
 
 The returned file is a XSD document; this document must be used to build the form.
 
+### Attributes value
 
+To get the attributes value for a specific feature a BBOX query must be made:
+ * `layersURL + layerIdList + '?bbox=minx,miny,max,maxy`
 
+Where layerIdList is the comma separated list of the layer ids (example: `69,70,71`)
+Example:
+ * https://geomapfish-demo.camptocamp.net/2.0/wsgi/layers/71,70,69?bbox=545324,155874,545574,156124
+
+The result is a FeatureCollection and the `properties` object contains the attributes values.
 
 FIXME: add `exclude_properties` paragraph
 
