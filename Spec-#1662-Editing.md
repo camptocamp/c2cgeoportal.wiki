@@ -91,13 +91,9 @@ When trying to delete a feature, the user is asked for confirmation.
 demo:
  * https://geomapfish-demo.camptocamp.net/2.0/edit (login username: admin, password: c2c)
 
-CGXP code:
- * https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Editing.js
-
 ## Architecture
 
 The editable layers must be found in the theme; a layer is editable is it had the `editable` attribute.
-FIXME: waiting confimation from @sbrunner
 
 ### Attributes configuration
 
@@ -113,11 +109,26 @@ Example:
 To get the attributes value for a specific feature a BBOX query must be made:
  * `layersURL + layerIdList + '?bbox=minx,miny,max,maxy`
 
-Where layerIdList is the comma separated list of the layer ids (example: `69,70,71`)
+Where layerIdList is the comma separated list of the editable layer ids (example: `69,70,71`)
 Example:
  * https://geomapfish-demo.camptocamp.net/2.0/wsgi/layers/71,70,69?bbox=545324,155874,545574,156124
 
 The result is a FeatureCollection and the `properties` object contains the attributes values.
+FIXME: how to handle multiple results, take the first one?
+
+
+### Saving changes
+
+Create: 
+ * `POST `layersURL + layerId`
+ * The posted data is a FeatureCollection
+
+Update:
+ * `PUT `layersURL + layerId`
+ * The posted data is a Feature
+
+Delete:
+ * `DELETE `layersURL + layerId + '/' + featureId`
 
 ## Configuration
 
