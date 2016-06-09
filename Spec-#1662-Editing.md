@@ -87,9 +87,11 @@ When trying to delete a feature, the user is asked for confirmation.
 
 
 ## External Resources
-
+https://geomapfish-demo.camptocamp.net/2.0/edit (login username: admin, password: c2c)
 
 ## Architecture
+
+
 
 
 ## Configuration
