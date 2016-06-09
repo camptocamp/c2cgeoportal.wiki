@@ -87,18 +87,27 @@ When trying to delete a feature, the user is asked for confirmation.
 
 
 ## External Resources
+
 https://geomapfish-demo.camptocamp.net/2.0/edit (login username: admin, password: c2c)
 
 ## Architecture
 
+The editable layers must be found in the theme; a layer is editable is it had the `editable` attribute.
 
+### Attributes configuration
 
+For each layer, the attributes configuration can be found at (see `layersURL` variable):
+ * `layersURL + layerId + '/md.xsd'`
+
+The returned file is a XSD document; this document must be used to build the form.
+
+FIXME: add `exclude_properties` paragraph
 
 ## Configuration
 
 Constants (index.html):
-* layersURL: URL to the layers web service.
-* mapserverUrl: The mapserver proxy URL, required when snapping is used.
+* `layersURL`: URL to the layers web service.
+* `mapserverUrl`: The mapserver proxy URL, required when snapping is used.
 
 Layer UI metadata:
 * SnapResolutions: The range on witch one the layer should get the features (snap). If absent the snapping is disable.
