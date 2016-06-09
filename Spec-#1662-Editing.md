@@ -97,6 +97,7 @@ CGXP code:
 ## Architecture
 
 The editable layers must be found in the theme; a layer is editable is it had the `editable` attribute.
+FIXME: waiting confimation from @sbrunner
 
 ### Attributes configuration
 
@@ -104,6 +105,8 @@ For each layer, the attributes configuration can be found at (see `layersURL` va
  * `layersURL + layerId + '/md.xsd'`
 
 The returned file is a XSD document; this document must be used to build the form.
+Example:
+ * https://geomapfish-demo.camptocamp.net/2.0/wsgi/layers/71/md.xsd
 
 ### Attributes value
 
@@ -115,8 +118,6 @@ Example:
  * https://geomapfish-demo.camptocamp.net/2.0/wsgi/layers/71,70,69?bbox=545324,155874,545574,156124
 
 The result is a FeatureCollection and the `properties` object contains the attributes values.
-
-FIXME: add `exclude_properties` paragraph
 
 ## Configuration
 
