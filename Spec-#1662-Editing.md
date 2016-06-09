@@ -88,7 +88,11 @@ When trying to delete a feature, the user is asked for confirmation.
 
 ## External Resources
 
-https://geomapfish-demo.camptocamp.net/2.0/edit (login username: admin, password: c2c)
+demo:
+ * https://geomapfish-demo.camptocamp.net/2.0/edit (login username: admin, password: c2c)
+
+CGXP code:
+ * https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/Editing.js
 
 ## Architecture
 
@@ -100,6 +104,9 @@ For each layer, the attributes configuration can be found at (see `layersURL` va
  * `layersURL + layerId + '/md.xsd'`
 
 The returned file is a XSD document; this document must be used to build the form.
+
+
+
 
 FIXME: add `exclude_properties` paragraph
 
