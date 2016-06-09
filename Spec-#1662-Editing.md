@@ -120,15 +120,15 @@ FIXME: how to handle multiple results, take the first one?
 ### Saving changes
 
 Create: 
- * `POST `layersURL + layerId`
+ * `POST layersURL + layerId`
  * The posted data is a FeatureCollection
 
 Update:
- * `PUT `layersURL + layerId`
+ * `PUT layersURL + layerId`
  * The posted data is a Feature
 
 Delete:
- * `DELETE `layersURL + layerId + '/' + featureId`
+ * `DELETE layersURL + layerId + '/' + featureId`
 
 ## Configuration
 
