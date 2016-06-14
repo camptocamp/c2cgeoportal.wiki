@@ -6,6 +6,8 @@
 
 ## Layout
 
+`validated`
+
 A new button would be added to the right bar. This button is separated to the others since its behavior is different (ie. it doesn't open the right panel).
 
 ![screenshot from 2016-05-02 10 56 39](https://cloud.githubusercontent.com/assets/319774/14950791/ac744fe8-1054-11e6-94be-29bebd58eff3.png)
@@ -27,6 +29,8 @@ Modal is closed by clicking anywhere on the mask which surrounds the window.
 Using a modal instead of a right panel has two advantages:
  - it prevents issues with the url shortener (ie. not up-to-date urls, or too much url generated),
  - it leaves space for the for fields.
+
+When browser URL limit is exceeded, a warning message is displayed. When server limit is exceeded, an error message is displayed ans the permalink isn't generated.
 
 Prototype: https://pgiraud.github.io/ngeo/design_share/examples/contribs/gmf/apps/desktop
 
