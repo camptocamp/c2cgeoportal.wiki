@@ -10,6 +10,7 @@ Simple editing
 
 ## Questions
  - Multi geometry support ?
+ - Do we want to add a new panel for the edition ? in addition to the drawing panel
 
 ## Layout
 
