@@ -8,6 +8,9 @@ Simple editing
 * [ ] Types: string, multi-line string, combobox, ?
 * [ ] Snapping
 
+## Questions
+ - Multi geometry support ?
+
 ## Layout
 
 `validated`
