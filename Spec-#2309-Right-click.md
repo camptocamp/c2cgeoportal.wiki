@@ -4,6 +4,11 @@
 
 ## Layout
 
+After a right click on the map, a popover shows up.
+Values (for altitude) should be empty when the popover is displayed and update as soon as responses from the elevation service are received.
+Popover is dismissed as soon as the user clicks somewhere in the interface (see geoadmin).
+
+![screenshot from 2016-06-21 11 20 38](https://cloud.githubusercontent.com/assets/319774/16224417/49b526b4-37a2-11e6-9ba1-67cc1f4ad4fd.png)
 
 ## External Resources
 
