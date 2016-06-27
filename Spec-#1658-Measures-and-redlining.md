@@ -128,6 +128,18 @@ Circles can be resized. A point should appear when hovering the circle border. W
 
 Nice-to-have: the vertices (of the real polygon) should be hidden when the circle is selected. Though we need to know that the circle is selected (halo?). To be taken into account in a future evolution.
 
+Additional notes for azimut and radius:
+
+We shouldn't propose to display surface for circles, it isn't very relevant. Instead we should propose to display "radius".
+
+![screenshot from 2016-06-27 14 25 56](https://cloud.githubusercontent.com/assets/319774/16379671/3692c764-3c73-11e6-901e-1520fab55ee1.png)
+
+When displaying the radius or the azimut, a segment should be displayed showing the radius.
+The radius label should be displayed at the middle point of the segment.
+The azimut label should be displayed outside of the circle, the label should be positioned so that it never intersects the circle. Ie. align should be "bottom-left" for azimut from 0 to 90°, "top-left" for azimut from 90° to 180°, etc...
+
+When editing a circle, radius and azimut should be displayed only if checkboxes are checked.
+
  - Rectangles:
 
 Vertices of each corner is displayed when feature is selected. Dragging any vertex resizes the rectangle.
