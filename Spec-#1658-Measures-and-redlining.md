@@ -130,7 +130,7 @@ Nice-to-have: the vertices (of the real polygon) should be hidden when the circl
 
 ###### Additional notes for azimut and radius:
 
-We shouldn't propose to display surface for circles, it isn't very relevant. Instead we should propose to display "radius".
+We shouldn't propose to display surface for circles, it isn't very relevant. Instead we should propose to display "radius a azimut".
 
 ![screenshot from 2016-06-27 14 25 56](https://cloud.githubusercontent.com/assets/319774/16379671/3692c764-3c73-11e6-901e-1520fab55ee1.png)
 
@@ -139,6 +139,8 @@ The radius label should be displayed at the middle point of the segment.
 The azimut label should be displayed outside of the circle, the label should be positioned so that it never intersects the circle. Ie. align should be "bottom-left" for azimut from 0 to 90°, "top-left" for azimut from 90° to 180°, etc...
 
 When editing a circle, radius and azimut should be displayed only if checkboxes are checked.
+
+When editing a circle, the user can still drag any point in the circle circumference. If the azimut is displayed then the point dragged is directly used for the new azimut.
 
  - Rectangles:
 
