@@ -128,7 +128,7 @@ Circles can be resized. A point should appear when hovering the circle border. W
 
 Nice-to-have: the vertices (of the real polygon) should be hidden when the circle is selected. Though we need to know that the circle is selected (halo?). To be taken into account in a future evolution.
 
-Additional notes for azimut and radius:
+###### Additional notes for azimut and radius:
 
 We shouldn't propose to display surface for circles, it isn't very relevant. Instead we should propose to display "radius".
 
