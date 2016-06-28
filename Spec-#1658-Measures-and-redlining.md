@@ -132,6 +132,8 @@ Nice-to-have: the vertices (of the real polygon) should be hidden when the circl
 
 We shouldn't propose to display surface for circles, it isn't very relevant. Instead we should propose to display "radius a azimut".
 
+![screenshot from 2016-06-28 18 02 44](https://cloud.githubusercontent.com/assets/319774/16422994/9cea7740-3d5a-11e6-802d-b50caab57635.png)
+
 ![screenshot from 2016-06-27 14 25 56](https://cloud.githubusercontent.com/assets/319774/16379671/3692c764-3c73-11e6-901e-1520fab55ee1.png)
 
 When displaying the radius or the azimut, a segment should be displayed showing the radius.
