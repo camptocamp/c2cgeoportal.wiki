@@ -21,13 +21,16 @@ See https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_profile?e
 
 Hovering the chart shows the corresponding values (distance and elevation) on the chart as well as in the map and vice-versa.
 
-Multiples lines
+Multiples lines:
+
 ![selection_060](https://cloud.githubusercontent.com/assets/1792111/16577791/74b16d6e-4297-11e6-9927-891585252a09.png)
 
-Multiples lines (on the map)
+Multiples lines (on the map):
+
 ![selection_061](https://cloud.githubusercontent.com/assets/1792111/16577814/9ca3d37a-4297-11e6-9922-c73249583e9f.png)
 
-One line
+One line:
+
 ![selection_062](https://cloud.githubusercontent.com/assets/1792111/16577826/a7142436-4297-11e6-9df5-5e6a84a0e7d9.png)
 
 ### When to show a profile chart?
