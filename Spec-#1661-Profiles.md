@@ -9,9 +9,9 @@
 
 `validated`
 
-![localhost-3000-contribs-gmf-apps-desktop-theme-osm-lang en baselayer_ref map 4](https://cloud.githubusercontent.com/assets/319774/15744823/98c59d70-28ce-11e6-90bc-cc93e8276060.png)
+![selection_058](https://cloud.githubusercontent.com/assets/1792111/16577765/570602c0-4297-11e6-987c-dd9a2d5dbb2f.png)
 
-The best place to show the profile chart is below the map.
+The best place to show the profile chart is below the map. Note that the "Download image" option will be not available in 2.1 (not available on 1.6).
 
 ![screenshot from 2016-06-02 14 31 50](https://cloud.githubusercontent.com/assets/319774/15744848/c92fe3e4-28ce-11e6-8fbe-e7b4faa9d632.png)
 
@@ -21,8 +21,14 @@ See https://github.com/camptocamp/ngeo/compare/master...pgiraud:design_profile?e
 
 Hovering the chart shows the corresponding values (distance and elevation) on the chart as well as in the map and vice-versa.
 
-![profile_chart](https://cloud.githubusercontent.com/assets/319774/13945237/fe0a319c-f00b-11e5-9490-ac44c1fa9e64.png)
-![profile_line](https://cloud.githubusercontent.com/assets/319774/13945209/c35160a2-f00b-11e5-8622-24ae32643590.png)
+Multiples lines
+![selection_060](https://cloud.githubusercontent.com/assets/1792111/16577791/74b16d6e-4297-11e6-9927-891585252a09.png)
+
+Multiples lines (on the map)
+![selection_061](https://cloud.githubusercontent.com/assets/1792111/16577814/9ca3d37a-4297-11e6-9922-c73249583e9f.png)
+
+One line
+![selection_062](https://cloud.githubusercontent.com/assets/1792111/16577826/a7142436-4297-11e6-9df5-5e6a84a0e7d9.png)
 
 ### When to show a profile chart?
 
