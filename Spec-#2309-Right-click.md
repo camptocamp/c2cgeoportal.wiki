@@ -27,7 +27,7 @@ Elevation (Aster): {raster_aster_value} [m]<br />
 <a href='http://maps.google.ch/?ie=UTF8&ll={coord_4326_northern},{coord_4326_eastern}&layer=c&cbll={coord_4326_northern},{coord_4326_eastern}&cbp=12,57.78,,0,8.1' target='_blank'>Google StreetView</a>
 ```
 * And a projections list
-* A raster layers list
+* A raster layers list (not mandatory, all raster layers could be requested, it doesn't hurt)
 
 
 ## Implementation Examples
