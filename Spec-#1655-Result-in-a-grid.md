@@ -145,6 +145,36 @@ Defaults to ``...``.
 on the map when clicking on the rows in the grid (optional).
 Defaults to ``...``.
 
+## Technical:
+No good library was found for our user case (even Angular-UI grid was not usable). So we will start from scratch.
+
+A ngeo component must be created to handle one grid. This component must be able to:
+
+- Receive array of objects (key, value. One level) as datasource.
+- Create and display an array.
+- Select/unselect row.
+- Select/unselect all row from one previously selected row to a new one by holding “shift” on the second select.
+- Select/unselect all row in once.
+- Toggle selected rows.
+- Export the number of selected rows.
+- Notify others components when a row is selected / unselected.
+- Sort array by a column (ascending then descending).
+- Display image, link (…) in a cell.
+- Notify others components double-clicks on a row.
+
+All modification (like sort) should be done on the received datasource directly. So it will be easy to export.
+This component should works event if datasources don't come from a feature and don't need a map. 
+
+Another component will be created in `contribs/gmf` to:
+
+- Watches `ngeo.queryResult` service and create datasources for each source.
+- Each sources with features will create a `ngeo.grid` component in a bootstrap navigation tab.
+- The datasource for each `ngeo.grid` should be the filtered properties of each source 'features.
+- This component manage the highlight, selected rows/features highlight, zoom from a selected row/feature on the map, etc.
+- Displays whitch layer is queryable, fixes a maximum limit of results.
+- Merge different source in one (same structure, see CGXP (concatenateTabs option)).
+- Export selected rows as CSV.
+
 ## Implementation Examples
 
 https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/FeaturesGrid.js
