@@ -197,3 +197,9 @@ https://geomapfish-demo.camptocamp.net/1.6/theme/Transport?grid
 
 ## Documents
 
+
+## Remarks about the implementation
+
+Instead of tabs, [nav pills](http://getbootstrap.com/components/#nav-pills) are used because the planned design does not look that good in practice (see the screenshot below).
+
+![gmf-grid](https://cloud.githubusercontent.com/assets/266474/17326175/d25f7a22-58af-11e6-8369-bcd53b6d34b2.png)
