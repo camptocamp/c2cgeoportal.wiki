@@ -118,12 +118,6 @@ Prototype: https://pgiraud.github.io/ngeo/design_results_grid/examples/contribs/
 
 ## Configuration
 
-* `globalSelection`: If true, selection state are remembered across all result
-tabs when switching tab. Also the "select all", "select none" and "toggle" buttons act on all tabs
-and not only the active tab. Default is false.
-
-* `autoSelectFirst`: If true, the first row of every result grid is automatically selected. Default is true.
-
 * `pointRecenterZoom`: Zoom level to use when recentering on point items (optional).
 
 * `maxFeatures`: Maximum total number of features listed in all grids.
