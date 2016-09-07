@@ -138,14 +138,7 @@ Delete:
 
 Constants (index.html):
 * `layersURL`: URL to the layers web service.
-* `mapserverUrl`: The mapserver proxy URL, required when snapping is used.
-
-Options:
-* tolerance ?
-
-Layer UI metadata:
-* minResolution: The minimum resolution to get features (snap). If absent the snapping is disable.
-* maxResolution: The maximum resolution to get features (snap).
+* `mapserverUrl`: The mapserver proxy URL.
 
 ## Snapping
 
