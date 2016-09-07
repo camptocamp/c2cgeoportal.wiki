@@ -146,9 +146,21 @@ Options:
 Layer UI metadata:
 * minResolution: The minimum resolution to get features (snap). If absent the snapping is disable.
 * maxResolution: The maximum resolution to get features (snap).
-* snapOnEges ?
 
+## Snapping
 
+In order to enable snapping on other layers, the snapped layers must be configured with a specific Metadata: `snapping`. The value should be a javascript object "{}" with the following possible properties:
+* edge (boolean): whether to allow snapping on edges or not,
+* vertex (boolean): whether to allow snapping on vertices or not,
+* tolerance (number): the pixel tolerance.
+
+The presence of this metadata (even if empty) tells that the layer is snappable.
+
+Snapping will work for layers that are visible on the map. min & max resolution has to be taken into account.
+
+Technically it's probably easier to create an `ol.interaction.Snapping` per layer.
+
+See how it has been done in CGXP: https://github.com/camptocamp/cgxp/commit/99c5ae5da7204a7b3ad87f8f3bebe950887c12b2
 
 ## Implementation Examples
 
