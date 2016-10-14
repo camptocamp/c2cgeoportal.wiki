@@ -4,15 +4,18 @@
 
 ## Layout
 
-![query_builder_-_main_layout](https://cloud.githubusercontent.com/assets/319774/19381006/05e53f48-91fa-11e6-91b6-28e9651063fc.png)
-![query_builder_7](https://cloud.githubusercontent.com/assets/319774/19381010/09e2b6de-91fa-11e6-9062-f32e71373860.png)
-![query_builder_8](https://cloud.githubusercontent.com/assets/319774/19381012/0b0b8e00-91fa-11e6-8853-afbb22539c57.png)
-![query_builder_9](https://cloud.githubusercontent.com/assets/319774/19381014/0c0b2072-91fa-11e6-9027-1334bac1b824.png)
-![query_builder_10](https://cloud.githubusercontent.com/assets/319774/19381016/0dc70958-91fa-11e6-8ff6-1928e7eb2d7d.png)
-![query_builder_11](https://cloud.githubusercontent.com/assets/319774/19381020/10a3ec54-91fa-11e6-87d2-be15e0232e38.png)
-![query_builder_12](https://cloud.githubusercontent.com/assets/319774/19381021/11ecd918-91fa-11e6-9863-116116ccb371.png)
-![query_builder_13](https://cloud.githubusercontent.com/assets/319774/19381022/12f44274-91fa-11e6-94a5-568e42d6a1d9.png)
-![query_builder_14](https://cloud.githubusercontent.com/assets/319774/19381025/1410149e-91fa-11e6-9086-ba1b146d154c.png)
+
+![query_builder_-_main_layout](https://cloud.githubusercontent.com/assets/319774/19388378/994c3168-921f-11e6-810a-dd54a28a8c3d.png)
+![query_builder_7](https://cloud.githubusercontent.com/assets/319774/19388370/992eb458-921f-11e6-8422-9dad33fcba39.png)
+![query_builder_8](https://cloud.githubusercontent.com/assets/319774/19388375/993c38b2-921f-11e6-8722-8a0b73a69697.png)
+![query_builder_9](https://cloud.githubusercontent.com/assets/319774/19388374/9939e314-921f-11e6-9ab7-32b7a71dbf2e.png)
+![query_builder_10](https://cloud.githubusercontent.com/assets/319774/19388372/99397a6e-921f-11e6-8b4d-2f1770306105.png)
+![query_builder_11](https://cloud.githubusercontent.com/assets/319774/19388371/9938239e-921f-11e6-8667-7833612c9865.png)
+![query_builder_12](https://cloud.githubusercontent.com/assets/319774/19388373/99396bdc-921f-11e6-89e0-0d1ee5d4f7a0.png)
+![query_builder_13](https://cloud.githubusercontent.com/assets/319774/19388376/9940da5c-921f-11e6-8515-0237398e51e1.png)
+![query_builder_14](https://cloud.githubusercontent.com/assets/319774/19388377/9949b104-921f-11e6-9734-61d802cd0d18.png)
+![query_builder](https://cloud.githubusercontent.com/assets/319774/19388369/991c2a68-921f-11e6-80ac-1d6835b73289.png)
+
 
 ## External Resources
 
