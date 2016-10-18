@@ -58,3 +58,9 @@ The tool activates a `ol.interaction.Draw` for points or `ngeo.interaction.Measu
 
  * added to the multi geom if it doesn't interects with it
  * merged to the multi geom if it intersects with it
+
+**Technical details**
+
+We'll create a `gmf-oe-drawfeature` directive, in which it will create a `gmf-createfeature` directive that's responsible of drawing the features.  When the drawing is completed, the `gmf-oe-drawfeature` will merge or add it to the existing feature.
+
+After a draw, the tool is immediately deactivated, making the modify interaction back to being active.
