@@ -18,7 +18,14 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
  * [ ] Save on close
  * [ ] Contextual menu actions
 
+
+## Multi geometries are required
+
 The OE application requires the saved geometries to be "multi".  So, the tools will expect the types to be multi.
+
+Trying to load a feature in a layer that is not defined as multi should be considered an error.
+
+For the purpose of making this doc simple, all geometries are considered multi.
 
 
 ## JSTS: a JavaScript library to manipulate geometries
@@ -45,7 +52,7 @@ A `ol.interaction.Modify` is the interaction always active by default when none 
 
 ## Draw/Add Geometry
 
-**All multi geometry types**
+**All geometry types**
 
 The tool activates a `ol.interaction.Draw` for points or `ngeo.interaction.Measure` for linestrings and polygons.  The type of geometry being drawn is the same as the type of geometry of the feature, but single (not multi). When the drawing is finished, the drawing is either:
 
