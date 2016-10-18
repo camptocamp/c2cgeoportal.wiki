@@ -66,3 +66,8 @@ The tool activates a `ol.interaction.Draw` for points or `ngeo.interaction.Measu
 We'll create a `gmf-oe-drawfeature` directive, in which it will create a `gmf-createfeature` directive that's responsible of drawing the features.  When the drawing is completed, the `gmf-oe-drawfeature` will merge or add it to the existing feature.
 
 After a draw, the tool is immediately deactivated, making the modify interaction back to being active.
+
+
+## Draw triangle
+
+todo...
