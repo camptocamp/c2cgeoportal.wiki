@@ -5,18 +5,18 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
 
 ## Features
 
- [ ] Geometry modifications using vertices
- [ ] Draw/Add geometry
- [ ] Draw triangle
- [ ] Erase by drawing
- [ ] Geometry modifications using other source
-  [ ] Copy from
-  [ ] Delete from
- [ ] Undo
- [ ] Delete all
- [ ] Save
- [ ] Save on close
- [ ] Contextual menu actions
+ * [ ] Geometry modifications using vertices
+ * [ ] Draw/Add geometry
+ * [ ] Draw triangle
+ * [ ] Erase by drawing
+ * [ ] Geometry modifications using other source
+  * [ ] Copy from
+  * [ ] Delete from
+ * [ ] Undo
+ * [ ] Delete all
+ * [ ] Save
+ * [ ] Save on close
+ * [ ] Contextual menu actions
 
 The OE application requires the saved geometries to be "multi".  So, the tools will expect the types to be multi.
 
