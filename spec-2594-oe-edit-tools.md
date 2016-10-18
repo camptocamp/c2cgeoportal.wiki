@@ -1,3 +1,52 @@
 # Specifications for "ObjectEditing: Edit Tools"
 
 See https://github.com/camptocamp/c2cgeoportal/issues/2594
+
+
+## Features
+
+ [ ] Geometry modifications using vertices
+ [ ] Draw/Add geometry
+ [ ] Draw triangle
+ [ ] Erase by drawing
+ [ ] Geometry modifications using other source
+  [ ] Copy from
+  [ ] Delete from
+ [ ] Undo
+ [ ] Delete all
+ [ ] Save
+ [ ] Save on close
+ [ ] Contextual menu actions
+
+The OE application requires the saved geometries to be "multi".  So, the tools will expect the types to be multi.
+
+## Geometry modifications using vertices
+
+**All geometry types**
+
+When the application loads, the feature is centered on the map and is already "selected", i.e. its vertices are already shown and ready to be moved around. That is the default 'state'.  Activating any other tool removes the vertices.  When no tool is active, the vertices reappear.
+
+A `ol.interaction.Modify` is the interaction always active by default when none of the others are active and the feature is always considered selected in that case.
+
+
+## JSTS: a JavaScript library to manipulate geometries
+
+The OE tools will require manipulation of geometry, such as: merge, intersect, etc. It would be best to use a client-side library for this to allow a simpler way to undo the changes.
+
+Library: JSTS
+
+ * https://github.com/bjornharrtell/jsts
+ * http://bjornharrtell.github.io/jsts/
+ * https://www.npmjs.com/package/jsts
+ * http://openlayers.org/en/latest/examples/jsts.html
+ * http://bjornharrtell.github.io/jsts/1.2.1/doc/
+
+
+## Draw/Add Geometry
+
+**All multi geometry types**
+
+The tool activates a `ol.interaction.Draw` for points or `ngeo.interaction.Measure` for linestrings and polygons.  The type of geometry being drawn is the same as the type of geometry of the feature, but single (not multi). When the drawing is finished, the drawing is either:
+
+ * added to the multi geom if it doesn't interects with it
+ * merged to the multi geom if it intersects with it
