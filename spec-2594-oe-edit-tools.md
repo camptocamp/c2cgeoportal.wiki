@@ -20,14 +20,6 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
 
 The OE application requires the saved geometries to be "multi".  So, the tools will expect the types to be multi.
 
-## Geometry modifications using vertices
-
-**All geometry types**
-
-When the application loads, the feature is centered on the map and is already "selected", i.e. its vertices are already shown and ready to be moved around. That is the default 'state'.  Activating any other tool removes the vertices.  When no tool is active, the vertices reappear.
-
-A `ol.interaction.Modify` is the interaction always active by default when none of the others are active and the feature is always considered selected in that case.
-
 
 ## JSTS: a JavaScript library to manipulate geometries
 
@@ -40,6 +32,15 @@ Library: JSTS
  * https://www.npmjs.com/package/jsts
  * http://openlayers.org/en/latest/examples/jsts.html
  * http://bjornharrtell.github.io/jsts/1.2.1/doc/
+
+
+## Geometry modifications using vertices
+
+**All geometry types**
+
+When the application loads, the feature is centered on the map and is already "selected", i.e. its vertices are already shown and ready to be moved around. That is the default 'state'.  Activating any other tool removes the vertices.  When no tool is active, the vertices reappear.
+
+A `ol.interaction.Modify` is the interaction always active by default when none of the others are active and the feature is always considered selected in that case.
 
 
 ## Draw/Add Geometry
