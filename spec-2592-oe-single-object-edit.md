@@ -13,6 +13,11 @@
   * [ ] The south panel is for the query results
  * [ ] Theme selection
 
+Tools that will not be added (noteworthy):
+
+ * Theme selector
+ * Search
+
 ## Layout
 
 Todo
@@ -25,3 +30,8 @@ The application will not have any theme selector.  Instead, as single theme is c
 ## BackgroundLayer selector
 
 The application will introduce the background layer selector tool. How it's added will be similar to the GMF desktop applications.
+
+
+## Editing panel
+
+The editing panel should be active (opened), by default.
