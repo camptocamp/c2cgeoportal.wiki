@@ -52,7 +52,8 @@ We will have a directive responsible of assembling all the components required t
  * create the `ngeo.interaction.Rotate` interaction
  * make sure only one of the above two can be active at a time
  * manage the save, delete and undo actions (detailed later in this doc.)
- * collect the list of layers that can be used for copy
+ * manage the saving on close (detailed later in this doc.)
+ * collect the list of layers that can be used for copy (copy from, delete from)
 
 
 ## Geometry modifications using vertices
@@ -100,7 +101,7 @@ The directive will receive as arguments:
  * feature (ol.Feature)
 
 
-## Draw/Add Geometry
+## Editing tool: Draw/Add Geometry
 
 **All geometry types**
 
@@ -116,7 +117,7 @@ We'll create a `gmf-objecteditingtooldraw` directive, in which it will create a 
 After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.
 
 
-## Draw triangle
+## Editing tool: Draw triangle
 
 **Polygon only**
 
@@ -141,32 +142,32 @@ We'll create a `gmf-objecteditingtooldrawregularpolygonfromclick` directive resp
 After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.
 
 
-## Eraser
+## Editing tool: Eraser
 
 todo
 
 
-## Copy from
+## Editing tool: Copy from
 
 todo
 
 
-## Delete From
+## Editing tool: Delete From
 
 todo
 
 
-## Undo
+## Action: Undo
 
 todo
 
 
-## Delete all
+## Action: Delete all
 
 todo
 
 
-## Save
+## Action: Save
 
 todo
 
