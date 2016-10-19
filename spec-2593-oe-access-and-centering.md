@@ -8,6 +8,7 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2593
  * [ ] Get feature to edit
  * [ ] Set map center
  * [ ] Set user
+ * [ ] Set timestamp
 
 
 ## Original Description
