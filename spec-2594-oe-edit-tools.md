@@ -90,7 +90,7 @@ All of the editing tools (buttons) will be assembled into a single directive: `g
 
  * creating all tools, each taking the form of child directives
  * managing the activation of only one of the tools at a time
- * applying what to do with each features returned by each tool, for example with the draw tool, the `gmf-oe-tools` will be responsible of picking the feature drawn and merge/add it to the existing feature
+ * applying what to do with each features returned by each tool, for example with the draw tool, the `gmf-objecteditingtools` will be responsible of picking the feature drawn and merge/add it to the existing feature
  * managing the style of the feature
 
 The directive will have an `active` property to make it exclusive with the modify feature interaction.
