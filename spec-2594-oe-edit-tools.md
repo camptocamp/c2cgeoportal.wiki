@@ -8,6 +8,7 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
 ## Features
 
  * [ ] Geometry modifications using vertices
+ * [ ] Contextual menu actions
  * [ ] Draw/Add geometry
  * [ ] Draw triangle
  * [ ] Erase by drawing
@@ -18,7 +19,6 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
  * [ ] Delete all
  * [ ] Save
  * [ ] Save on close
- * [ ] Contextual menu actions
 
 
 ## Multi geometries are required
@@ -141,11 +141,16 @@ todo
 todo
 
 
+## Delete all
+
+todo
+
+
 ## Save
 
 todo
 
 
-## Delete
+## Save on close
 
 todo
