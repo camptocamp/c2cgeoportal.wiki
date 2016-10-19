@@ -214,7 +214,11 @@ We need to make sure that MultiGeometry are supported by the server.
 
 ## Save on close
 
-todo
+When closing the page, unsaved modifications are saved.
+
+**Technical details**
+
+The `gmf-objectediting` will be responsible of doing this.  On "unload" event of the page, a save request is immediately made.
 
 
 ## Styling
