@@ -47,7 +47,11 @@ Library: JSTS
 
 We will have a directive responsible of assembling all the components required to do the tool.  This will be the `gmf-objectediting` directive.  It will be responsible of:
 
- * creating the `gmf-objectediting-tools`
+ * creating the `gmf-objecteditingtools` directive
+ * create the `ol.interaction.Modify` interaction
+ * make sure only one of the above two can be active at a time
+ * manage the save, delete and undo actions (detailed later in this doc.)
+ * collect the list of layers that can be used for copy
 
 
 ## Geometry modifications using vertices
@@ -68,6 +72,12 @@ All of the editing tools (buttons) will be assembled into a single directive: `g
  * applying what to do with each features returned by each tool, for example with the draw tool, the `gmf-oe-tools` will be responsible of picking the feature drawn and merge/add it to the existing feature
 
 The directive will have an `active` property to make it exclusive with the modify feature interaction.
+
+The directive will receive as arguments:
+
+ * active {boolean}
+ * copyLayers {Array.<ngeo.TreeCtrls>}
+ * feature (ol.Feature)
 
 
 ## Draw/Add Geometry
@@ -109,3 +119,33 @@ On click on the map, the polygon is created internally and propagated using even
 We'll create a `gmf-objecteditingtooldrawregularpolygonfromclick` directive responsible of creating the interaction and setting its options.
 
 After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.
+
+
+## Eraser
+
+todo
+
+
+## Copy from
+
+todo
+
+
+## Delete From
+
+todo
+
+
+## Undo
+
+todo
+
+
+## Save
+
+todo
+
+
+## Delete
+
+todo
