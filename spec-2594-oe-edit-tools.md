@@ -1,7 +1,5 @@
 # Specifications for "ObjectEditing: Edit Tools"
 
-**Work still in progress**
-
 See https://github.com/camptocamp/c2cgeoportal/issues/2594
 
 
