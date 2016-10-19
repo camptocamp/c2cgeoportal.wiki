@@ -43,6 +43,13 @@ Library: JSTS
  * http://bjornharrtell.github.io/jsts/1.2.1/doc/
 
 
+## Main editing directive
+
+We will have a directive responsible of assembling all the components required to do the tool.  This will be the `gmf-objectediting` directive.  It will be responsible of:
+
+ * creating the `gmf-objectediting-tools`
+
+
 ## Geometry modifications using vertices
 
 **All geometry types**
@@ -54,7 +61,7 @@ A `ol.interaction.Modify` is the interaction always active by default when none 
 
 ## Editing tools
 
-All of the editing tools (buttons) will be assembled into a single directive: `gmf-oe-tools`.  The directive will be responsible of:
+All of the editing tools (buttons) will be assembled into a single directive: `gmf-objecteditingtools`.  The directive will be responsible of:
 
  * creating all tools, each taking the form of child directives
  * managing the activation of only one of the tools at a time
@@ -74,9 +81,9 @@ The tool activates a `ol.interaction.Draw` for points or `ngeo.interaction.Measu
 
 **Technical details**
 
-We'll create a `gmf-oe-drawfeature` directive, in which it will create a `gmf-createfeature` directive that's responsible of drawing the features.  When the drawing is completed, the `gmf-oe-drawfeature` will merge or add it to the existing feature.
+We'll create a `gmf-objecteditingtooldraw` directive, in which it will create a `gmf-createfeature` directive that's responsible of drawing the features.  When the drawing is completed, the `gmf-objecteditingtooldraw` will merge or add it to the existing feature.
 
-After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-oe-tools` directive.
+After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.
 
 
 ## Draw triangle
@@ -99,6 +106,6 @@ To create the regular polygon: https://github.com/openlayers/ol3/blob/v3.18.2/sr
 
 On click on the map, the polygon is created internally and propagated using events, like any other "Draw" interaction.
 
-We'll create a `gmf-oe-drawregularpolygonfromclick` directive responsible of creating the interaction and setting its options.
+We'll create a `gmf-objecteditingtooldrawregularpolygonfromclick` directive responsible of creating the interaction and setting its options.
 
-After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-oe-tools` directive.
+After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.
