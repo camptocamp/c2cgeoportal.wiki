@@ -49,6 +49,7 @@ We will have a directive responsible of assembling all the components required t
 
  * creating the `gmf-objecteditingtools` directive
  * create the `ol.interaction.Modify` interaction
+ * create the `ngeo.interaction.Rotate` interaction
  * make sure only one of the above two can be active at a time
  * manage the save, delete and undo actions (detailed later in this doc.)
  * collect the list of layers that can be used for copy
@@ -61,6 +62,25 @@ We will have a directive responsible of assembling all the components required t
 When the application loads, the feature is centered on the map and is already "selected", i.e. its vertices are already shown and ready to be moved around. That is the default 'state'.  Activating any other tool removes the vertices.  When no tool is active, the vertices reappear.
 
 A `ol.interaction.Modify` is the interaction always active by default when none of the others are active and the feature is always considered selected in that case.
+
+
+## Context menu action
+
+On 'right-click' on the feature, a contextual menu appear with the following actions
+
+ * Rotate
+ * Delete
+
+This has the same behavior as the exiting editing/draw tools in GMF, with the exception that we do not have the possibility to move the feature.
+
+**Rotate**
+
+ * for Line and Polygons only
+
+**Delete**
+
+ * confirmation before deleting
+ * will do the same action as "Delete all" (see in section below)
 
 
 ## Editing tools
