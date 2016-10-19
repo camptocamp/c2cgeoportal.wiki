@@ -19,6 +19,7 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
  * [ ] Delete all
  * [ ] Save
  * [ ] Save on close
+ * [ ] Styling
 
 
 ## Multi geometries are required
@@ -91,6 +92,7 @@ All of the editing tools (buttons) will be assembled into a single directive: `g
  * creating all tools, each taking the form of child directives
  * managing the activation of only one of the tools at a time
  * applying what to do with each features returned by each tool, for example with the draw tool, the `gmf-oe-tools` will be responsible of picking the feature drawn and merge/add it to the existing feature
+ * managing the style of the feature
 
 The directive will have an `active` property to make it exclusive with the modify feature interaction.
 
@@ -167,7 +169,7 @@ After activating any of the "Copy from" or "Delete from" tool, a drop-down list 
  * Delete from: if the geometry intersects with a part of the exiting feature, what intersects is deleted. Otherwise, nothing happens.
  * Copy from: if the geometry intersects with a part of the existing feature, it is merged with it. Otherwise, it is added to it.
 
-**Technical details.
+**Technical details**
 
 Directive: `gmf-objecteditingtoolcopy`
 
@@ -176,7 +178,7 @@ The same directive is defined twice for the same purpose: fetch the feature usin
 
 ## Action: Undo
 
-todo
+Clicking on the "undo" action button will revert the last unsaved change that was made to the geometry. 
 
 
 ## Action: Delete all
@@ -192,3 +194,17 @@ todo
 ## Save on close
 
 todo
+
+
+## Styling
+
+Unsaved modifications have to be drawn differently than the saved objects.
+
+ * saved modifications (no modifications made): color is green
+ * unsaved modifications: color is red
+
+**Technical details**
+
+Modification states will be managed in the `gmf-objectediting` directive. The default style is: "saved modifications". As soon as there are unsaved modifications, we change the style to "unsaved modifications".
+
+We'll store the modifications in an array. We'll watch that array. If empty: no modifications, else there are. We apply the style according to that.
