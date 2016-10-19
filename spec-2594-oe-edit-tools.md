@@ -81,8 +81,7 @@ This has the same behavior as the exiting editing/draw tools in GMF, with the ex
 
 **Delete**
 
- * confirmation before deleting
- * will do the same action as "Delete all" (see in section below)
+ * does the same action as "Delete all" (see in section below)
 
 
 ## Editing tools
@@ -178,17 +177,31 @@ The same directive is defined twice for the same purpose: fetch the feature usin
 
 ## Action: Undo
 
-Clicking on the "undo" action button will revert the last unsaved change that was made to the geometry. 
+Clicking on the "undo" action button will revert the last unsaved change that was made to the geometry. Each click go back to the previous unsaved change. When there are no longer any changes, the button is disabled. 
+
+**Technical details**
+
+The `gmf-objectediting` is responsible of watching any modifications that happen to the feature, by any mean. When a change happens, a copy of the geometry in its current state is added to an array: `geometryChanges`.  When the 'undo' action is clicked, we set a flag that tells the directive not to push the next change, that being: set the geometry of the feature to the last one in the array. Then, remove the last change from the array.
 
 
 ## Action: Delete all
 
-todo
+When clicking on this action button, the whole geometry is deleted, i.e. we set it to `null` or an empty geometry.  This is not saved right away, so this can be reverted.  Due to this, there's no need to add a confirmation message.
+
+**Technical details**
+
+Question: see if what's available to do, either set the geometry to null or have an empty one.
 
 
 ## Action: Save
 
-todo
+Clicking on this action button launches a request to save the current modifications. The button is enabled only if there are modifications. After saving, the modifications are cleared.
+
+**Technical details**
+
+The `gmf-editfeature` service will be used to do the save transaction.
+
+We need to make sure that MultiGeometry are supported by the server.
 
 
 ## Save on close
