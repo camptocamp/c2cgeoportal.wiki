@@ -101,6 +101,8 @@ The directive will receive as arguments:
  * copyLayers {Array.<ngeo.TreeCtrls>}
  * feature (ol.Feature)
 
+Todo: style of the buttons
+
 
 ## Editing tool: Draw/Add Geometry
 
