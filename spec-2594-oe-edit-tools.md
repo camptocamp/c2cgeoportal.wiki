@@ -112,6 +112,8 @@ The tool activates a `ol.interaction.Draw` for points or `ngeo.interaction.Measu
 
 **Technical details**
 
+Directive: `gmf-objecteditingtooldraw`
+
 We'll create a `gmf-objecteditingtooldraw` directive, in which it will create a `gmf-createfeature` directive that's responsible of drawing the features.  When the drawing is completed, the `gmf-objecteditingtooldraw` will merge or add it to the existing feature.
 
 After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.
@@ -126,6 +128,8 @@ After activating the tool, a click on the map creates a pre-defined sized triang
 After a draw, the tool is immediately deactivated, making the modify interaction back to being active.
 
 **Technical details**
+
+Directive: `gmf-objecteditingtooldrawregularpolygonfromclick`
 
 We'll create a new interaction in **ngeo**: `ngeo.interaction.DrawRegularPolygonFromClick`.  It will need to be configured with:
 
@@ -144,7 +148,16 @@ After a draw, the tool is immediately deactivated, making the modify interaction
 
 ## Editing tool: Eraser
 
-todo
+**All geometry types**
+
+After activating the tool, the user can draw a polygon on the map.  Once the drawing is completed, if it intersects with the exiting geometry, the section that intersects is deleted.
+
+**Technical details**
+
+Directive: `gmf-objecteditingtooleraser`
+
+A `ngeo.interaction.MeasureArea` will be used to draw the geometry. The action to detect the intersections and delete will be done by the `gmf-objecteditingtools` directive.
+
 
 
 ## Editing tool: Copy from
