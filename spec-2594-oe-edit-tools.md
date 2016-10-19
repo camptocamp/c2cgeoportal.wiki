@@ -230,6 +230,8 @@ Unsaved modifications have to be drawn differently than the saved objects.
  * saved modifications (no modifications made): color is green
  * unsaved modifications: color is red
 
+Note: that all the components of the multi geometry are all of the same color. For example, if we start with a geometry containing a single polygon, it is green.  If we use the Draw tool to add a second polygon next to it, both become red.  Reverting removes the second polygon and we're back to green, or saving instead would make both polygons green.
+
 **Technical details**
 
 Modification states will be managed in the `gmf-objectediting` directive. The default style is: "saved modifications". As soon as there are unsaved modifications, we change the style to "unsaved modifications".
