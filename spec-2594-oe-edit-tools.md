@@ -52,6 +52,17 @@ When the application loads, the feature is centered on the map and is already "s
 A `ol.interaction.Modify` is the interaction always active by default when none of the others are active and the feature is always considered selected in that case.
 
 
+## Editing tools
+
+All of the editing tools (buttons) will be assembled into a single directive: `gmf-oe-tools`.  The directive will be responsible of:
+
+ * creating all tools, each taking the form of child directives
+ * managing the activation of only one of the tools at a time
+ * applying what to do with each features returned by each tool, for example with the draw tool, the `gmf-oe-tools` will be responsible of picking the feature drawn and merge/add it to the existing feature
+
+The directive will have an `active` property to make it exclusive with the modify feature interaction.
+
+
 ## Draw/Add Geometry
 
 **All geometry types**
@@ -65,7 +76,7 @@ The tool activates a `ol.interaction.Draw` for points or `ngeo.interaction.Measu
 
 We'll create a `gmf-oe-drawfeature` directive, in which it will create a `gmf-createfeature` directive that's responsible of drawing the features.  When the drawing is completed, the `gmf-oe-drawfeature` will merge or add it to the existing feature.
 
-After a draw, the tool is immediately deactivated, making the modify interaction back to being active.
+After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-oe-tools` directive.
 
 
 ## Draw triangle
@@ -88,4 +99,6 @@ To create the regular polygon: https://github.com/openlayers/ol3/blob/v3.18.2/sr
 
 On click on the map, the polygon is created internally and propagated using events, like any other "Draw" interaction.
 
-We'll create a `gmf-oe-drawregularpolygonfromclick` directive responsible of creating the interaction and setting its options. It's the one responsible of managing the intersections with the existing geometry to merge or add.
+We'll create a `gmf-oe-drawregularpolygonfromclick` directive responsible of creating the interaction and setting its options.
+
+After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-oe-tools` directive.
