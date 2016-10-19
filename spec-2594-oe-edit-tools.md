@@ -215,7 +215,11 @@ Clicking on this action button launches a request to save the current modificati
 
 The `gmf-editfeature` service will be used to do the save transaction.
 
-We need to make sure that MultiGeometry are supported by the server.
+**Questions**
+
+ * We need to make sure that MultiGeometry are supported by the server. Does it?
+ * Does the 'user' (role) need to be sent with the save transaction?
+ * Does the 'timestamp' need to be sent with the save transaction?
 
 
 ## Save on close
