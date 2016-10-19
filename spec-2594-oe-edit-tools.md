@@ -84,6 +84,8 @@ We'll create a new interaction in **ngeo**: `ngeo.interaction.DrawRegularPolygon
  * angle: {number|undefined} The angle of the polygon to create
  * sides: {number|undefined} The number of sides. Defaults to `3`.  Must be >= 3.
 
+To create the regular polygon: https://github.com/openlayers/ol3/blob/v3.18.2/src/ol/interaction/draw.js#L792-L797
+
 On click on the map, the polygon is created internally and propagated using events, like any other "Draw" interaction.
 
 We'll create a `gmf-oe-drawregularpolygonfromclick` directive responsible of creating the interaction and setting its options. It's the one responsible of managing the intersections with the existing geometry to merge or add.
