@@ -20,7 +20,7 @@ Tools that will not be added (noteworthy):
 
 ## Layout
 
-Todo
+Will be the same as the `desktop_alt` application.
 
 ## Theme selection & Layers
 
