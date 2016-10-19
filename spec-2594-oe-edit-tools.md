@@ -174,6 +174,14 @@ Directive: `gmf-objecteditingtoolcopy`
 
 The same directive is defined twice for the same purpose: fetch the feature using WFS.  The merge/add/delete actions are made by the `gmf-objecteditingtools` directive.
 
+The list of layers that can be used to copy with are the ones that:
+
+ * are queryable
+ * have a WFS server configured with it
+
+The WFS requests are made by the directive itself.
+
+**Question**: It often happens that we want to be able to do WFS requests from a specific layer. It happened in the snapping service. We could have a new kind of service for that in which we would do the request using promises and return the features. The code that called the request is reponsible of doing whatever it wants with the features returned.  Thoughts?
 
 ## Action: Undo
 
