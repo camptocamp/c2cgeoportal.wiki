@@ -155,7 +155,7 @@ After a draw, the tool is immediately deactivated, making the modify interaction
 
 **All geometry types**
 
-After activating the tool, the user can draw a polygon on the map.  Once the drawing is completed, if it intersects with the exiting geometry, the section that intersects is deleted.
+After activating the tool, the user can draw a polygon on the map.  Once the drawing is completed, if it intersects with the exiting geometry, the section that intersects is deleted. There is **no** transaction made to the server at this point.
 
 **Technical details**
 
