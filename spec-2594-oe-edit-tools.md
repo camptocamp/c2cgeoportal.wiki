@@ -70,4 +70,20 @@ After a draw, the tool is immediately deactivated, making the modify interaction
 
 ## Draw triangle
 
-todo...
+**Polygon only**
+
+After activating the tool, a click on the map creates a pre-defined sized triangle feature on the map.  When the drawing is completed, the triangle is merged to the existing polygon(s) if it intersects with it or added to the multi geometry if it doesn't.
+
+After a draw, the tool is immediately deactivated, making the modify interaction back to being active.
+
+**Technical details**
+
+We'll create a new interaction in **ngeo**: `ngeo.interaction.DrawRegularPolygonFromClick`.  It will need to be configured with:
+
+ * radius: {number} The radius size in resolution units of the polygon to create
+ * angle: {number|undefined} The angle of the polygon to create
+ * sides: {number|undefined} The number of sides. Defaults to `3`.  Must be >= 3.
+
+On click on the map, the polygon is created internally and propagated using events, like any other "Draw" interaction.
+
+We'll create a `gmf-oe-drawregularpolygonfromclick` directive responsible of creating the interaction and setting its options. It's the one responsible of managing the intersections with the existing geometry to merge or add.
