@@ -5,4 +5,31 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2593
 
 ## Features
 
-Todo
+ * [ ] Get feature to edit
+ * [ ] Set map center
+ * [ ] Set user
+
+
+## Original Description
+
+ * The URL contains a foreign key ID
+  * If the foreign key has an entry in the geodata DB, the application zooms on this object
+  * If the foreign key is not found, zoom on the coordinates passed in the URL
+  * Or on the WFS Permalink in the URL 
+
+![](https://cloud.githubusercontent.com/assets/1632411/19468677/06ef36a2-9518-11e6-91b5-5ed382b70797.png)
+
+
+## Technical details
+
+We will create a service that will be responsible of doing all of the above actions: `gmf-objecteditingmanager`.  It will be responsible of:
+
+ * reading the url and look for the parameters (the actual names may vary): role, id, timestamp
+ * preventing the `gmf-permalink` to do its normal biding until it is ready to let it do so
+ * fetching the foreign record using the id
+ * storing the feature in a angular value service for the `gmf-objectediting` to inject it
+ * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
+ * setting the role in the `gmfUser` service value using what's in the url.
+ * storing the timestamp in an angular value service for the `gmf-objectediting` to inject it. We may end up with only one object, like `gmfUser`, which could contain the feature and timestamp.
+
+NOTE: it is not the responsability of the service to decrypt the data received. We assume that the url contains the parameters that we need and that they are ready to be read.
