@@ -34,3 +34,10 @@ We will create a service that will be responsible of doing all of the above acti
  * storing the timestamp in an angular value service for the `gmf-objectediting` to inject it. We may end up with only one object, like `gmfUser`, which could contain the feature and timestamp.
 
 NOTE: it is not the responsability of the service to decrypt the data received. We assume that the url contains the parameters that we need and that they are ready to be read.
+
+
+## Questions
+
+ * We do not have the layer name or table name of the foreign record. How do we know from where it comes from? This should determine how to fetch the feature.
+
+ * How do we fetch the feature? WFS?
