@@ -160,14 +160,18 @@ A `ngeo.interaction.MeasureArea` will be used to draw the geometry. The action t
 
 
 
-## Editing tool: Copy from
+## Editing tool: Copy or Delete from
 
-todo
+After activating any of the "Copy from" or "Delete from" tool, a drop-down list of layers is shown.  The user can then select one of the layers from the list. The selected layer is the one the request is made from. The user can then click on the map at the location of a feature from the selected layer. The request returns the geometry, which is then used to do the action:
 
+ * Delete from: if the geometry intersects with a part of the exiting feature, what intersects is deleted. Otherwise, nothing happens.
+ * Copy from: if the geometry intersects with a part of the existing feature, it is merged with it. Otherwise, it is added to it.
 
-## Editing tool: Delete From
+**Technical details.
 
-todo
+Directive: `gmf-objecteditingtoolcopy`
+
+The same directive is defined twice for the same purpose: fetch the feature using WFS.  The merge/add/delete actions are made by the `gmf-objecteditingtools` directive.
 
 
 ## Action: Undo
