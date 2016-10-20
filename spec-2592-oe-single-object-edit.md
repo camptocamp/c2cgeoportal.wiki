@@ -6,11 +6,10 @@
  * [ ] Base setup for Style (Less) code
  * [ ] Build tool adjustments (JavaScript, Less, Css)
  * [ ] Application for "Edition" with the following tools:
-  * [ ] West, East and South panels
+  * [ ] West and East panels
   * [ ] 2 empty tools on the right panel for future Query and Editing
   * [ ] Layer tree in the West
   * [ ] BaseLayer switcher
-  * [ ] The south panel is for the query results
  * [ ] Theme selection
 
 Tools that will not be added (noteworthy):
@@ -20,7 +19,7 @@ Tools that will not be added (noteworthy):
 
 ## Layout
 
-Will be the same as the `desktop_alt` application.
+Will be the same as the `desktop_alt` application, with the exception of the query results being shown in a `FeatureWindow` instead of a `FeatureGrid`.
 
 ## Theme selection & Layers
 
