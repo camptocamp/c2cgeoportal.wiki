@@ -8,7 +8,6 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2593
  * [ ] Get feature to edit
  * [ ] Set map center
  * [ ] Set user
- * [ ] Set timestamp
 
 
 ## Original Description
@@ -25,13 +24,12 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2593
 
 We will create a service that will be responsible of doing all of the above actions: `gmf-objecteditingmanager`.  It will be responsible of:
 
- * reading the url and look for the parameters (the actual names may vary): role, id, timestamp
+ * reading the url and look for the parameters (the actual names may vary): role, id
  * preventing the `gmf-permalink` to do its normal biding until it is ready to let it do so
  * fetching the foreign record using the id
  * storing the feature in a angular value service for the `gmf-objectediting` to inject it
  * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
  * setting the role in the `gmfUser` service value using what's in the url.
- * storing the timestamp in an angular value service for the `gmf-objectediting` to inject it. We may end up with only one object, like `gmfUser`, which could contain the feature and timestamp.
 
 NOTE: it is not the responsability of the service to decrypt the data received. We assume that the url contains the parameters that we need and that they are ready to be read.
 
