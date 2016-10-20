@@ -181,11 +181,11 @@ After registering each change from the `ol.interaction.Modify` interaction, we n
 
 ## Action: Delete all
 
-When clicking on this action button, the whole geometry is deleted, i.e. we set it to `null` or an empty geometry.  This is not saved right away, so this can be reverted.  Due to this, there's no need to add a confirmation message.
+When clicking on this action button, first a confirmation message is shown. On confirmation, a DELETE request is sent to delete the feature on the server-side completely.  After doing that, the modifications are cleared (it's not possible to undo after that).
 
 **Technical details**
 
-Question: see if what's available to do, either set the geometry to null or have an empty one.
+We'll keep the `ol.Feature` anyway, but we'll set its geometry to `null`.
 
 
 ## Action: Save
@@ -198,9 +198,8 @@ The `gmf-editfeature` service will be used to do the save transaction.
 
 **Questions**
 
- * We need to make sure that MultiGeometry are supported by the server. Does it?
- * Does the 'user' (role) need to be sent with the save transaction?
-  * **Answer**: no.  We're already logged in so no need to.
+ * ~~We need to make sure that MultiGeometry are supported by the server. Does it?~~ GeoMapFish supports multi geometries, yes.
+ * ~~Does the 'user' (role) need to be sent with the save transaction?~~ No.  We're already logged in so no need to.
 
 
 ## Save on close
@@ -209,7 +208,7 @@ When closing the page, unsaved modifications are saved.
 
 **Technical details**
 
-The `gmf-objectediting` will be responsible of doing this.  On "unload" event of the page, a save request is immediately made.
+The `gmf-objectediting` will be responsible of doing this.  On "unload" event of the page, a save request is immediately made. A request is only made if there are unsaved modifications. Having a `ol.Feature` object with its geometry null is not considered having unsaved modifications.
 
 
 ## Styling
