@@ -6,7 +6,6 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
 ## Features
 
  * [ ] Geometry modifications using vertices
- * [ ] Contextual menu actions
  * [ ] Draw/Add geometry
  * [ ] Draw triangle
  * [ ] Erase by drawing
@@ -64,24 +63,6 @@ When the application loads, the feature is centered on the map and is already "s
 A `ol.interaction.Modify` is the interaction always active by default when none of the others are active and the feature is always considered selected in that case.
 
 Note: if at any moment we have a multi geometry that contains 2 polygons that don't intersect with one an other, at any moment when modifying a vertex if the two polygons intersect, we merge them together.
-
-
-## Context menu action
-
-On 'right-click' on the feature, a contextual menu appear with the following actions
-
- * Rotate
- * Delete
-
-This has the same behavior as the exiting editing/draw tools in GMF, with the exception that we do not have the possibility to move the feature.
-
-**Rotate**
-
- * for Line and Polygons only
-
-**Delete**
-
- * does the same action as "Delete all" (see in section below)
 
 
 ## Editing tools
