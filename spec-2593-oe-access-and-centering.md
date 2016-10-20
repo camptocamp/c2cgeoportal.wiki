@@ -32,7 +32,7 @@ We will create a service that will be responsible of doing all of the above acti
  * preventing the `gmf-permalink` to do its normal biding until it is ready to let it do so
  * fetching the foreign record using the `object_id`, `object_layer` and `object_id_param` using the GeoMapFish protocol
  * if no record is found, we need to create a feature ourself and make sure the next save transaction will be `put` instead of `post`, i.e. insert instead of update.
- * storing the feature in a angular value service for the `gmf-objectediting` to inject it
+ * storing the feature in a angular value service for the `gmf-objectediting` to inject it, i.e. in a `gmfObjectEditingFeature` angular value service.
  * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
  * setting the role in the `gmfUser` service value using what's in the url.
 
