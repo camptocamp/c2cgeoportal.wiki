@@ -166,6 +166,22 @@ The WFS requests are made by the directive itself.
 
 **Question**: It often happens that we want to be able to do WFS requests from a specific layer. It happened in the snapping service. We could have a new kind of service for that in which we would do the request using promises and return the features. The code that called the request is reponsible of doing whatever it wants with the features returned.  Thoughts?
 
+## State
+
+This part is technical only.
+
+We will always have a `ol.Feature` object with a geometry set OR null. The geometry is null when: we're opening the app with a new feature OR after we deleted a feature.  This determines that the next SAVE request has to be an insert.  After a first save, the next ones are updates.
+
+To manage this, we'll use the angular value service: `gmfObjectEditingFeature`:
+
+```
+gmf.gmfObjectEditingFeature = {
+  feature: feature /** @type {ol.Feature} */,
+  new: true // the state can be 'new' or 'existing', so a bool is enough
+}
+```
+
+
 ## Action: Undo
 
 Clicking on the "undo" action button will revert the last unsaved change that was made to the geometry. Each click go back to the previous unsaved change. When there are no longer any changes, the button is disabled. 
