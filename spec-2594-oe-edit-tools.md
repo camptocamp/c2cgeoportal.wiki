@@ -219,6 +219,7 @@ The `gmf-editfeature` service will be used to do the save transaction.
 
  * We need to make sure that MultiGeometry are supported by the server. Does it?
  * Does the 'user' (role) need to be sent with the save transaction?
+  * **Answer**: no.  We're already logged in so no need to.
 
 
 ## Save on close
