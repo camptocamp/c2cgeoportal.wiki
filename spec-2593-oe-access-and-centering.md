@@ -31,11 +31,14 @@ We will create a service that will be responsible of doing all of the above acti
   * `object_id_param` (the name of the id field)
  * preventing the `gmf-permalink` to do its normal biding until it is ready to let it do so
  * fetching the foreign record using the `object_id`, `object_layer` and `object_id_param` using the GeoMapFish protocol
+ * if no record is found, we need to create a feature ourself and make sure the next save transaction will be `put` instead of `post`, i.e. insert instead of update.
  * storing the feature in a angular value service for the `gmf-objectediting` to inject it
  * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
  * setting the role in the `gmfUser` service value using what's in the url.
 
 NOTE: it is not the responsability of the service to decrypt the data received. We assume that the url contains the parameters that we need and that they are ready to be read.
+
+NOTE: on the client-side, we'll always have a `ol.Feature` object.  We'll have to set the store the "state" of the feature, i.e. "new" or "existing" to manage how to do the transactions.
 
 
 ## Questions
