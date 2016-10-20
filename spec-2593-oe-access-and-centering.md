@@ -24,9 +24,13 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2593
 
 We will create a service that will be responsible of doing all of the above actions: `gmf-objecteditingmanager`.  It will be responsible of:
 
- * reading the url and look for the parameters (the actual names may vary): role, id
+ * reading the url and look for the parameters (the actual names may vary):
+  * `role`
+  * `object_id` (the id of the record)
+  * `object_layer` (the name of the layer in which to look for the record)
+  * `object_id_param` (the name of the id field)
  * preventing the `gmf-permalink` to do its normal biding until it is ready to let it do so
- * fetching the foreign record using the id
+ * fetching the foreign record using the `object_id`, `object_layer` and `object_id_param` using the GeoMapFish protocol
  * storing the feature in a angular value service for the `gmf-objectediting` to inject it
  * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
  * setting the role in the `gmfUser` service value using what's in the url.
@@ -36,6 +40,6 @@ NOTE: it is not the responsability of the service to decrypt the data received. 
 
 ## Questions
 
- * We do not have the layer name or table name of the foreign record. How do we know from where it comes from? This should determine how to fetch the feature.
+ * ~~We do not have the layer name or table name of the foreign record. How do we know from where it comes from? This should determine how to fetch the feature.~~ We do now: `object_layer`
 
- * How do we fetch the feature? WFS?
+ * ~~How do we fetch the feature? WFS?~~ No, we'll use the GeoMapFish protocol.
