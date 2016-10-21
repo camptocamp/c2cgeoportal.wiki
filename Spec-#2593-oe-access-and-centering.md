@@ -21,29 +21,30 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2593
 
 ## Technical details
 
-We will create a service that will be responsible of doing all of the above actions: `gmf-objecteditingmanager`.  It will be responsible of:
+New service: `gmf-objecteditingmanager`
 
-Note: we want to do the permalink in the gmf-permalink directly.
+Its responsability is to fetch the feature to edit for the ObjectEditing tool.
 
+Method: `getFeature`:
 
- * reading the url and look for the parameters (the actual names may vary):
-  * `openediting_id` (the id of the record)
-  * `openediting_layer` (the name of the layer in which to look for the record)
-  * `openediting_param` (the name of the id field)
- * preventing the `gmf-permalink` to do its normal biding until it is ready to let it do so
- * fetching the foreign record using the `openediting_id`, `openediting_layer` and `openediting_param` using the GeoMapFish protocol
- * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
+ * @returns: a promise, in which either an `ol.Feature` or `null` is returned
+ * @description:
+  * the method reads the following parameters in the url:
+   * `openediting_id` (the id of the record)
+   * `openediting_layer` (the name of the layer in which to look for the record)
+   * `openediting_param` (the name of the id field)
+  * if one of the parameters is missing, the promise returns `null`, which means that there's no ObjectEditing to enable in that page
+  * if the parameters are set, a request that uses the GeoMapFish protocol is used to fetch the feature
+  * if the request returns a feature, it is returned by the promise
+  * if the request doesn't return anything, a feature with empty geometry is returned by the promise
 
+The `gmf-objecteditingmanager` service has to be injected by the `gmf-permalink` service. From there on, the permalink will call the `getFeature` method and wait for it to return something.  If a feature with geometry is returned, then it is used to recenter the map on it. Otherwise, the default behavior of the permalink takes place.
 
-The following is done in the `gmf-objecteditingmanager`:
- * if no record is found, we need to create a feature ourself and make sure the next save transaction will be `put` instead of `post`, i.e. insert instead of update.
- * storing the feature in a angular value service for the `gmf-objectediting` to inject it, i.e. in a `gmfObjectEditingFeature` angular value service.
+The `gmf-objecteditingmanager` service will also be injected in the `gmf-objectediting` directive for it to get the feature.  This will be done in #2594.
 
 
 NOTE: it is not the responsability of the service to decrypt the data received. We assume that the url contains the parameters that we need and that they are ready to be read.
 Additionally, we assume we are already logged in (the security spec is responsible for that) and we do have a user / role assigned via a cookie.
-
-NOTE: on the client-side, we'll always have a `ol.Feature` object.  We'll have to set the store the "state" of the feature, i.e. "new" or "existing" to manage how to do the transactions.
 
 
 ## Questions
