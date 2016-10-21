@@ -24,25 +24,31 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2593
 
 We will create a service that will be responsible of doing all of the above actions: `gmf-objecteditingmanager`.  It will be responsible of:
 
+Note: we want to do the permalink in the gmf-permalink directly.
+
+
  * reading the url and look for the parameters (the actual names may vary):
-  * `role`
-  * `object_id` (the id of the record)
-  * `object_layer` (the name of the layer in which to look for the record)
-  * `object_id_param` (the name of the id field)
+  * `edit_id` (the id of the record)
+  * `edit_layer` (the name of the layer in which to look for the record)
+  * `edit_param` (the name of the id field)
  * preventing the `gmf-permalink` to do its normal biding until it is ready to let it do so
- * fetching the foreign record using the `object_id`, `object_layer` and `object_id_param` using the GeoMapFish protocol
+ * fetching the foreign record using the `edit_id`, `edit_layer` and `edit_param` using the GeoMapFish protocol
+ * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
+
+
+The following is done in the `gmf-objecteditingmanager`:
  * if no record is found, we need to create a feature ourself and make sure the next save transaction will be `put` instead of `post`, i.e. insert instead of update.
  * storing the feature in a angular value service for the `gmf-objectediting` to inject it, i.e. in a `gmfObjectEditingFeature` angular value service.
- * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
- * setting the role in the `gmfUser` service value using what's in the url.
+
 
 NOTE: it is not the responsability of the service to decrypt the data received. We assume that the url contains the parameters that we need and that they are ready to be read.
+Additionally, we assume we are already logged in (the security spec is responsible for that) and we do have a user / role assigned via a cookie.
 
 NOTE: on the client-side, we'll always have a `ol.Feature` object.  We'll have to set the store the "state" of the feature, i.e. "new" or "existing" to manage how to do the transactions.
 
 
 ## Questions
 
- * ~~We do not have the layer name or table name of the foreign record. How do we know from where it comes from? This should determine how to fetch the feature.~~ We do now: `object_layer`
+ * ~~We do not have the layer name or table name of the foreign record. How do we know from where it comes from? This should determine how to fetch the feature.~~ We do, now: `edit_layer`
 
  * ~~How do we fetch the feature? WFS?~~ No, we'll use the GeoMapFish protocol.
