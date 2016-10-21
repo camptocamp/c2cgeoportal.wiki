@@ -13,7 +13,7 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
   * [ ] Copy from
   * [ ] Delete from
  * [ ] Undo
- * [ ] Delete all
+ * [ ] Delete feature
  * [ ] Save
  * [ ] Save on close
  * [ ] Styling
@@ -196,7 +196,7 @@ Note: We are not sure if the geometry is modified on each mouse move in `ol.inte
 After registering each change from the `ol.interaction.Modify` interaction, we need to check if there are geometries that intersects with one an other. If that's the case, then merge.  We can even replace the last change with this new one to avoid having 2 steps for this.
 
 
-## Action: Delete all
+## Action: Delete feature
 
 When clicking on this action button, first a confirmation message is shown. On confirmation, a DELETE request is sent to delete the feature on the server-side completely.  After doing that, the modifications are cleared (it's not possible to undo after that).
 
@@ -204,7 +204,7 @@ When clicking on this action button, first a confirmation message is shown. On c
 
 We'll keep the `ol.Feature` anyway, but we'll set its geometry to `null`.
 
-Note: It is important that we call this "delete feature" and not "delete all".
+~~Note: It is important that we call this "delete feature" and not "delete all".~~ Done
 
 ## Action: Save
 
