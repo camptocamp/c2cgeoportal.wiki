@@ -12,18 +12,13 @@
   * [ ] BaseLayer switcher
  * [ ] Theme selection
 
-Tools that will not be added (noteworthy):
-
- * Theme selector
- * Search
+We do not remove any specific tools for the moment, as long as it does not interfere with the single object editing.
 
 ## Layout
 
-Will be the same as the `desktop_alt` application, with the exception of the query results being shown in a `FeatureWindow` instead of a `FeatureGrid`.
+Will be the same as the `desktop` application (and not with `desktop_alt`, because the standard configurations are normally put into `desktop`), with the exception of the query results being shown in a `FeatureWindow` instead of a `FeatureGrid`.
 
-## Theme selection & Layers
-
-The application will not have any theme selector.  Instead, as single theme is configured in the main controller  (option through the template of the main directive) which is loaded by the application.  All layers of the theme are loaded 'as-is'.
+Note: we are aiming to implement the tools for editing, and the integration / config at the customer is secondary at this stage.
 
 
 ## BackgroundLayer selector
