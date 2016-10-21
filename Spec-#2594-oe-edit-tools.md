@@ -158,7 +158,12 @@ Directive: `gmf-objecteditingtoolcopy`
 
 The same directive is defined twice for the same purpose: fetch the feature using WMS GetFeatureInfo.  The merge/add/delete actions are made by the `gmf-objecteditingtools` directive.
 
-The list of layers that can be used to copy with are the ones that are queryable.
+The list of layers that can be used to copy with is built like this:
+
+ * on theme initial load, we fetch ALL layers that are queryable AND that have specific config set in ALL themes
+ * the list is static, i.e. it doesn't change even if we toggle on/off layers in the tree or if we load a different theme in the tree
+ * the user can select a layer name from the list and click on the map at a location without the layer being visible or without it being even in the tree
+
 
 The WMS GetFeatureInfo requests are made by the directive itself.
 
