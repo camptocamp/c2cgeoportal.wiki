@@ -16,7 +16,7 @@ We do not remove any specific tools for the moment, as long as it does not inter
 
 ## Layout
 
-Will be the same as the `desktop` application (and not with `desktop_alt`, because the standard configurations are normally put into `desktop`), with the exception of the query results being shown in a `FeatureWindow` instead of a `FeatureGrid`.
+Will be the same as the `desktop` application (and not with `desktop_alt`, because the standard configurations are normally put into `desktop`).  The query results being shown in a `FeatureWindow` instead of a `FeatureGrid`.
 
 Note: we are aiming to implement the tools for editing, and the integration / config at the customer is secondary at this stage.
 
