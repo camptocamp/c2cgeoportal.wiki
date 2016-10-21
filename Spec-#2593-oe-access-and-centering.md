@@ -28,11 +28,11 @@ Note: we want to do the permalink in the gmf-permalink directly.
 
 
  * reading the url and look for the parameters (the actual names may vary):
-  * `edit_id` (the id of the record)
-  * `edit_layer` (the name of the layer in which to look for the record)
-  * `edit_param` (the name of the id field)
+  * `openediting_id` (the id of the record)
+  * `openediting_layer` (the name of the layer in which to look for the record)
+  * `openediting_param` (the name of the id field)
  * preventing the `gmf-permalink` to do its normal biding until it is ready to let it do so
- * fetching the foreign record using the `edit_id`, `edit_layer` and `edit_param` using the GeoMapFish protocol
+ * fetching the foreign record using the `openediting_id`, `openediting_layer` and `openediting_param` using the GeoMapFish protocol
  * doing the initial zoom of the map on the found feature (if any), else let the `gmf-permalink` do its job
 
 
