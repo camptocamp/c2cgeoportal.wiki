@@ -150,10 +150,12 @@ A `ngeo.interaction.MeasureArea` will be used to draw the geometry. The action t
 
 ## Editing tool: Copy or Delete from
 
-After activating any of the "Copy from" or "Delete from" tool, a drop-down list of layers is shown.  The user can then select one of the layers from the list. The selected layer is the one the request is made from. The user can then click on the map at the location of a feature from the selected layer. The request returns the geometry, which is then used to do the action:
+After activating any of the "Copy from" or "Delete from" tool, a drop-down list of layers is shown.  The user can then select one of the layers from the list. The selected layer is the one the request is made from. The user can then click on the map at the location of a feature from the selected layer. A WMS GetFeatureInfo request is made, which returns the geometry that is then used to do the action:
 
  * Delete from: if the geometry intersects with a part of the exiting feature, what intersects is deleted. Otherwise, nothing happens.
  * Copy from: if the geometry intersects with a part of the existing feature, it is merged with it. Otherwise, it is added to it.
+
+If no geometry was returned, do nothing.
 
 **Technical details**
 
@@ -170,8 +172,9 @@ The list of layers that can be used to copy with is built like this:
 
 The WMS GetFeatureInfo requests are made by the directive itself.
 
-**Question**: It often happens that we want to be able to do WFS requests from a specific layer. It happened in the snapping service. We could have a new kind of service for that in which we would do the request using promises and return the features. The code that called the request is reponsible of doing whatever it wants with the features returned.  Thoughts?
- * in general yes, good point! Here we are using WMS GetFeatureInfo though, but maybe there is the same situation with the query.
+**Question**: ~~It often happens that we want to be able to do WFS requests from a specific layer. It happened in the snapping service. We could have a new kind of service for that in which we would do the request using promises and return the features. The code that called the request is reponsible of doing whatever it wants with the features returned.  Thoughts?~~
+ * ~~in general yes, good point! Here we are using WMS GetFeatureInfo though, but maybe there is the same situation with the query.~~
+ * Conclusion: The WMS queries will be made internally (no special service will be made).
 
 ## State
 
