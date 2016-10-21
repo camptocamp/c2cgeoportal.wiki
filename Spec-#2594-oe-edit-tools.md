@@ -45,6 +45,7 @@ Library: JSTS
 
 We will have a directive responsible of assembling all the components required to do the tool.  This will be the `gmf-objectediting` directive.  It will be responsible of:
 
+ * getting the feature
  * creating the `gmf-objecteditingtools` directive
  * create the `ol.interaction.Modify` interaction
  * ~~create the `ngeo.interaction.Rotate` interaction~~ (not needed as we do not have a right click, but might be needed in the future -> influences the next point.)
@@ -53,6 +54,8 @@ We will have a directive responsible of assembling all the components required t
  * manage the saving on close (detailed later in this doc.)
  * collect the list of layers that can be used for copy (copy from, delete from)
  * managing the style of the feature
+
+To get the feature, the `gmf-objecteditingmanager` service will be injected and its `getFeature` method called. That is the point of entry of the directive. No feature means no editing.  A feature IS returned with an empty geometry if call to the server was made and no feature was found.
 
 
 ## Geometry modifications using vertices
@@ -176,16 +179,15 @@ This part is technical only.
 
 We will always have a `ol.Feature` object with a geometry set OR null. The geometry is null when: we're opening the app with a new feature OR after we deleted a feature.  This determines that the next SAVE request has to be an insert.  After a first save, the next ones are updates.
 
-To manage this, we'll use the angular value service: `gmfObjectEditingFeature`:
+To manage this, we'll use an inner property `featureState` in the directive with possible values:
 
-```
-gmf.gmfObjectEditingFeature = {
-  feature: feature /** @type {ol.Feature} */,
-  new: true // the state can be 'new' or 'existing', so a bool is enough
-}
-```
+ * `new`
+ * `existing`
+
 
 Note: the new/existing handling should be done identically as in the standard editing.
+ * answer from @adube: Not exactly. With the standard editing, we don't have an id. In ObjectEditing, we do.
+
 
 ## Action: Undo
 
