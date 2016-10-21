@@ -47,7 +47,7 @@ We will have a directive responsible of assembling all the components required t
 
  * creating the `gmf-objecteditingtools` directive
  * create the `ol.interaction.Modify` interaction
- * create the `ngeo.interaction.Rotate` interaction
+ * ~~create the `ngeo.interaction.Rotate` interaction~~ (not needed as we do not have a right click, but might be needed in the future -> influences the next point.)
  * make sure only one of the above two can be active at a time
  * manage the save, delete and undo actions (detailed later in this doc.)
  * manage the saving on close (detailed later in this doc.)
@@ -155,16 +155,14 @@ After activating any of the "Copy from" or "Delete from" tool, a drop-down list 
 
 Directive: `gmf-objecteditingtoolcopy`
 
-The same directive is defined twice for the same purpose: fetch the feature using WFS.  The merge/add/delete actions are made by the `gmf-objecteditingtools` directive.
+The same directive is defined twice for the same purpose: fetch the feature using WMS GetFeatureInfo.  The merge/add/delete actions are made by the `gmf-objecteditingtools` directive.
 
-The list of layers that can be used to copy with are the ones that:
+The list of layers that can be used to copy with are the ones that are queryable.
 
- * are queryable
- * have a WFS server configured with it
-
-The WFS requests are made by the directive itself.
+The WMS GetFeatureInfo requests are made by the directive itself.
 
 **Question**: It often happens that we want to be able to do WFS requests from a specific layer. It happened in the snapping service. We could have a new kind of service for that in which we would do the request using promises and return the features. The code that called the request is reponsible of doing whatever it wants with the features returned.  Thoughts?
+ * in general yes, good point! Here we are using WMS GetFeatureInfo though, but maybe there is the same situation with the query.
 
 ## State
 
@@ -181,6 +179,7 @@ gmf.gmfObjectEditingFeature = {
 }
 ```
 
+Note: the new/existing handling should be done identically as in the standard editing.
 
 ## Action: Undo
 
@@ -191,6 +190,8 @@ Clicking on the "undo" action button will revert the last unsaved change that wa
 The `gmf-objectediting` is responsible of watching any modifications that happen to the feature, by any mean. When a change happens, a copy of the geometry in its current state is added to an array: `geometryChanges`.  When the 'undo' action is clicked, we set a flag that tells the directive not to push the next change, that being: set the geometry of the feature to the last one in the array. Then, remove the last change from the array.
 
 Each tool have an easy way to detect the change, i.e. it is applied once when the tool is done drawing/fetching the feature and the `gmf-objecteditingtools` applying it.  For the `ol.interaction.Modify`, that's different. A move of a pixel would register a change. To avoid having too many changes, we'll apply them only after a short delay, after a "modification".
+
+Note: We are not sure if the geometry is modified on each mouse move in `ol.interaction.Modify`. To investigate.
 
 After registering each change from the `ol.interaction.Modify` interaction, we need to check if there are geometries that intersects with one an other. If that's the case, then merge.  We can even replace the last change with this new one to avoid having 2 steps for this.
 
@@ -203,6 +204,7 @@ When clicking on this action button, first a confirmation message is shown. On c
 
 We'll keep the `ol.Feature` anyway, but we'll set its geometry to `null`.
 
+Note: It is important that we call this "delete feature" and not "delete all".
 
 ## Action: Save
 
