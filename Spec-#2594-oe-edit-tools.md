@@ -52,6 +52,7 @@ We will have a directive responsible of assembling all the components required t
  * manage the save, delete and undo actions (detailed later in this doc.)
  * manage the saving on close (detailed later in this doc.)
  * collect the list of layers that can be used for copy (copy from, delete from)
+ * managing the style of the feature
 
 
 ## Geometry modifications using vertices
@@ -72,7 +73,7 @@ All of the editing tools (buttons) will be assembled into a single directive: `g
  * creating all tools, each taking the form of child directives
  * managing the activation of only one of the tools at a time
  * applying what to do with each features returned by each tool, for example with the draw tool, the `gmf-objecteditingtools` will be responsible of picking the feature drawn and merge/add it to the existing feature
- * managing the style of the feature
+ * ~~managing the style of the feature~~ See `gmf-objectediting` instead.
 
 The directive will have an `active` property to make it exclusive with the modify feature interaction.
 
