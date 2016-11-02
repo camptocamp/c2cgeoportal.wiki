@@ -31,7 +31,7 @@ Method: `getFeature`:
  * @description:
   * the method reads the following parameters in the url:
    * `openediting_id` (the id of the record)
-   * `openediting_layer` (the name of the layer in which to look for the record)
+   * `openediting_layer` (the ~~name~~ **id** of the layer in which to look for the record)
    * `openediting_param` (the name of the id field)
   * if one of the parameters is missing, the promise returns `null`, which means that there's no ObjectEditing to enable in that page
   * if the parameters are set, a request that uses the GeoMapFish protocol is used to fetch the feature
