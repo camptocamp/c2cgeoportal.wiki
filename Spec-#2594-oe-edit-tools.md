@@ -17,6 +17,7 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
  * [ ] Save
  * [ ] Save on close
  * [ ] Styling
+ * [ ] Refresh WMS layer
 
 
 ## Multi geometries are required
@@ -249,8 +250,15 @@ Unsaved modifications have to be drawn differently than the saved objects.
 
 Note: that all the components of the multi geometry are all of the same color. For example, if we start with a geometry containing a single polygon, it is green.  If we use the Draw tool to add a second polygon next to it, both become red.  Reverting removes the second polygon and we're back to green, or saving instead would make both polygons green.
 
+The fill color must have transparency.
+
 **Technical details**
 
 Modification states will be managed in the `gmf-objectediting` directive. The default style is: "saved modifications". As soon as there are unsaved modifications, we change the style to "unsaved modifications".
 
 We'll store the modifications in an array. We'll watch that array. If empty: no modifications, else there are. We apply the style according to that.
+
+
+## Refresh WMS layer
+
+After save, the according WMS layer must be refreshed.
