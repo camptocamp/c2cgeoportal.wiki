@@ -104,7 +104,7 @@ Directive: `gmf-objecteditingtooldraw`
 
 We'll create a `gmf-objecteditingtooldraw` directive, in which it will create a `gmf-createfeature` directive that's responsible of drawing the features.  When the drawing is completed, the `gmf-objecteditingtooldraw` will merge or add it to the existing feature.
 
-After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.
+After a draw, the tool is ~~immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.~~ kept active.
 
 
 ## Editing tool: Draw triangle
@@ -113,7 +113,7 @@ After a draw, the tool is immediately deactivated, making the modify interaction
 
 After activating the tool, a click on the map creates a pre-defined sized triangle feature on the map.  When the drawing is completed, the triangle is merged to the existing polygon(s) if it intersects with it or added to the multi geometry if it doesn't.
 
-After a draw, the tool is immediately deactivated, making the modify interaction back to being active.
+After a draw, the tool ~~is immediately deactivated, making the modify interaction back to being active.~~ is kept active.
 
 **Technical details**
 
@@ -131,7 +131,7 @@ On click on the map, the polygon is created internally and propagated using even
 
 We'll create a `gmf-objecteditingtooldrawregularpolygonfromclick` directive responsible of creating the interaction and setting its options.
 
-After a draw, the tool is immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.
+After a draw, the tool is ~~immediately deactivated, making the modify interaction back to being active. This is done by the `gmf-objecteditingtools` directive.~~ is kept active.
 
 
 ## Editing tool: Eraser
