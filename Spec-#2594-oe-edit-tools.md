@@ -5,19 +5,31 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
 
 ## Features
 
- * [ ] Geometry modifications using vertices
- * [ ] Draw/Add geometry
- * [ ] Draw triangle
- * [ ] Erase by drawing
- * [ ] Geometry modifications using other source
-  * [ ] Copy from
-  * [ ] Delete from
- * [ ] Undo
- * [ ] Delete feature
- * [ ] Save
- * [ ] Save on close
- * [ ] Styling
- * [ ] Refresh WMS layer
+ * [x] Geometry modifications using vertices
+ * [x] Draw/Add geometry
+ * [x] Draw triangle
+ * [x] Erase by drawing
+ * [x] Geometry modifications using other source
+  * [x] Copy from
+  * [x] Delete from
+ * [x] Undo
+ * [x] Delete feature
+ * [x] Save
+ * [x] Save on close
+ * [x] Styling
+ * [x] Refresh WMS layer
+
+
+## Additionnal features
+
+Here's a list of additionnal features that are a bit technical, but still required to do.
+
+ * [ ] Proper CSS styling of the tools
+ * [ ] Make the radius of the triangles configurable
+ * [ ] Use the proper configuration to obtain the queryable layers (currently, all queryable layers are returned)
+ * [ ] Limit the list of queryable layers to only those of the same geometry type as the feature being edited
+ * [ ] The list of queryable layers should be hidden and only shown when using the "Copy from" or "Delete from" tools.
+ * [ ] Make an 'instersect' query before executing a delete process to avoid pushing 'blank' change states of geometries
 
 
 ## Multi geometries are required
