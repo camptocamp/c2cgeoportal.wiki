@@ -17,6 +17,8 @@
 
 ## Implementation Examples
 
+https://pgiraud.github.io/ngeo/streetview_design/examples/contribs/gmf/apps/desktop_alt
+https://github.com/camptocamp/ngeo/compare/master...pgiraud:streetview_design
 
 ## Exit-criteria
 
