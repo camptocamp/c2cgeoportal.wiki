@@ -6,6 +6,7 @@
 
 
 ![query_builder_-_main_layout](https://cloud.githubusercontent.com/assets/319774/19388378/994c3168-921f-11e6-810a-dd54a28a8c3d.png)
+![screenshot from 2016-11-22 16 22 57](https://cloud.githubusercontent.com/assets/319774/20529430/651d8688-b0d0-11e6-9eb8-299fa6caafc5.png)
 ![query_builder_7](https://cloud.githubusercontent.com/assets/319774/19388370/992eb458-921f-11e6-8422-9dad33fcba39.png)
 ![query_builder_8](https://cloud.githubusercontent.com/assets/319774/19388375/993c38b2-921f-11e6-8722-8a0b73a69697.png)
 ![query_builder_9](https://cloud.githubusercontent.com/assets/319774/19388374/9939e314-921f-11e6-9ab7-32b7a71dbf2e.png)
