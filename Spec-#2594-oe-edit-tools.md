@@ -25,11 +25,11 @@ See https://github.com/camptocamp/c2cgeoportal/issues/2594
 Here's a list of additionnal features that are a bit technical, but still required to do.
 
  * [ ] Proper CSS styling of the tools
- * [ ] Make the radius of the triangles configurable
- * [ ] Use the proper configuration to obtain the queryable layers (currently, all queryable layers are returned)
+ * [x] Make the radius of the triangles configurable
+ * [x] Use the proper configuration to obtain the queryable layers (currently, all queryable layers are returned)
  * [ ] Limit the list of queryable layers to only those of the same geometry type as the feature being edited
- * [ ] The list of queryable layers should be hidden and only shown when using the "Copy from" or "Delete from" tools.
- * [ ] Make an 'instersect' query before executing a delete process to avoid pushing 'blank' change states of geometries
+ * [x] The list of queryable layers should be hidden and only shown when using the "Copy from" or "Delete from" tools.
+ * [x] Make an 'instersect' query before executing a delete process to avoid pushing 'blank' change states of geometries
 
 
 ## Multi geometries are required
