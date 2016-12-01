@@ -4,22 +4,79 @@
 
 ## Layout
 
+The Filters tool will implement existing query builder features:
+ * Configurable list of filterable layers
+ * Criterias combination type (all, one, none)
+ * Automatic build of attributes list (via WFS request)
+ * Operators list depends on attribute type
+ * Value field type depends on attribute type
+ * Spatial filter (point, line, circle, polygon)
+ * WFS requests
 
-![query_builder_-_main_layout](https://cloud.githubusercontent.com/assets/319774/19388378/994c3168-921f-11e6-810a-dd54a28a8c3d.png)
-![screenshot from 2016-11-22 16 22 57](https://cloud.githubusercontent.com/assets/319774/20529430/651d8688-b0d0-11e6-9eb8-299fa6caafc5.png)
+It will also improve it in several ways:
+ * Simplify user experience by adding a directed query, a form that was prepared in advance by an administrator
+ * Be able to query either WMS or WFS. WMS queries result in the display of filtered data on the map
+ * Add an option to save and re-use a query
 
+### Global Tool Integration
+
+The new tool will be added to the right, like other tools. A drop-down list will ask the user to choose a layer to be filtered:
 
 ![query_builder_7](https://cloud.githubusercontent.com/assets/319774/19388370/992eb458-921f-11e6-8422-9dad33fcba39.png)
 
+Another way of selecting the layer to be filtered is to choose the option filter in layertree's layer contextual menu:
 
-![query_builder_15](https://cloud.githubusercontent.com/assets/319774/20531650/b0ccbf8e-b0d7-11e6-8a9b-702e4c7127d5.png)
+![screenshot from 2016-11-22 16 22 57](https://cloud.githubusercontent.com/assets/319774/20529430/651d8688-b0d0-11e6-9eb8-299fa6caafc5.png)
+
+The state of the filter tab is kept when tab is closed and then re-opened.
+
+### WFS/WMS Queries
+
+Configuration will allow to select if a layer will be queried via WMS (filter) or WFS. 
+
+When a WMS layer is selected and a filter applied, the filter stays active only when the filter tab is open. When the filter tab is closed, layer data isn't filtered anymore.
+
+WMS filters add an extra complexity to the features of the existing query builder. The filter itself must be implemented, but also the standard query (when a user clicks on the map) must also be updated as results must be filtered.
+
+### Directed Filter
+
+As soon as a layer is choosen, the directed filter form is displayed. Like in existing query builder, it is possible to choose between all, one or none of the filter criterias:
+
 ![query_builder_8](https://cloud.githubusercontent.com/assets/319774/20531646/b0bb01ae-b0d7-11e6-9400-21e7aec7c3bf.png)
+![query_builder_15](https://cloud.githubusercontent.com/assets/319774/20531650/b0ccbf8e-b0d7-11e6-8a9b-702e4c7127d5.png)
+
+Directed filter will be configured by an administrator. The administrator will choose which attribute will be displayed and which type of attribute it is:
+ * List of values – user will be able to select one or more values
+ * Full-text search – user will be able to enter a keyword
+ * Date – user will be able to enter an interval of dates (via two date pickers)
+
+Selected value(s) is(are) displayed below the form field:
+
 ![query_builder_9](https://cloud.githubusercontent.com/assets/319774/20531648/b0bbf488-b0d7-11e6-86af-afc4383e63b3.png)
 ![query_builder_10](https://cloud.githubusercontent.com/assets/319774/20531645/b0bae8a4-b0d7-11e6-8c71-1151a3c12cec.png)
 ![query_builder_11](https://cloud.githubusercontent.com/assets/319774/20531649/b0bc1742-b0d7-11e6-8dca-8605ce685eb4.png)
+
+### Advanced Filter
+
+Advanced filters implement the features of the existing query builder. The user can select any attribute or the spatial filter:
+
 ![query_builder_12](https://cloud.githubusercontent.com/assets/319774/20531647/b0bb4588-b0d7-11e6-9d28-a8485ce999fd.png)
+
+In this case, the filter is defined using an operator:
+
 ![query_builder_13](https://cloud.githubusercontent.com/assets/319774/20531651/b0cf82d2-b0d7-11e6-8d7c-2e81bb08ced6.png)
 ![query_builder_14](https://cloud.githubusercontent.com/assets/319774/20531652/b0d48a48-b0d7-11e6-948e-f63f6d2173d4.png)
+
+Operators are the same as the existing query builder. For instance, spatial operators are:
+ * Intersects, is inside of, contains
+ * Point, line, circle, polygon
+
+### Saved Filters
+
+The user will be able to save a filter. Everything that was selected (layer, directed filter, advanced filter) is saved in the saved filter. A saved filter can be named and can be deleted. When a saved filter is selected, its filters configuration replaces everything in the form. Saved filters are visible only to the user.
+
+Saved filters are available in a special menu:
+
 ![query_builder](https://cloud.githubusercontent.com/assets/319774/20531644/b0bae84a-b0d7-11e6-9066-e19dd70422af.png)
 
 
