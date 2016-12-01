@@ -24,6 +24,8 @@ The new tool will be added to the right, like other tools. A drop-down list will
 
 ![query_builder_7](https://cloud.githubusercontent.com/assets/319774/19388370/992eb458-921f-11e6-8422-9dad33fcba39.png)
 
+A layer can be filterable or not filterable (configuration). If a user has the right to see a layer, then he has the right to filter it and the layer is listed in the drop-down list.
+
 Another way of selecting the layer to be filtered is to choose the option filter in layertree's layer contextual menu:
 
 ![screenshot from 2016-11-22 16 22 57](https://cloud.githubusercontent.com/assets/319774/20529430/651d8688-b0d0-11e6-9eb8-299fa6caafc5.png)
