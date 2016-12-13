@@ -36,7 +36,7 @@ The state of the filter tab is kept when tab is closed and then re-opened.
 
 Configuration will allow to select if a layer will be queried via WMS (filter) or WFS. 
 
-When a WMS layer is selected and a filter applied, the filter stays active only when the filter tab is open. When the filter tab is closed, layer data isn't filtered anymore.
+When a WMS layer is selected and a filter applied, the filter stays active only when the filter tab is open. When the filter tab is closed, layer data isn't filtered anymore [This behavior has to be confirmed].
 
 WMS filters add an extra complexity to the features of the existing query builder. The filter itself must be implemented, but also the standard query (when a user clicks on the map) must also be updated as results must be filtered.
 
