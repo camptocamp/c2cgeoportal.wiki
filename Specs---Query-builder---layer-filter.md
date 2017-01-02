@@ -87,6 +87,34 @@ Saved filters are available in a special menu:
 
 ## Architecture
 
+### Ui
+
+Nothing special.
+
+Select one layer for filter will trigger 2 requests:
+- layer schema
+- layer filter conf
+
+From both response, build the form:
+
+Main directive in GMF.
+Please create directive as angular [Components](https://docs.angularjs.org/guide/component) (no more directive).
+
+Create a ngeo directive for `QueryBuilderField` that takes
+- >type
+- =binding
+
+Keep a structure for form binding, a javascript object stored in main directive controller (kind of array of rules).
+
+From config request, build the first part of the form with `QueryBuilderField` directives.
+
+###Filtering
+
+Service that builds WFS `getFeature` with `ogc:filters` from the rules array.
+
+Use ngeoQuery and query grid to manage the WFS side filters.
+
+For WMS part, idk yet (SLD or mapserver custom params).
 
 ## Configuration
 
