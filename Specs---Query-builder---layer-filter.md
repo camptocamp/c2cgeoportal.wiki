@@ -84,6 +84,9 @@ Saved filters are available in a special menu:
 
 ## External Resources
 
+describeFeatureType example :
+http://www.ifremer.fr/services/wfs/surveillance_littorale?REQUEST=DescribeFeatureType&SERVICE=WFS&VERSION=1.0.0&TypeName=surval_rephy_historique
+
 
 ## Architecture
 
@@ -96,6 +99,8 @@ Select one layer for filter will trigger 2 requests:
 - layer filter conf (JSON)
 
 From both response, build the form:
+- no format seems to exist to parse describeFeatureType response
+- maybe see https://github.com/camptocamp/ngeo/blob/master/src/ol-ext/format/xsdattribute.js for begining of schema format implementation.
 
 Main directive in GMF.
 Please create directive as angular [Components](https://docs.angularjs.org/guide/component) (no more directive).
