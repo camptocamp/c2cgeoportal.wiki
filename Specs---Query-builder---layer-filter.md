@@ -92,8 +92,8 @@ Saved filters are available in a special menu:
 Nothing special.
 
 Select one layer for filter will trigger 2 requests:
-- layer schema
-- layer filter conf
+- layer describeFeatureType
+- layer filter conf (JSON)
 
 From both response, build the form:
 
@@ -103,6 +103,7 @@ Please create directive as angular [Components](https://docs.angularjs.org/guide
 Create a ngeo directive for `QueryBuilderField` that takes
 - >type
 - =binding
+- >?codeList
 
 Keep a structure for form binding, a javascript object stored in main directive controller (kind of array of rules).
 
@@ -113,14 +114,19 @@ From config request, build the first part of the form with `QueryBuilderField` d
 Service that builds WFS `getFeature` with `ogc:filters` from the rules array.
 
 Use ngeoQuery and query grid to manage the WFS side filters.
+Add parameter for filters in `issue` method, look at [ol3 filters](https://openlayers.org/en/latest/apidoc/ol.format.filter.html), or maybe bind filters to the layers.
 
-For WMS part, idk yet (SLD or mapserver custom params).
-
+**Cautious**: The filters need to be bound with the layer, for the `QueryBox `and `GetFeatureInfo` active only on filtered features.
 ## Configuration
 
 
 ## Implementation Examples
+### Backend WMS
+- API
+https://github.com/geonetwork/core-geonetwork/blob/develop/services/src/main/java/org/fao/geonet/api/sld/SldApi.java
 
+- SLD merge
+https://github.com/geonetwork/core-geonetwork/blob/develop/core/src/main/java/org/geonetwork/map/wms/SLDUtil.java
 
 ## Exit-criteria
 
