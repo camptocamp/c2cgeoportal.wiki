@@ -81,6 +81,7 @@ Saved filters are available in a special menu:
 
 ![query_builder](https://cloud.githubusercontent.com/assets/319774/20531644/b0bae84a-b0d7-11e6-9066-e19dd70422af.png)
 
+The filters will be saved in the local storage and will not be exposed by the permalink.
 
 ## External Resources
 
@@ -122,8 +123,21 @@ Use ngeoQuery and query grid to manage the WFS side filters.
 Add parameter for filters in `issue` method, look at [ol3 filters](https://openlayers.org/en/latest/apidoc/ol.format.filter.html), or maybe bind filters to the layers.
 
 **Cautious**: The filters need to be bound with the layer, for the `QueryBox `and `GetFeatureInfo` active only on filtered features.
+
+
 ## Configuration
 
+A functionality `FilterableLayers` will provide for each users the list of layers who will be present in the interface.
+
+A layer metadata `EnumeratedAttributes` will provide the list of attribute who is enumerated.
+
+A layer metadata `DirectedFilterAttribute` will provide let list of attributes who is uses as directed filter.
+
+In the `vars` file we configure the enumerated attributes, see: https://camptocamp.github.io/c2cgeoportal/2.1/integrator/legacy_querier.html#configuration
+
+The full attributes list and types will be configured in the mapfile and provides throw the `WFS/DescribeFeature`.
+
+The displayed elements, attribute (already done) and enumerated attributes (TODO), will be provided by the i18n infrastructure.
 
 ## Implementation Examples
 ### Backend WMS
