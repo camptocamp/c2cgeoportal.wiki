@@ -98,8 +98,10 @@ And then apply the filter to see the result.
 ![spatial_filter_final_2](https://cloud.githubusercontent.com/assets/319774/22733207/34b552a6-edf1-11e6-980b-8f5f958f19c5.png)
 
 Once the geometry is drawn or by clicking the "geometry" dropdown button again, the user is able to:
- - modify the "comparison type" provided it's compatible with the geometry,
- - modify the geometry. A modify interaction is automatically activated when the dropdown menu is expanded.
+ - modify the geometry. A modify interaction is automatically activated when the dropdown menu is expanded,
+ - modify the "comparison type" provided it's compatible with the geometry.
+
+![spatial_filter_modify_comparison](https://cloud.githubusercontent.com/assets/319774/22733561/88ab6a84-edf2-11e6-85bb-91ed249d0b9c.png)
 
 ### Saved Filters
 
