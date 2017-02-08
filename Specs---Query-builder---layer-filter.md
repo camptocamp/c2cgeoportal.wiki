@@ -64,14 +64,42 @@ Advanced filters implement the features of the existing query builder. The user 
 
 ![query_builder_12](https://cloud.githubusercontent.com/assets/319774/20531647/b0bb4588-b0d7-11e6-9d28-a8485ce999fd.png)
 
-In this case, the filter is defined using an operator:
+#### Attribute Filter
 
 ![query_builder_13](https://cloud.githubusercontent.com/assets/319774/20531651/b0cf82d2-b0d7-11e6-8d7c-2e81bb08ced6.png)
-![query_builder_14](https://cloud.githubusercontent.com/assets/319774/20531652/b0d48a48-b0d7-11e6-948e-f63f6d2173d4.png)
 
-Operators are the same as the existing query builder. For instance, spatial operators are:
- * Intersects, is inside of, contains
- * Point, line, circle, polygon
+#### Spatial Filter
+
+When adding a spatial filter, the user is proposed to choose a "comparison type".
+
+![spatial_filter_comparison_type](https://cloud.githubusercontent.com/assets/319774/22732192/9581728a-eded-11e6-9105-8547d53d1707.png)
+
+The following comparison type are available:
+ - Is inside of,
+ - Contains,
+ - Intersects.
+
+![spatial_filter_comparison_type_2](https://cloud.githubusercontent.com/assets/319774/22732193/959440c2-eded-11e6-9e80-07f43db61dde.png)
+
+Depending of the "comparison type" chosen, the user is then proposed a list of geometry drawing tools.
+
+Point and line are not possible for the "is inside of" comparison type.
+
+![spatial_filter_comparison_type_3](https://cloud.githubusercontent.com/assets/319774/22732195/959e900e-eded-11e6-979c-f274ccb75ce7.png)
+
+Once the user has selected a geometry type, he can drawn the geometry on the map.
+
+![spatial_filter_geometry_button](https://cloud.githubusercontent.com/assets/319774/22732196/95a1ea92-eded-11e6-92aa-4559ee4fcd96.png)
+
+And then apply the filter to see the result.
+
+![spatial_filter_final](https://cloud.githubusercontent.com/assets/319774/22732194/959e8744-eded-11e6-8a0e-33e843dd849c.png)
+
+![spatial_filter_final_2](https://cloud.githubusercontent.com/assets/319774/22733207/34b552a6-edf1-11e6-980b-8f5f958f19c5.png)
+
+Once the geometry is drawn or by clicking the "geometry" dropdown button again, the user is able to:
+ - modify the "comparison type" provided it's compatible with the geometry,
+ - modify the geometry. A modify interaction is automatically activated when the dropdown menu is expanded.
 
 ### Saved Filters
 
