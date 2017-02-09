@@ -111,6 +111,8 @@ Saved filters are available in a special menu:
 
 ![query_builder](https://cloud.githubusercontent.com/assets/319774/20531644/b0bae84a-b0d7-11e6-9066-e19dd70422af.png)
 
+![screenshot from 2017-02-09 11 12 58](https://cloud.githubusercontent.com/assets/319774/22779071/88c9820e-eeb9-11e6-860b-6ac3ea4cf927.png)
+
 The filters will be saved in the local storage and will not be exposed by the permalink.
 
 ## External Resources
