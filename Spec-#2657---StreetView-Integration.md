@@ -25,3 +25,9 @@ https://github.com/camptocamp/ngeo/compare/master...pgiraud:streetview_design
 
 ## Documents
 
+## Notes
+ * open streetview -> display message "click ..."
+ * click on 2d map -> bolo's spiral algo -> no result: message
+ * move streetview -> move dot on 2d map
+ * query is deactivated 
+
