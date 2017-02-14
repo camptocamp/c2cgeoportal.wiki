@@ -119,6 +119,10 @@ The users can save a filter by clicking on the "save" button below the filter cr
 
 ![query_builder_-_save_modal](https://cloud.githubusercontent.com/assets/319774/22784847/03825e7c-eed2-11e6-8336-71a1cceae401.png)
 
+If a filter of the same name is already available, the user is asked to confirm (with a confirm dialog) that he wants to overwrite the already existing filter.
+
+![screenshot from 2017-02-14 17 34 58](https://cloud.githubusercontent.com/assets/319774/22938379/ec59d4f6-f2db-11e6-95ad-2f0dc3b62f28.png)
+
 The filters will be saved in the local storage and will not be exposed by the permalink.
 
 The users can delete the saved filters by clicking on the "manage filters" item in the dropdown menu. A modal window shows with the list of available of filters.
