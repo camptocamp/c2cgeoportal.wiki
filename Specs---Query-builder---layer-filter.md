@@ -178,7 +178,7 @@ A layer metadata `DirectedFilterAttribute` will provide let list of attributes w
 
 In the `vars` file we configure the enumerated attributes, see: https://camptocamp.github.io/c2cgeoportal/2.1/integrator/legacy_querier.html#configuration
 
-The full attributes list and types will be configured in the mapfile and provides throw the `WFS/DescribeFeature`.
+The full attributes list and types will be configured in the mapfile and provides throw the `WFS/DescribeFeature`, than the server should responds to it.
 
 The displayed elements, attribute (already done) and enumerated attributes (TODO), will be provided by the i18n infrastructure.
 
