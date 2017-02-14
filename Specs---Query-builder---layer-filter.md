@@ -170,7 +170,9 @@ Add parameter for filters in `issue` method, look at [ol3 filters](https://openl
 
 ## Configuration
 
-A functionality `FilterableLayers` will provide for each users the list of layers who will be present in the interface.
+A functionality `FilterableLayers` will provide for each users the list of GMF layers who will be present in the interface.
+
+If a `FilterableLayers` is finally a list of WMS layers or a WMS layer group each WMS layer will be added in the interface.
 
 A layer metadata `EnumeratedAttributes` will provide the list of attribute who is enumerated.
 
