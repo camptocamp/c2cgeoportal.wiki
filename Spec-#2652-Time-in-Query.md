@@ -4,6 +4,8 @@ If layers with time restricted data are queried on the map, the result should on
 
 ## Architecture
 
+to check with Yves:
+
 Interval:
  * From = from (>= date_trunc('day',date '2007-01-01'))
  * To = to + resolution - 1s (<= (date_trunc('day',date '2010-03-01') + interval '1 day' - interval '1 second'))
