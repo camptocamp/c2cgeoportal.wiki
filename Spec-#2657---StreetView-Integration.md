@@ -24,7 +24,10 @@ https://github.com/camptocamp/ngeo/compare/master...pgiraud:streetview_design
 
 
 ## Documents
-CGXP code: https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/StreetView.js
+CGXP code: 
+ * https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/StreetView.js
+ * https://github.com/camptocamp/cgxp/blob/master/geoext.ux/ux/StreetViewPanel/ux/widgets/StreetViewPanel.js
+
 ## Notes
  * no point arrow, no direction arrows
  * open streetview -> display message "click on the map to start streetview"
