@@ -24,11 +24,11 @@ https://github.com/camptocamp/ngeo/compare/master...pgiraud:streetview_design
 
 
 ## Documents
-
+CGXP code: https://github.com/camptocamp/cgxp/blob/master/core/src/script/CGXP/plugins/StreetView.js
 ## Notes
  * no point arrow, no direction arrows
- * open streetview -> display message "click ..."
- * click on 2d map -> bolo's spiral algo -> no result: message
+ * open streetview -> display message "click on the map to start streetview"
+ * click on 2d map -> bolo's spiral algo -> no result: error message
  * move streetview -> move dot on 2d map
  * query is deactivated
  * streetview panel width is fixed FIXME set value
