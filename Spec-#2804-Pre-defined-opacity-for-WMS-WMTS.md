@@ -2,6 +2,7 @@
 
 * [ ] In the admin interface, add the ability to define an opacity for a layer.
 * [ ] Use this information in ngeo.
+* [ ] The metadata is well documented.
 
 ## Supported layer
 
