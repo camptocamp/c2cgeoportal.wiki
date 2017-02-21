@@ -180,7 +180,9 @@ If a `FilterableLayers` is finally a list of WMS layers or a WMS layer group eac
 
 A layer metadata `EnumeratedAttributes` will provide the list of attribute who is enumerated.
 
-A layer metadata `DirectedFilterAttribute` will provide let list of attributes who is uses as directed filter.
+A layer metadata `DirectedFilterAttributes` will provide let list of attributes who is uses as directed filter.
+
+A layer metadata `TimeAttribute` will provide witch WFS attribute should be used for the time.
 
 In the `vars` file we configure the enumerated attributes, see: https://camptocamp.github.io/c2cgeoportal/2.1/integrator/legacy_querier.html#configuration
 
