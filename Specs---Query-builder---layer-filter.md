@@ -190,6 +190,8 @@ The full attributes list and types will be configured in the mapfile and provide
 
 The displayed elements, attribute (already done) and enumerated attributes (TODO), will be provided by the i18n infrastructure.
 
+All those query will not work on raster layers (timeindex), but the WMS GetMap will steal working.
+
 ## Implementation Examples
 ### Backend WMS
 - API
