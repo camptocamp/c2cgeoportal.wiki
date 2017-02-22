@@ -174,23 +174,23 @@ Add parameter for filters in `issue` method, look at [ol3 filters](https://openl
 
 ## Configuration
 
+Overview: With this version we should have a GeoMapFish layer available in the layertree, and this layer should be compose with only one WMS layer (no groups), and should be queryable.
+
 A functionality `FilterableLayers` will provide for each users the list of GMF layers who will be present in the interface.
 
-If a `FilterableLayers` is finally a list of WMS layers or a WMS layer group each WMS layer will be added in the interface.
+<s>If a `FilterableLayers` is finally a list of WMS layers or a WMS layer group each WMS layer will be added in the interface.</s>
 
-A layer metadata `EnumeratedAttributes` will provide the list of attribute who is enumerated.
+A GeoMapFish layer metadata `EnumeratedAttributes` will provide the list of attribute who is enumerated.
 
-A layer metadata `DirectedFilterAttributes` will provide let list of attributes who is uses as directed filter.
+A GeoMapFish layer metadata `DirectedFilterAttributes` will provide let list of attributes who is uses as directed filter.
 
-A layer metadata `TimeAttribute` will provide witch WFS attribute should be used for the time.
-
-In the `vars` file we configure the enumerated attributes, see: https://camptocamp.github.io/c2cgeoportal/2.1/integrator/legacy_querier.html#configuration
+In the `vars` file we configure:
+* The enumerated attributes, see: https://camptocamp.github.io/c2cgeoportal/2.1/integrator/legacy_querier.html#configuration
+* The extra DB connexions, see: https://camptocamp.github.io/c2cgeoportal/master/integrator/filter.html#configuration (required to make the i18n string collection).
 
 The full attributes list and types will be configured in the mapfile and provides throw the `WFS/DescribeFeature`, than the server should responds to it.
 
 The displayed elements, attribute (already done) and enumerated attributes (TODO), will be provided by the i18n infrastructure.
-
-All those query will not work on raster layers (timeindex), but the WMS GetMap will steal working.
 
 ## Implementation Examples
 ### Backend WMS
