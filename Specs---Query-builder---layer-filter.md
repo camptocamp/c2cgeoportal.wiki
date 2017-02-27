@@ -51,6 +51,7 @@ Directed filter will be configured by an administrator. The administrator will c
  * List of values – user will be able to select one or more values
  * Full-text search – user will be able to enter a keyword
  * Date – user will be able to enter an interval of dates (via two date pickers)
+ * Number - user will be able to enter an interval of numbers
 
 Selected value(s) is(are) displayed below the form field:
 
@@ -66,7 +67,16 @@ Advanced filters implement the features of the existing query builder. The user 
 
 ![query_builder_-_advanced_criteria](https://cloud.githubusercontent.com/assets/319774/22784839/036d5950-eed2-11e6-983a-c0b0abc08de4.png)
 
+A cross on the right allows the user to remove a filter (TODO: add this on mockups). This cross does not exist for directed filters, as directed filters cannot be added or removed by user.
+
 #### Attribute Filter
+
+Attribute filters allow user to define advanced rules:
+
+ * List of values – user will be able to select one or more values (identical as directed filters)
+ * String - operator (contains, equals, different) followed by a keyword
+ * Date – operator (=, <>, <, >, <=, >=) followed by a date (via a date picker)
+ * Number - operator (=, <>, <, >, <=, >=) followed by a number
 
 ![query_builder_-_advanced_criteria_2](https://cloud.githubusercontent.com/assets/319774/22784843/0370bda2-eed2-11e6-8919-286e412d73c4.png)
 
