@@ -37,7 +37,7 @@ The state of the filter tab is kept when tab is closed and then re-opened.
 In order to be able to use filters on a WMS layer, the layer must also be capable of answering WFS requests.
 
 Two buttons at the bottom of filters form allow the user to apply filters (TODO: add them to mockups):
- * "Apply filter" - Filters WMS layer and refresh map. When a filter is applied to the map, the filter stays active only when the filter tab is open. When the filter tab is closed, layer data isn't filtered anymore.
+ * "Apply filter" - Filters WMS layer and refresh map. When a filter is applied to the map, the filter stays active only when the filter tab is open. When the filter tab is closed, layer data isn't filtered anymore. When filter is applied to the map, if results from a query were displayed, they are removed.
  * "Get data" - Retrieves data via WFS and displays it the same way as if a query was made (grid or window). If results from a previous query were displayed, they are replaced by the result of the filters' WFS request.
 
 WMS filters add an extra complexity to the features of the existing query builder. The filter itself must be implemented, but also the standard query (when a user clicks on the map) must also be updated as results must be filtered.
