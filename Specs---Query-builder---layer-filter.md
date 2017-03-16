@@ -22,7 +22,7 @@ It will also improve it in several ways:
 
 The new tool will be added to the right, like other tools. A drop-down list will ask the user to choose a layer to be filtered:
 
-![query_builder_-_1_-_select_layer](https://cloud.githubusercontent.com/assets/319774/22784837/0354b6ac-eed2-11e6-8de5-d537f11c1317.png)
+![query_builder_-_1_-_select_layer](https://cloud.githubusercontent.com/assets/25748389/24006804/0c648e64-0a6d-11e7-9ef6-0461e2425e58.png)
 
 A layer can be filterable or not filterable (configuration). If a user has the right to see a layer, then he has the right to filter it and the layer is listed in the drop-down list.
 
@@ -46,8 +46,9 @@ WMS filters add an extra complexity to the features of the existing query builde
 
 As soon as a layer is choosen, the directed filter form is displayed. Like in existing query builder, it is possible to choose between all, one or none of the filter criterias:
 
-![query_builder_-_2_-_empty](https://cloud.githubusercontent.com/assets/319774/22784838/03677eea-eed2-11e6-8a2f-8728724326ed.png)
-![query_builder_-_criteria](https://cloud.githubusercontent.com/assets/319774/22784841/036de064-eed2-11e6-915a-c29db8d15de1.png)
+
+![query_builder_-_2_-_empty](https://cloud.githubusercontent.com/assets/25748389/24006850/2c4f8dc8-0a6d-11e7-8ce9-2e7fd35a8687.png)
+![query_builder_-_criteria](https://cloud.githubusercontent.com/assets/25748389/24006881/3be00d9e-0a6d-11e7-9822-41bc29cb8388.png)
 
 Directed filter will be configured by an administrator. The administrator will choose which attribute will be displayed and which type of attribute it is:
  * List of values – user will be able to select one or more values
@@ -57,9 +58,9 @@ Directed filter will be configured by an administrator. The administrator will c
 
 Selected value(s) is(are) displayed below the form field:
 
-![query_builder_-_filter_1](https://cloud.githubusercontent.com/assets/319774/22784840/036dce94-eed2-11e6-9659-df56652de648.png)
-![query_builder_-_filter_2](https://cloud.githubusercontent.com/assets/319774/22784842/036e5418-eed2-11e6-929f-96d90171882a.png)
-![query_builder_-_filter_finished](https://cloud.githubusercontent.com/assets/319774/22784844/037ada44-eed2-11e6-86cb-d87431969037.png)
+![query_builder_-_filter_1](https://cloud.githubusercontent.com/assets/25748389/24007008/aced1cac-0a6d-11e7-9f85-caeac314bb84.png)
+![query_builder_-_filter_2](https://cloud.githubusercontent.com/assets/25748389/24007009/ad01d91c-0a6d-11e7-9beb-1f7048136622.png)
+![query_builder_-_filter_finished](https://cloud.githubusercontent.com/assets/25748389/24007020/b636d082-0a6d-11e7-9c47-f59146f60fdb.png)
 
 Once some criteria have been added, the user is proposed to save the current filter. See below.
 
@@ -67,7 +68,7 @@ Once some criteria have been added, the user is proposed to save the current fil
 
 Advanced filters implement the features of the existing query builder. The user can select any attribute or the spatial filter:
 
-![query_builder_-_advanced_criteria](https://cloud.githubusercontent.com/assets/319774/22784839/036d5950-eed2-11e6-983a-c0b0abc08de4.png)
+![query_builder_-_advanced_criteria](https://cloud.githubusercontent.com/assets/25748389/24007075/df9cee66-0a6d-11e7-887d-7cdb377350d7.png)
 
 A cross on the right allows the user to remove a filter (TODO: add this on mockups). This cross does not exist for directed filters, as directed filters cannot be added or removed by user.
 
@@ -80,42 +81,42 @@ Attribute filters allow user to define advanced rules:
  * Date – operator (=, <>, <, >, <=, >=) followed by a date (via a date picker)
  * Number - operator (=, <>, <, >, <=, >=) followed by a number
 
-![query_builder_-_advanced_criteria_2](https://cloud.githubusercontent.com/assets/319774/22784843/0370bda2-eed2-11e6-8919-286e412d73c4.png)
+![query_builder_-_advanced_criteria_2](https://cloud.githubusercontent.com/assets/25748389/24007096/e99dca70-0a6d-11e7-90dd-662fda07ef46.png)
 
 #### Spatial Filter
 
 When adding a spatial filter, the user is proposed to choose a "comparison type".
 
-![spatial_filter_comparison_type](https://cloud.githubusercontent.com/assets/319774/22784848/0384eb56-eed2-11e6-8b63-c0a19fe036ff.png)
+![spatial_filter_comparison_type](https://cloud.githubusercontent.com/assets/25748389/24007142/03ad005c-0a6e-11e7-99f5-0bb103050298.png)
 
 The following comparison type are available:
  - Is inside of,
  - Contains,
  - Intersects.
 
-![spatial_filter_comparison_type_2](https://cloud.githubusercontent.com/assets/319774/22784850/038ed7ec-eed2-11e6-8157-612ffe2c66eb.png)
+![spatial_filter_comparison_type_2](https://cloud.githubusercontent.com/assets/25748389/24007154/0cffb51e-0a6e-11e7-81f6-994fc7b1c7d7.png)
 
 Depending of the "comparison type" chosen, the user is then proposed a list of geometry drawing tools.
 
 Point and line are not possible for the "is inside of" comparison type.
 
-![spatial_filter_comparison_type_3](https://cloud.githubusercontent.com/assets/319774/22784851/0392c1ea-eed2-11e6-8fd2-58b20aec0015.png)
+![spatial_filter_comparison_type_3](https://cloud.githubusercontent.com/assets/25748389/24007170/1ad01dbe-0a6e-11e7-9a34-b179ed311e21.png)
 
 Once the user has selected a geometry type, he can drawn the geometry on the map.
 
-![spatial_filter_geometry_button](https://cloud.githubusercontent.com/assets/319774/22784854/039b6192-eed2-11e6-952a-7b1c37e97426.png)
+![spatial_filter_geometry_button](https://cloud.githubusercontent.com/assets/25748389/24007191/293a6eae-0a6e-11e7-91a7-508a5c97d4cd.png)
 
 And then apply the filter to see the result.
 
-![spatial_filter_final](https://cloud.githubusercontent.com/assets/319774/22784852/0392faf2-eed2-11e6-9161-cd531c79c3c0.png)
+![spatial_filter_final](https://cloud.githubusercontent.com/assets/25748389/24007206/32f81950-0a6e-11e7-89c4-8568729fa53b.png)
 
-![spatial_filter_final_2](https://cloud.githubusercontent.com/assets/319774/22784853/0399cd78-eed2-11e6-8c85-befcae7faef3.png)
+![spatial_filter_final_2](https://cloud.githubusercontent.com/assets/25748389/24007208/347151ca-0a6e-11e7-9536-b2f44d4428d7.png)
 
 Once the geometry is drawn or by clicking the "geometry" dropdown button again, the user is able to:
  - modify the geometry. A modify interaction is automatically activated when the dropdown menu is expanded,
  - modify the "comparison type" provided it's compatible with the geometry.
 
-![spatial_filter_modify_comparison](https://cloud.githubusercontent.com/assets/319774/22784855/039bde6a-eed2-11e6-8672-e88e81afb2c7.png)
+![spatial_filter_modify_comparison](https://cloud.githubusercontent.com/assets/25748389/24007239/452093e6-0a6e-11e7-89f0-cdb0b8c4e3a5.png)
 
 ### Saved Filters
 
@@ -125,7 +126,7 @@ The list filters is specific to the currently chosen layer.
 
 Saved filters are available in a special menu:
 
-![saved](https://cloud.githubusercontent.com/assets/319774/22784846/0381205c-eed2-11e6-931a-b9efd8b19347.png)
+![saved](https://cloud.githubusercontent.com/assets/25748389/24007257/5231b59c-0a6e-11e7-88c7-85d43ecf3ea6.png)
 
 The users can save a filter by clicking on the "save" button below the filter criterias. A modal window asks the user to give it a name.
 
