@@ -87,36 +87,36 @@ Attribute filters allow user to define advanced rules:
 
 When adding a spatial filter, the user is proposed to choose a "comparison type".
 
-![spatial_filter_comparison_type](https://cloud.githubusercontent.com/assets/25748389/24007142/03ad005c-0a6e-11e7-99f5-0bb103050298.png)
+![spatial_filter_comparison_type](https://cloud.githubusercontent.com/assets/25748389/24033399/fe98feac-0aec-11e7-91f5-b0c78cf11380.png)
 
 The following comparison type are available:
  - Is inside of,
  - Contains,
  - Intersects.
 
-![spatial_filter_comparison_type_2](https://cloud.githubusercontent.com/assets/25748389/24007154/0cffb51e-0a6e-11e7-81f6-994fc7b1c7d7.png)
+![spatial_filter_comparison_type_2](https://cloud.githubusercontent.com/assets/25748389/24033419/1b23b44a-0aed-11e7-8635-ec0c63962f82.png)
 
 Depending of the "comparison type" chosen, the user is then proposed a list of geometry drawing tools.
 
 Point and line are not possible for the "is inside of" comparison type.
 
-![spatial_filter_comparison_type_3](https://cloud.githubusercontent.com/assets/25748389/24007170/1ad01dbe-0a6e-11e7-9a34-b179ed311e21.png)
+![spatial_filter_comparison_type_3](https://cloud.githubusercontent.com/assets/25748389/24033430/2573ccd2-0aed-11e7-94dc-73405f2e1839.png)
 
 Once the user has selected a geometry type, he can drawn the geometry on the map.
 
-![spatial_filter_geometry_button](https://cloud.githubusercontent.com/assets/25748389/24007191/293a6eae-0a6e-11e7-91a7-508a5c97d4cd.png)
+![spatial_filter_geometry_button](https://cloud.githubusercontent.com/assets/25748389/24033439/2dd889b2-0aed-11e7-9bd2-684f49a4b939.png)
 
 And then apply the filter to see the result.
 
-![spatial_filter_final](https://cloud.githubusercontent.com/assets/25748389/24007206/32f81950-0a6e-11e7-89c4-8568729fa53b.png)
+![spatial_filter_final](https://cloud.githubusercontent.com/assets/25748389/24033456/3d1be928-0aed-11e7-977a-3d91cea100b0.png)
 
-![spatial_filter_final_2](https://cloud.githubusercontent.com/assets/25748389/24007208/347151ca-0a6e-11e7-9536-b2f44d4428d7.png)
+![spatial_filter_final_2](https://cloud.githubusercontent.com/assets/25748389/24033459/43e0474a-0aed-11e7-8f7e-7c44270f7b78.png)
 
 Once the geometry is drawn or by clicking the "geometry" dropdown button again, the user is able to:
  - modify the geometry. A modify interaction is automatically activated when the dropdown menu is expanded,
  - modify the "comparison type" provided it's compatible with the geometry.
 
-![spatial_filter_modify_comparison](https://cloud.githubusercontent.com/assets/25748389/24007239/452093e6-0a6e-11e7-89f0-cdb0b8c4e3a5.png)
+![spatial_filter_modify_comparison](https://cloud.githubusercontent.com/assets/25748389/24033466/4b7f5b58-0aed-11e7-8f6b-ac7099058239.png)
 
 ### Saved Filters
 
