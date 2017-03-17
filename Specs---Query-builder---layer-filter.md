@@ -36,7 +36,7 @@ The state of the filter tab is kept when tab is closed and then re-opened.
 
 In order to be able to use filters on a WMS layer, the layer must also be capable of answering WFS requests.
 
-Two buttons at the bottom of filters form allow the user to apply filters (TODO: add them to mockups):
+Two buttons at the bottom of filters form allow the user to apply filters:
  * "Apply filter" - Filters WMS layer and refresh map. When a filter is applied to the map, the filter stays active only when the filter tab is open. When the filter tab is closed, layer data isn't filtered anymore. When filter is applied to the map, if results from a query were displayed, they are removed.
  * "Get data" - Retrieves data via WFS and displays it the same way as if a query was made (grid or window). If results from a previous query were displayed, they are replaced by the result of the filters' WFS request.
 
@@ -70,7 +70,7 @@ Advanced filters implement the features of the existing query builder. The user 
 
 ![query_builder_-_advanced_criteria](https://cloud.githubusercontent.com/assets/25748389/24007075/df9cee66-0a6d-11e7-887d-7cdb377350d7.png)
 
-A cross on the right allows the user to remove a filter (TODO: add this on mockups). This cross does not exist for directed filters, as directed filters cannot be added or removed by user.
+A cross on the right allows the user to remove a filter. This cross does not exist for directed filters, as directed filters cannot be added or removed by user.
 
 #### Attribute Filter
 
