@@ -24,3 +24,17 @@ By clicking on the map, the end point is set. This triggers the automatic calcul
 Additional information like duration and distance of the route appear in the routing panel.
 
 If a better description for the start and/or end point exists, the coordinates in the input element get replaced by it. This waypoint name is part of the OSRM response.
+
+
+## Reverse start and end point
+### Before
+![reverse-before](https://user-images.githubusercontent.com/621371/26969010-7b5323ba-4d04-11e7-8eb6-74b217a3736f.png)
+### After
+![reverse-after](https://user-images.githubusercontent.com/621371/26969009-7b367dbe-4d04-11e7-95ab-3f1b5437b3e2.png)
+
+
+## Move start and end point on the map
+TODO
+
+## Select a different routing profile
+TODO
