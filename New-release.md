@@ -9,7 +9,7 @@
 ## In c2cgeoportal
 * Change the ngeo version to `2.4.0-dev.x` in the `geoportal/package.json`
 * `git add geoportal/package.json`
-* `git commit -m "Do the release 2.4.0.devx"`
+* `git commit -m "Update ngeo to version 2.4.0-dev.x"`
 * `git tag 2.4.0.devx`
 * `git push origin 2.4.0.devx`
 * Wait that Travis build
