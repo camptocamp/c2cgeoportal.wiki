@@ -13,3 +13,6 @@
 * `git tag 2.4.0.devx`
 * `git push origin 2.4.0.devx`
 * Wait that Travis build
+
+## In demo
+https://camptocamp.github.io/c2cgeoportal/master/integrator/upgrade_application.html#from-a-version-2-3-and-next
