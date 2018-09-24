@@ -23,3 +23,5 @@ Before step 12:
 * `./docker-run rm /build/c2ctemplate-cache.json`
 * `./docker-run --home make --makefile=<user>.mk docker-compose.yaml`
 
+At the end run `./scripts/publish <instance>` to publish it on the demo 2.4.
+
