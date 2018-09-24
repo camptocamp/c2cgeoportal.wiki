@@ -16,3 +16,10 @@
 
 ## In demo
 https://camptocamp.github.io/c2cgeoportal/master/integrator/upgrade_application.html#from-a-version-2-3-and-next
+
+Before step 12:
+
+* Manually edit the `checker_url` (port ind entry point) in the `project.yaml` file.
+* `./docker-run rm /build/c2ctemplate-cache.json`
+* `./docker-run --home make --makefile=<user>.mk project.yaml`
+
