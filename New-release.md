@@ -1,6 +1,6 @@
 ## In ngeo
 * Change the version to `2.4.0-dev.x` in the `package.json`
-* `git add -p`
+* `git add package.json`
 * `git commit -m "Do the release 2.4.0-dev.x"`
 * `git tag 2.4.0-dev.x`
 * `git push origin 2.4.0-dev.x`
@@ -8,7 +8,7 @@
 
 ## In c2cgeoportal
 * Change the ngeo version to `2.4.0-dev.x` in the `geoportal/package.json`
-* `git add -p`
+* `git add geoportal/package.json`
 * `git commit -m "Do the release 2.4.0.devx"`
 * `git tag 2.4.0.devx`
 * `git push origin 2.4.0.devx`
