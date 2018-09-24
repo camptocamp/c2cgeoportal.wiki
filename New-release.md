@@ -21,5 +21,5 @@ Before step 12:
 
 * Manually edit the `checker_url` (port ind entry point) in the `project.yaml` file.
 * `./docker-run rm /build/c2ctemplate-cache.json`
-* `./docker-run --home make --makefile=<user>.mk project.yaml`
+* `./docker-run --home make --makefile=<user>.mk docker-compose.yaml`
 
