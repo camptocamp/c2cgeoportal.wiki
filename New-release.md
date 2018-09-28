@@ -29,4 +29,6 @@ At the end run `./scripts/publish <instance>` to publish it on the demo 2.4.
 
 https://camptocamp.github.io/c2cgeoportal/2.3/integrator/upgrade_application.html#from-a-version-2-3-and-next
 
-Than update the global project
+Then update the global project
+
+Send release email
