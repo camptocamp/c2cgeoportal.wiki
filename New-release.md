@@ -1,10 +1,5 @@
 ## In ngeo
-* Change the version to `2.4.0-dev.x` in the `package.json`
-* `git add package.json`
-* `git commit -m "Do the release 2.4.0-dev.x"`
-* `git tag 2.4.0-dev.x`
-* `git push origin 2.4.0-dev.x`
-* Wait that Travis build
+https://github.com/camptocamp/ngeo/blob/master/docs/developer-guide.md#create-a-dev-package-on-npm
 
 ## In c2cgeoportal
 * Change the ngeo version to `2.4.0-dev.x` in the `geoportal/package.json`
