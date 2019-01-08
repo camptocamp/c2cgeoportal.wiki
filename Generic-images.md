@@ -24,6 +24,7 @@ Configurable by the customer:
 * DB schema versions
 
 Doable by the customer:
+* force a reload of the config
 * access the DB to add tables
 * copy DB schemas
 * access to S3 to add rasters
