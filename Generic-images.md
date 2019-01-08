@@ -9,6 +9,7 @@ The customer must be able to configure his instance(s) without needing any image
 Configurable by c2c (at instanciation):
 * Hostname
 * DB
+* S3 buckets (data & tiles)
 * SRS
 * locales
 * image versions
