@@ -29,3 +29,10 @@ Doable by the customer:
 
 Nice to have:
 * add+configure a layer fully from the QGIS client. I.e. have the QGIS layer tree mirrored in the GMF layer tree. With a custom tab in the QGIS layer tree to configure GMF specific stuff (rights, ...)
+
+# Additional requirements
+
+* Easy to upgrade (by c2c)
+  * the customer configurations must be backward compatible
+  * DB schema upgrades
+
