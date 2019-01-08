@@ -25,6 +25,7 @@ Configurable by the customer:
 
 Doable by the customer:
 * force a reload of the config
+* copy the config between 2 envs (release in prod)
 * access the DB to add tables
 * copy DB schemas
 * access to S3 to add rasters
