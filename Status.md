@@ -4,6 +4,7 @@ Demo
 ---
 ![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)
 ![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)
+
 2.6
 ---
 ![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)
