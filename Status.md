@@ -37,13 +37,12 @@ ngeo
 ![Backport](https://github.com/camptocamp/ngeo/workflows/Backport/badge.svg)
 ![Auto merge Dependabot updates](https://github.com/camptocamp/ngeo/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)
 ![Lint pull request title](https://github.com/camptocamp/ngeo/workflows/Lint%20pull%20request%20title/badge.svg)
+![Add message on pull requests with the related examples](https://github.com/camptocamp/ngeo/workflows/Add%20message%20on%20pull%20requests%20with%20the%20related%20examples/badge.svg)
 
 2.5
 ---
 ![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=2.5)
-![Add message on pull requests with the related examples](https://github.com/camptocamp/ngeo/workflows/Add%20message%20on%20pull%20requests%20with%20the%20related%20examples/badge.svg?branch=2.5)
 
 master
 ------
 ![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)
-![Add message on pull requests with the related examples](https://github.com/camptocamp/ngeo/workflows/Add%20message%20on%20pull%20requests%20with%20the%20related%20examples/badge.svg?branch=master)
