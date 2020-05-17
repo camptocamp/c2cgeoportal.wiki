@@ -10,7 +10,7 @@ Demo
 ![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)
 [![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous+integration%22+branch%prod-2-6)
 
-C2cgeoportal
+c2cgeoportal
 ============
 ![QGIS rebuild](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20rebuild/badge.svg)
 ![Rebuild](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild/badge.svg)
