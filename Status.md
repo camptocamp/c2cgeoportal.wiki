@@ -39,7 +39,7 @@ ngeo
 [![Auto merge Dependabot updates](https://github.com/camptocamp/ngeo/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
 [![Lint pull request title](https://github.com/camptocamp/ngeo/workflows/Lint%20pull%20request%20title/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Lint%20pull%20request%20title%22)
 [![Add message on pull requests with the related examples](https://github.com/camptocamp/ngeo/workflows/Add%20message%20on%20pull%20requests%20with%20the%20related%20examples/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Update%20ngeo%22)
-
+[![Audit](https://github.com/camptocamp/ngeo/workflows/Audit/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Audit%22)
 2.5
 ---
 [![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous+integration%22+branch%3A2.5)
