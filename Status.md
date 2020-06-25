@@ -73,10 +73,10 @@ TileCloud
 TileCloud-chain
 ===============
 
-[![Build master](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
-[![Build 1.14](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous+integration%22+branch%3A1.14)
-[![Build 1.14](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous+integration%22+branch%3A1.13)
-[![Build 1.12](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous+integration%22+branch%3A1.12)
+[![Build master](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
+[![Build 1.14](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous+integration%22+branch%3A1.14)
+[![Build 1.14](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous+integration%22+branch%3A1.13)
+[![Build 1.12](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.12)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous+integration%22+branch%3A1.12)
 [![Rebuild](https://github.com/camptocamp/tilecloud-chain/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/camptocamp/tilecloud-chain/workflows/Backport/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/tilecloud-chain/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
@@ -85,10 +85,10 @@ TileCloud-chain
 MapServer
 =========
 
-[![Build master](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
-[![Build 7.4](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous+integration%22+branch%3A7.4)
-[![Build 7.2](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous+integration%22+branch%3A7.2)
-[![Build 7.0](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous+integration%22+branch%3A7.0)
+[![Build master](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
+[![Build 7.4](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous+integration%22+branch%3A7.4)
+[![Build 7.2](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.2)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous+integration%22+branch%3A7.2)
+[![Build 7.0](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.0)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous+integration%22+branch%3A7.0)
 [![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/camptocamp/docker-mapserver/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
@@ -97,11 +97,11 @@ MapServer
 QGISserver
 ==========
 
-[![Build master](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
-[![Build 3.14](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.14)
-[![Build 3.12](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.12)
-[![Build 3.10](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.10)
-[![Build 3.4](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=release_4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.4)
+[![Build master](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
+[![Build 3.14](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.14)
+[![Build 3.12](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.12)
+[![Build 3.10](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.10)
+[![Build 3.4](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.4)
 [![Rebuild](https://github.com/camptocamp/docker-qgis-server/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/camptocamp/docker-qgis-server/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
@@ -109,11 +109,11 @@ QGISserver
 Print
 =====
 
-[![Build master](https://github.com/mapfish/mapfish-print/workflows/Build/badge.svg?branch=release_4)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
-[![Build 3.23](https://github.com/mapfish/mapfish-print/workflows/Build/badge.svg?branch=release_4)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.23)
-[![Build 3.23](https://github.com/mapfish/mapfish-print/workflows/Build/badge.svg?branch=release_4)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.23)
-[![Build 3.23](https://github.com/mapfish/mapfish-print/workflows/Build/badge.svg?branch=release_4)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.23)
-[![Build 3.23](https://github.com/mapfish/mapfish-print/workflows/Build/badge.svg?branch=release_4)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.23)
+[![Build master](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
+[![Build 3.23](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.23)
+[![Build 3.22](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.22)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.22)
+[![Build 3.21](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.21)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.21)
+[![Build 3.20](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.20)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.20)
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
