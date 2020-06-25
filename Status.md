@@ -48,3 +48,15 @@ ngeo
 master
 ------
 [![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
+
+
+c2cwsgiutils
+============
+
+
+TileCloud
+=========
+
+
+TileCloud-chain
+===============
