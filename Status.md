@@ -68,7 +68,7 @@ TileCloud
 
 [![Build](https://github.com/camptocamp/tilecloud/workflows/Continuous%20integration/badge.svg)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Continuous+integration%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/tilecloud/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
-[![Backport](https://github.com/camptocamp/tilecloud/workflows/Audit/badge.svg)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Backport%22)
+[![Backport](https://github.com/camptocamp/tilecloud/workflows/Backport/badge.svg)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Backport%22)
 
 TileCloud-chain
 ===============
@@ -92,7 +92,7 @@ MapServer
 [![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/camptocamp/docker-mapserver/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
-[![Audit](https://github.com/camptocamp/docker-mapserver/workflows/Audit/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Audit%22)
+
 
 QGISserver
 ==========
@@ -117,3 +117,4 @@ Print
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
+[![Audit](https://github.com/mapfish/mapfish-print/workflows/Audit/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Audit%22)
