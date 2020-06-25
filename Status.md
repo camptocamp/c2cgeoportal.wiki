@@ -105,7 +105,6 @@ QGISserver
 [![Rebuild](https://github.com/camptocamp/docker-qgis-server/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/camptocamp/docker-qgis-server/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
-[![Audit](https://github.com/camptocamp/docker-qgis-server/workflows/Audit/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Audit%22)
 
 Print
 =====
@@ -118,4 +117,3 @@ Print
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
-[![Audit](https://github.com/mapfish/mapfish-print/workflows/Audit/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Audit%22)
