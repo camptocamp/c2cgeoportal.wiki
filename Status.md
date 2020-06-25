@@ -111,7 +111,6 @@ Print
 
 [![Build master](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3Amaster)
 [![Build 3.23](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.23)
-[![Build 3.22](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.22)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous+integration%22+branch%3A3.22)
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
