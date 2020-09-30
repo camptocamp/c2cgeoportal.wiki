@@ -124,6 +124,4 @@ Shared Config Manager
 [![Build release_2](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ABuild+branch%3Arelease_2)
 [![Build release_3](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ABuild+branch%3Arelease_3)
 [![Build release_4](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ABuild+branch%3Arelease_4)
-[![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
-
-![Rebuild](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)(https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ANightly)
+[![Rebuild](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ANightly)
