@@ -115,3 +115,15 @@ Print
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
 [![Audit](https://github.com/mapfish/mapfish-print/workflows/Audit/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Audit%22)
+
+Shared Config Manager
+=====================
+
+[![Build master](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ABuild+branch%3Amaster)
+[![Build release_1](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ABuild+branch%3Arelease_1)
+[![Build release_2](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ABuild+branch%3Arelease_2)
+[![Build release_3](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ABuild+branch%3Arelease_3)
+[![Build release_4](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ABuild+branch%3Arelease_4)
+[![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
+
+![Rebuild](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)(https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3ANightly)
