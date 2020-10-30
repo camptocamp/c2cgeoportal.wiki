@@ -241,3 +241,4 @@ master
 
 [prometheus-metrics-geo](https://github.com/camptocamp/prometheus-metrics-geo)
 ==============================================================================
+[![Backup Graphana](https://github.com/camptocamp/prometheus-metrics-geo/workflows/Backup%20Graphana/badge.svg)](https://github.com/camptocamp/prometheus-metrics-geo/actions?query=workflow%3A%22Backup%20Graphana%22)
