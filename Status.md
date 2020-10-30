@@ -1,6 +1,6 @@
 
-Demo
-====
+[Demo](https://github.com/camptocamp/demo_geomapfish)
+=====================================================
 
 2.5
 ---
@@ -12,8 +12,8 @@ Demo
 [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22)
 [![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22)
 
-c2cgeoportal
-============
+[c2cgeoportal](https://github.com/camptocamp/c2cgeoportal)
+==========================================================
 [![QGIS rebuild](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20rebuild/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20rebuild%22)
 [![Rebuild](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/camptocamp/c2cgeoportal/workflows/Backport/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Backport%22)
@@ -33,8 +33,8 @@ master
 [![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22)
 [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-ngeo
-====
+[ngeo](https://github.com/camptocamp/ngeo)
+==========================================
 [![Backport](https://github.com/camptocamp/ngeo/workflows/Backport/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Backport%22)
 [![Clean GitHub pages](https://github.com/camptocamp/ngeo/workflows/Clean%20GitHub%20pages/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Clean%20GitHub%20pages%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/ngeo/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
@@ -50,8 +50,8 @@ master
 ------
 [![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-c2cwsgiutils
-============
+[c2cwsgiutils](https://github.com/camptocamp/c2cwsgiutils)
+==========================================================
 [![Rebuild](https://github.com/camptocamp/c2cwsgiutils/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Rebuild%22)
 [![Backport](https://github.com/camptocamp/c2cwsgiutils/workflows/Backport/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Backport%22)
 [![Clean docker hub tags](https://github.com/camptocamp/c2cwsgiutils/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22)
@@ -66,8 +66,8 @@ c2cwsgiutils
 -
 [![Build](https://github.com/camptocamp/c2cwsgiutils/workflows/Build/badge.svg?branch=release_4)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Build%22+branch%3A%22release_4%22)
 
-TileCloud
-=========
+[TileCloud](https://github.com/camptocamp/tilecloud)
+====================================================
 [![Auto merge Dependabot updates](https://github.com/camptocamp/tilecloud/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
 [![Backport](https://github.com/camptocamp/tilecloud/workflows/Backport/badge.svg)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Backport%22)
 
@@ -75,8 +75,8 @@ master
 ------
 [![Continuous integration](https://github.com/camptocamp/tilecloud/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-TileCloud-chain
-===============
+[TileCloud-chain](https://github.com/camptocamp/tilecloud-chain)
+================================================================
 [![Rebuild](https://github.com/camptocamp/tilecloud-chain/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Rebuild%22)
 [![Rebuild old](https://github.com/camptocamp/tilecloud-chain/workflows/Rebuild%20old/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Rebuild%20old%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/tilecloud-chain/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
@@ -104,8 +104,8 @@ master
 ------
 [![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-MapServer
-=========
+[MapServer](https://github.com/camptocamp/docker-mapserver)
+===========================================================
 [![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
 [![Backport](https://github.com/camptocamp/docker-mapserver/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Backport%22)
@@ -131,8 +131,8 @@ master
 ------
 [![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-QGISserver
-==========
+[QGISserver](https://github.com/camptocamp/docker-qgis-server)
+==============================================================
 [![Rebuild](https://github.com/camptocamp/docker-qgis-server/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
 [![Backport](https://github.com/camptocamp/docker-qgis-server/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Backport%22)
@@ -162,8 +162,8 @@ master
 ------
 [![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-Print
-=====
+[Print](https://github.com/mapfish/mapfish-print)
+=================================================
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
 [![Rebuild old](https://github.com/mapfish/mapfish-print/workflows/Rebuild%20old/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%20old%22)
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
@@ -187,8 +187,8 @@ master
 ------
 [![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-Shared Config Manager
-=====================
+[Shared Config Manager](https://github.com/camptocamp/shared_config_manager)
+============================================================================
 [![Nightly](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Nightly%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
 [![Backport](https://github.com/camptocamp/shared_config_manager/workflows/Backport/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Backport%22)
@@ -203,8 +203,8 @@ Shared Config Manager
 -
 [![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_2%22)
 
-Tomcat logback
-==============
+[Tomcat logback](https://github.com/camptocamp/docker-tomcat-logback)
+=====================================================================
 [![Rebuild](https://github.com/camptocamp/docker-tomcat-logback/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Rebuild%22)
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-tomcat-logback/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
 [![Backport](https://github.com/camptocamp/docker-tomcat-logback/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Backport%22)
@@ -223,14 +223,21 @@ master
 ------
 [![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-docker-daily
-============
+[Daily](https://github.com/camptocamp/docker-daily)
+===================================================
+[![Trigger build](https://github.com/camptocamp/docker-daily/workflows/Trigger%20build/badge.svg)](https://github.com/camptocamp/docker-daily/actions?query=workflow%3A%22Trigger%20build%22)
 
-docker-trovilo-varnish
-======================
+[Varnish Trovilo](https://github.com/camptocamp/docker-trovilo-varnish)
+=======================================================================
+[![Rebuild](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Rebuild%22)
+[![Clean docker hub tags](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22)
 
-mutualized_print_config
-=======================
+master
+------
+[![Continuous integration](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
-prometheus-metrics-geo
-======================
+[mutualized_print_config](https://github.com/camptocamp/mutualized_print_config)
+================================================================================
+
+[prometheus-metrics-geo](https://github.com/camptocamp/prometheus-metrics-geo)
+==============================================================================
