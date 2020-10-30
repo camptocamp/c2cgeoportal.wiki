@@ -27,11 +27,13 @@
 [![Update ngeo](https://github.com/camptocamp/c2cgeoportal/workflows/Update%20ngeo/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Update%20ngeo%22)
 [![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%222.5%22)
 [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22)
+[![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.5%22)
 
 master
 ------
 [![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22)
 [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+[![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
 [ngeo](https://github.com/camptocamp/ngeo)
 ==========================================
@@ -45,10 +47,12 @@ master
 [2.5](https://github.com/camptocamp/ngeo/tree/2.5)
 --------------------------------------------------
 [![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22)
+[![Code scanning](https://github.com/camptocamp/ngeo/workflows/Code%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.5%22)
 
 master
 ------
 [![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+[![Code scanning](https://github.com/camptocamp/ngeo/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
 [c2cwsgiutils](https://github.com/camptocamp/c2cwsgiutils)
 ==========================================================
@@ -61,10 +65,12 @@ master
 [3](https://github.com/camptocamp/c2cwsgiutils/tree/release_3)
 --------------------------------------------------------------
 [![Build](https://github.com/camptocamp/c2cwsgiutils/workflows/Build/badge.svg?branch=release_3)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Build%22+branch%3A%22release_3%22)
+[![Code scanning](https://github.com/camptocamp/c2cwsgiutils/workflows/Code%20scanning/badge.svg?branch=release_3)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_3%22)
 
 [4](https://github.com/camptocamp/c2cwsgiutils/tree/release_4)
 --------------------------------------------------------------
 [![Build](https://github.com/camptocamp/c2cwsgiutils/workflows/Build/badge.svg?branch=release_4)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Build%22+branch%3A%22release_4%22)
+[![Code scanning](https://github.com/camptocamp/c2cwsgiutils/workflows/Code%20scanning/badge.svg?branch=release_4)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_4%22)
 
 [TileCloud](https://github.com/camptocamp/tilecloud)
 ====================================================
@@ -74,6 +80,7 @@ master
 master
 ------
 [![Continuous integration](https://github.com/camptocamp/tilecloud/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+[![Code scanning](https://github.com/camptocamp/tilecloud/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
 [TileCloud-chain](https://github.com/camptocamp/tilecloud-chain)
 ================================================================
@@ -87,22 +94,27 @@ master
 [1.12](https://github.com/camptocamp/tilecloud-chain/tree/1.12)
 ---------------------------------------------------------------
 [![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.12)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.12%22)
+[![Code scanning](https://github.com/camptocamp/tilecloud-chain/workflows/Code%20scanning/badge.svg?branch=1.12)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%221.12%22)
 
 [1.13](https://github.com/camptocamp/tilecloud-chain/tree/1.13)
 ---------------------------------------------------------------
 [![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.13%22)
+[![Code scanning](https://github.com/camptocamp/tilecloud-chain/workflows/Code%20scanning/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%221.13%22)
 
 [1.14](https://github.com/camptocamp/tilecloud-chain/tree/1.14)
 ---------------------------------------------------------------
 [![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.14%22)
+[![Code scanning](https://github.com/camptocamp/tilecloud-chain/workflows/Code%20scanning/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%221.14%22)
 
 [1.15](https://github.com/camptocamp/tilecloud-chain/tree/1.15)
 ---------------------------------------------------------------
 [![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.15%22)
+[![Code scanning](https://github.com/camptocamp/tilecloud-chain/workflows/Code%20scanning/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%221.15%22)
 
 master
 ------
 [![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+[![Code scanning](https://github.com/camptocamp/tilecloud-chain/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
 [MapServer](https://github.com/camptocamp/docker-mapserver)
 ===========================================================
@@ -174,18 +186,22 @@ master
 [3.23](https://github.com/mapfish/mapfish-print/tree/3.23)
 ----------------------------------------------------------
 [![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.23%22)
+[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.23%22)
 
 [3.24](https://github.com/mapfish/mapfish-print/tree/3.24)
 ----------------------------------------------------------
 [![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.24)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.24%22)
+[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.24)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.24%22)
 
 [3.25](https://github.com/mapfish/mapfish-print/tree/3.25)
 ----------------------------------------------------------
 [![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.25)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.25%22)
+[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.25)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.25%22)
 
 master
 ------
 [![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
 [Shared Config Manager](https://github.com/camptocamp/shared_config_manager)
 ============================================================================
@@ -198,10 +214,12 @@ master
 [1](https://github.com/camptocamp/shared_config_manager/tree/release_1)
 -----------------------------------------------------------------------
 [![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_1%22)
+[![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_1%22)
 
 [2](https://github.com/camptocamp/shared_config_manager/tree/release_2)
 -----------------------------------------------------------------------
 [![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_2%22)
+[![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_2%22)
 
 [Tomcat logback](https://github.com/camptocamp/docker-tomcat-logback)
 =====================================================================
@@ -242,3 +260,5 @@ master
 [prometheus-metrics-geo](https://github.com/camptocamp/prometheus-metrics-geo)
 ==============================================================================
 [![Backup Graphana](https://github.com/camptocamp/prometheus-metrics-geo/workflows/Backup%20Graphana/badge.svg)](https://github.com/camptocamp/prometheus-metrics-geo/actions?query=workflow%3A%22Backup%20Graphana%22)
+
+Created with `scripts/create-status-page`
