@@ -58,10 +58,6 @@ c2cwsgiutils
 [![Auto merge Dependabot updates](https://github.com/camptocamp/c2cwsgiutils/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
 [![Audit](https://github.com/camptocamp/c2cwsgiutils/workflows/Audit/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Audit%22)
 
-2
--
-[![Build](https://github.com/camptocamp/c2cwsgiutils/workflows/Build/badge.svg?branch=release_2)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Build%22+branch%3A%22release_2%22)
-
 3
 -
 [![Build](https://github.com/camptocamp/c2cwsgiutils/workflows/Build/badge.svg?branch=release_3)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Build%22+branch%3A%22release_3%22)
@@ -142,9 +138,9 @@ QGISserver
 ---
 [![Continuous integration](https://github.com/camptocamp/qgisserver/workflows/Continuous%20integration/badge.svg?branch=3.4)](https://github.com/camptocamp/qgisserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.4%22)
 
-3.1
----
-[![Continuous integration](https://github.com/camptocamp/qgisserver/workflows/Continuous%20integration/badge.svg?branch=3.1)](https://github.com/camptocamp/qgisserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.1%22)
+3.10
+----
+[![Continuous integration](https://github.com/camptocamp/qgisserver/workflows/Continuous%20integration/badge.svg?branch=3.10)](https://github.com/camptocamp/qgisserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.10%22)
 
 3.12
 ----
