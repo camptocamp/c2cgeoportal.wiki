@@ -81,39 +81,6 @@ Version|Supported Until|CI status
 [1.15](https://github.com/camptocamp/tilecloud-chain/tree/1.15)||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.15%22) [![Code scanning](https://github.com/camptocamp/tilecloud-chain/workflows/Code%20scanning/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%221.15%22)
 [master](https://github.com/camptocamp/tilecloud-chain/tree/master)||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) [![Code scanning](https://github.com/camptocamp/tilecloud-chain/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
-[MapServer](https://github.com/camptocamp/docker-mapserver)
-===========================================================
-[![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22)
-[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
-[![Backport](https://github.com/camptocamp/docker-mapserver/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Backport%22)
-[![Clean docker hub tags](https://github.com/camptocamp/docker-mapserver/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22)
-Version|Supported Until|[Last Upstream Version](https://mapserver.org/announcements_all.html)|CI status
--|-|-|-
-<= 6.4|Unsupported|21/03/2020|
-[7.0](https://github.com/camptocamp/docker-mapserver/tree/7.0)|31/10/2021|15/11/2017|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.0)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.0%22)
-[7.2](https://github.com/camptocamp/docker-mapserver/tree/7.2)|30/06/2022|19/02/2019|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.2)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.2%22)
-[7.4](https://github.com/camptocamp/docker-mapserver/tree/7.4)|||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.4%22)
-[7.6](https://github.com/camptocamp/docker-mapserver/tree/7.6)|||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.6)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.6%22)
-[master](https://github.com/camptocamp/docker-mapserver/tree/master)|||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
-
-[QGISserver](https://github.com/camptocamp/docker-qgis-server)
-==============================================================
-[![Rebuild](https://github.com/camptocamp/docker-qgis-server/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22)
-[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
-[![Backport](https://github.com/camptocamp/docker-qgis-server/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Backport%22)
-[![Clean docker hub tags](https://github.com/camptocamp/docker-qgis-server/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22)
-Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule)|CI status
--|-|-|-
-<= 3.2|Unsupported|Unsupported|
-[3.4](https://github.com/camptocamp/docker-qgis-server/tree/3.4)|31/06/2022|17/01/2020|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.4%22)
-3.6|17/05/2019|Unsupported|
-3.8|13/09/2019|Unsupported|
-[3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|15/01/2021|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.10%22)
-[3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|15/05/2020|Unsupported|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22)
-[3.14](https://github.com/camptocamp/docker-qgis-server/tree/3.14)|11/09/2020|11/09/2020|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.14%22)
-[3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.16%22)
-[master](https://github.com/camptocamp/docker-qgis-server/tree/master)|||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
-
 [Print](https://github.com/mapfish/mapfish-print)
 =================================================
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22)
@@ -146,6 +113,39 @@ Version|CI status
 -|-
 [1](https://github.com/camptocamp/shared_config_manager/tree/release_1)|[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_1%22) [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_1%22)
 [2](https://github.com/camptocamp/shared_config_manager/tree/release_2)|[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_2%22) [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_2%22)
+
+[MapServer](https://github.com/camptocamp/docker-mapserver)
+===========================================================
+[![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22)
+[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
+[![Backport](https://github.com/camptocamp/docker-mapserver/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Backport%22)
+[![Clean docker hub tags](https://github.com/camptocamp/docker-mapserver/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22)
+Version|Supported Until|[Last Upstream Version](https://mapserver.org/announcements_all.html)|CI status
+-|-|-|-
+<= 6.4|Unsupported|21/03/2020|
+[7.0](https://github.com/camptocamp/docker-mapserver/tree/7.0)|31/10/2021|15/11/2017|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.0)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.0%22)
+[7.2](https://github.com/camptocamp/docker-mapserver/tree/7.2)|30/06/2022|19/02/2019|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.2)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.2%22)
+[7.4](https://github.com/camptocamp/docker-mapserver/tree/7.4)|||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.4%22)
+[7.6](https://github.com/camptocamp/docker-mapserver/tree/7.6)|||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.6)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.6%22)
+[master](https://github.com/camptocamp/docker-mapserver/tree/master)|||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+
+[QGISserver](https://github.com/camptocamp/docker-qgis-server)
+==============================================================
+[![Rebuild](https://github.com/camptocamp/docker-qgis-server/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22)
+[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22)
+[![Backport](https://github.com/camptocamp/docker-qgis-server/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Backport%22)
+[![Clean docker hub tags](https://github.com/camptocamp/docker-qgis-server/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22)
+Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule)|CI status
+-|-|-|-
+<= 3.2|Unsupported|Unsupported|
+[3.4](https://github.com/camptocamp/docker-qgis-server/tree/3.4)|31/06/2022|17/01/2020|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.4%22)
+3.6|17/05/2019|Unsupported|
+3.8|13/09/2019|Unsupported|
+[3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|15/01/2021|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.10%22)
+[3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|15/05/2020|Unsupported|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22)
+[3.14](https://github.com/camptocamp/docker-qgis-server/tree/3.14)|11/09/2020|11/09/2020|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.14%22)
+[3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.16%22)
+[master](https://github.com/camptocamp/docker-qgis-server/tree/master)|||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
 [Tomcat logback](https://github.com/camptocamp/docker-tomcat-logback)
 =====================================================================
