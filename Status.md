@@ -95,13 +95,11 @@ Version|Supported Until|CI status
 [Print](https://github.com/mapfish/mapfish-print)
 =================================================
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22) <abbr title="List of steps"></abbr>
-[![Rebuild old](https://github.com/mapfish/mapfish-print/workflows/Rebuild%20old/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%20old%22) Missing workflow
+[![Rebuild old](https://github.com/mapfish/mapfish-print/workflows/Rebuild%20old/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%20old%22) 
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Backport%22) 
 [![Audit](https://github.com/mapfish/mapfish-print/workflows/Audit/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps"></abbr>
 [![Clean docker hub tags](https://github.com/mapfish/mapfish-print/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
-
-Missing workflows: Rebuild, summon
 
 Version|Supported Until|CI status
 -|-|-
@@ -124,12 +122,12 @@ Version|Supported Until|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Nightly, Rebuild
+Missing workflows: Nightly
 
 Version|CI status
 -|-
 [1](https://github.com/camptocamp/shared_config_manager/tree/release_1)|[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_1%22) <abbr title="No run for the 17 last days">17d</abbr> [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_1%22) No runs
-[2](https://github.com/camptocamp/shared_config_manager/tree/release_2)|[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_2%22) No runs [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_2%22) <abbr title="No run for the 6 last days">6d</abbr>
+[2](https://github.com/camptocamp/shared_config_manager/tree/release_2)|[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_2%22) No runs [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_2%22)
 
 [MapServer](https://github.com/camptocamp/docker-mapserver)
 ===========================================================
