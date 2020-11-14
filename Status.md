@@ -8,8 +8,9 @@ Version|CI status
 -|-
 [2.5](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-5)|[![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.5%22)  [![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-5%22) <abbr title="List of steps"></abbr>
 [2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)|[![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22)  [![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22) <abbr title="List of steps"></abbr>
+
 Stalled pull requests:
-* [#115 [WIP] Add duo web support](https://api.github.com/repos/camptocamp/demo_geomapfish/pulls/115)
+* [#115](https://api.github.com/repos/camptocamp/demo_geomapfish/pulls/115) [WIP] Add duo web support
 
 [c2cgeoportal](https://github.com/camptocamp/c2cgeoportal)
 ==========================================================
@@ -28,16 +29,13 @@ Version|Supported Until|CI status
 [2.4](https://github.com/camptocamp/c2cgeoportal/tree/2.4)|30/06/2022|[![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.4)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.4%22)
 [2.5](https://github.com/camptocamp/c2cgeoportal/tree/2.5)|31/10/2021|[![Update ngeo](https://github.com/camptocamp/c2cgeoportal/workflows/Update%20ngeo/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Update%20ngeo%22)  [![Rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%202.5%22)  [![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%222.5%22)  [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.5%22)
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22) <abbr title="List of steps"></abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
+
 Stalled pull requests:
-* [#7207 mapserver group filtering only work with mapserver 7.6 at least](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/7207)
-Stalled pull requests:
-* [#7177 Add api interface config](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/7177)
-Stalled pull requests:
-* [#7166 Bump puppeteer from 5.4.0 to 5.4.1](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/7166)
-Stalled pull requests:
-* [#7067 [Backport 2.4] Fix the max age](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/7067)
-Stalled pull requests:
-* [#6201 Clean more Docker images](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/6201)
+* [#7207](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/7207) mapserver group filtering only work with mapserver 7.6 at least
+* [#7177](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/7177) Add api interface config
+* [#7166](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/7166) Bump puppeteer from 5.4.0 to 5.4.1
+* [#7067](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/7067) [Backport 2.4] Fix the max age
+* [#6201](https://api.github.com/repos/camptocamp/c2cgeoportal/pulls/6201) Clean more Docker images
 
 [ngeo](https://github.com/camptocamp/ngeo)
 ==========================================
@@ -55,19 +53,15 @@ Version|Supported Until|CI status
 <= 2.3|Unsupported|
 [2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022|[![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%222.4%22)
 [2.5](https://github.com/camptocamp/ngeo/tree/2.5)|31/10/2021|[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22)  [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%222.5%22)
-[master](https://github.com/camptocamp/ngeo/tree/master)||[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22)
+[master](https://github.com/camptocamp/ngeo/tree/master)||[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 49 last days">49d</abbr> [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22)
+
 Stalled pull requests:
-* [#6435 Bump @types/d3 from 6.0.0 to 6.1.0](https://api.github.com/repos/camptocamp/ngeo/pulls/6435)
-Stalled pull requests:
-* [#6371 Bump webpack-cli from 3.3.12 to 4.1.0](https://api.github.com/repos/camptocamp/ngeo/pulls/6371)
-Stalled pull requests:
-* [#6342 Bump @types/bootstrap from 4.5.0 to 5.0.0](https://api.github.com/repos/camptocamp/ngeo/pulls/6342)
-Stalled pull requests:
-* [#6338 [Backport master] Opacity metadata on WMTS layers](https://api.github.com/repos/camptocamp/ngeo/pulls/6338)
-Stalled pull requests:
-* [#6336 Bump @types/d3-selection from 1.4.2 to 2.0.0](https://api.github.com/repos/camptocamp/ngeo/pulls/6336)
-Stalled pull requests:
-* [#6220 Bump @types/angular-dynamic-locale from 0.1.34 to 0.1.35](https://api.github.com/repos/camptocamp/ngeo/pulls/6220)
+* [#6435](https://api.github.com/repos/camptocamp/ngeo/pulls/6435) Bump @types/d3 from 6.0.0 to 6.1.0
+* [#6371](https://api.github.com/repos/camptocamp/ngeo/pulls/6371) Bump webpack-cli from 3.3.12 to 4.1.0
+* [#6342](https://api.github.com/repos/camptocamp/ngeo/pulls/6342) Bump @types/bootstrap from 4.5.0 to 5.0.0
+* [#6338](https://api.github.com/repos/camptocamp/ngeo/pulls/6338) [Backport master] Opacity metadata on WMTS layers
+* [#6336](https://api.github.com/repos/camptocamp/ngeo/pulls/6336) Bump @types/d3-selection from 1.4.2 to 2.0.0
+* [#6220](https://api.github.com/repos/camptocamp/ngeo/pulls/6220) Bump @types/angular-dynamic-locale from 0.1.34 to 0.1.35
 
 [c2cwsgiutils](https://github.com/camptocamp/c2cwsgiutils)
 ==========================================================
@@ -84,8 +78,9 @@ Version|Supported Until|CI status
 [3](https://github.com/camptocamp/c2cwsgiutils/tree/release_3)|31/10/2021|[![Build](https://github.com/camptocamp/c2cwsgiutils/workflows/Build/badge.svg?branch=release_3)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Build%22+branch%3A%22release_3%22)  [![Code scanning](https://github.com/camptocamp/c2cwsgiutils/workflows/Code%20scanning/badge.svg?branch=release_3)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_3%22)
 [4](https://github.com/camptocamp/c2cwsgiutils/tree/release_4)|30/06/2022|[![Build](https://github.com/camptocamp/c2cwsgiutils/workflows/Build/badge.svg?branch=release_4)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Build%22+branch%3A%22release_4%22) No runs [![Code scanning](https://github.com/camptocamp/c2cwsgiutils/workflows/Code%20scanning/badge.svg?branch=release_4)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_4%22)
 [master](https://github.com/camptocamp/c2cwsgiutils/tree/master)||[![Build](https://github.com/camptocamp/c2cwsgiutils/workflows/Build/badge.svg?branch=master)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Build%22+branch%3A%22master%22) <abbr title="No run for the 170 last days">170d</abbr> [![Code scanning](https://github.com/camptocamp/c2cwsgiutils/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
+
 Stalled pull requests:
-* [#631 Update Dependabot config file](https://api.github.com/repos/camptocamp/c2cwsgiutils/pulls/631)
+* [#631](https://api.github.com/repos/camptocamp/c2cwsgiutils/pulls/631) Update Dependabot config file
 
 [TileCloud](https://github.com/camptocamp/tilecloud)
 ====================================================
@@ -99,10 +94,10 @@ Version|Supported Until|CI status
 [1.4](https://github.com/camptocamp/tilecloud/tree/1.4)|31/10/2021|[![CodeQL scanning](https://github.com/camptocamp/tilecloud/workflows/CodeQL%20scanning/badge.svg?branch=1.4)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.4%22)
 [1.5](https://github.com/camptocamp/tilecloud/tree/1.5)|30/06/2022|[![CodeQL scanning](https://github.com/camptocamp/tilecloud/workflows/CodeQL%20scanning/badge.svg?branch=1.5)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.5%22)
 [master](https://github.com/camptocamp/tilecloud/tree/master)||[![Continuous integration](https://github.com/camptocamp/tilecloud/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![CodeQL scanning](https://github.com/camptocamp/tilecloud/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22)
+
 Stalled pull requests:
-* [#616 Bump pyproj from 2.6.1.post1 to 3.0.0.post1](https://api.github.com/repos/camptocamp/tilecloud/pulls/616)
-Stalled pull requests:
-* [#495 Create venv with Python3 in a dedicated folder](https://api.github.com/repos/camptocamp/tilecloud/pulls/495)
+* [#616](https://api.github.com/repos/camptocamp/tilecloud/pulls/616) Bump pyproj from 2.6.1.post1 to 3.0.0.post1
+* [#495](https://api.github.com/repos/camptocamp/tilecloud/pulls/495) Create venv with Python3 in a dedicated folder
 
 [TileCloud-chain](https://github.com/camptocamp/tilecloud-chain)
 ================================================================
@@ -122,12 +117,11 @@ Version|Supported Until|CI status
 [1.14](https://github.com/camptocamp/tilecloud-chain/tree/1.14)|31/12/2020|[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.14%22)  [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.14%22)
 [1.15](https://github.com/camptocamp/tilecloud-chain/tree/1.15)|31/12/2020|[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.15%22) <abbr title="No run for the 18 last days">18d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.15%22) <abbr title="No run for the 18 last days">18d</abbr>
 [master](https://github.com/camptocamp/tilecloud-chain/tree/master)||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22)
+
 Stalled pull requests:
-* [#750 [Backport 1.14] Wait that a tile is available](https://api.github.com/repos/camptocamp/tilecloud-chain/pulls/750)
-Stalled pull requests:
-* [#383 Allow applying dimensions through WMS FILTER parameter](https://api.github.com/repos/camptocamp/tilecloud-chain/pulls/383)
-Stalled pull requests:
-* [#259 Add ability to add format for alternate content type](https://api.github.com/repos/camptocamp/tilecloud-chain/pulls/259)
+* [#750](https://api.github.com/repos/camptocamp/tilecloud-chain/pulls/750) [Backport 1.14] Wait that a tile is available
+* [#383](https://api.github.com/repos/camptocamp/tilecloud-chain/pulls/383) Allow applying dimensions through WMS FILTER parameter
+* [#259](https://api.github.com/repos/camptocamp/tilecloud-chain/pulls/259) Add ability to add format for alternate content type
 
 [Print](https://github.com/mapfish/mapfish-print)
 =================================================
@@ -181,7 +175,7 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 [7.2](https://github.com/camptocamp/docker-mapserver/tree/7.2)|30/06/2022|19/02/2019|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.2)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.2%22)
 [7.4](https://github.com/camptocamp/docker-mapserver/tree/7.4)|31/10/2021|21/03/2020|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.4%22)
 [7.6](https://github.com/camptocamp/docker-mapserver/tree/7.6)|31/10/2021|31/07/2020|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.6)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.6%22) <abbr title="No run for the 46 last days">46d</abbr>
-[master](https://github.com/camptocamp/docker-mapserver/tree/master)|||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+[master](https://github.com/camptocamp/docker-mapserver/tree/master)|||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 96 last days">96d</abbr>
 
 [QGISserver](https://github.com/camptocamp/docker-qgis-server)
 ==============================================================
@@ -201,8 +195,9 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 [3.14](https://github.com/camptocamp/docker-qgis-server/tree/3.14)|11/09/2020|11/09/2020|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.14%22) <abbr title="No run for the 143 last days">143d</abbr>
 [3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|15/01/2022|31/06/2022|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.16%22) <abbr title="No run for the 8 last days">8d</abbr>
 [master](https://github.com/camptocamp/docker-qgis-server/tree/master)|||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+
 Stalled pull requests:
-* [#64 Enable 3D](https://api.github.com/repos/camptocamp/docker-qgis-server/pulls/64)
+* [#64](https://api.github.com/repos/camptocamp/docker-qgis-server/pulls/64) Enable 3D
 
 [Tomcat logback](https://github.com/camptocamp/docker-tomcat-logback)
 =====================================================================
@@ -218,7 +213,7 @@ Version|CI status
 -|-
 [9.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/9.0-jre11)|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=9.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%229.0-jre11%22) <abbr title="No run for the 36 last days">36d</abbr>
 [10.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/10.0-jre11)|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=10.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%2210.0-jre11%22) <abbr title="No run for the 36 last days">36d</abbr>
-[master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr>
+[master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 36 last days">36d</abbr>
 
 [Daily](https://github.com/camptocamp/docker-daily)
 ===================================================
@@ -243,8 +238,9 @@ Version|CI status
 
 No SECURITY.md file found
 
+
 Stalled pull requests:
-* [#2 Add me commune for geocommunes](https://api.github.com/repos/camptocamp/mutualized_print_config/pulls/2)
+* [#2](https://api.github.com/repos/camptocamp/mutualized_print_config/pulls/2) Add me commune for geocommunes
 
 [prometheus-metrics-geo](https://github.com/camptocamp/prometheus-metrics-geo)
 ==============================================================================
@@ -258,8 +254,9 @@ No SECURITY.md file found
 
 No SECURITY.md file found
 
+
 Stalled pull requests:
-* [#1 Use correct repo and version](https://api.github.com/repos/camptocamp/backport-action/pulls/1)
+* [#1](https://api.github.com/repos/camptocamp/backport-action/pulls/1) Use correct repo and version
 
 [Python action](https://github.com/camptocamp/python-action)
 ============================================================
