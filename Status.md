@@ -6,15 +6,15 @@ No SECURITY.md file found
 
 Version|CI status
 -|-
-[2.5](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-5)|[![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.5%22)  [![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-5%22) <abbr title="List of steps">Config, Geoportal</abbr>
-[2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)|[![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22)  [![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22) <abbr title="List of steps">Geoportal, Config</abbr>
+[2.5](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-5)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-5%22) <abbr title="List of steps">Config, Geoportal</abbr> [![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.5%22)
+[2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22) <abbr title="List of steps">Geoportal, Config</abbr> [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22)
 
 [c2cgeoportal](https://github.com/camptocamp/c2cgeoportal)
 ==========================================================
+[![Audit](https://github.com/camptocamp/c2cgeoportal/workflows/Audit/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">2.4, 2.5</abbr>
 [![Clean docker hub tags](https://github.com/camptocamp/c2cgeoportal/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
 [![Auto merge Dependabot updates](https://github.com/camptocamp/c2cgeoportal/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Lint pull request title](https://github.com/camptocamp/c2cgeoportal/workflows/Lint%20pull%20request%20title/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Lint%20pull%20request%20title%22) 
-[![Audit](https://github.com/camptocamp/c2cgeoportal/workflows/Audit/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">2.4, 2.5</abbr>
 [![Update status](https://github.com/camptocamp/c2cgeoportal/workflows/Update%20status/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Update%20status%22) 
 [![Backport](https://github.com/camptocamp/c2cgeoportal/workflows/Backport/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Backport%22) 
 
@@ -22,20 +22,20 @@ Version|Supported Until|CI status
 -|-|-
 <= 2.3|Unsupported|
 [2.4](https://github.com/camptocamp/c2cgeoportal/tree/2.4)|30/06/2022|[![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.4)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.4%22)
-[2.5](https://github.com/camptocamp/c2cgeoportal/tree/2.5)|31/10/2021|[![Update ngeo](https://github.com/camptocamp/c2cgeoportal/workflows/Update%20ngeo/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Update%20ngeo%22) <abbr title="No run for the 4 last days">4d</abbr> [![Rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%202.5%22)  [![QGIS rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20rebuild%202.5%22) <abbr title="List of steps">3.4, 3.10, 3.12, 3.14</abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22)  [![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%222.5%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.5%22)
-[master](https://github.com/camptocamp/c2cgeoportal/tree/master)||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 49 last days">49d</abbr> [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
+[2.5](https://github.com/camptocamp/c2cgeoportal/tree/2.5)|31/10/2021|[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%222.5%22)  [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.5%22)  [![Rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%202.5%22)  [![QGIS rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20rebuild%202.5%22) <abbr title="List of steps">3.4, 3.10, 3.12, 3.14</abbr> [![Update ngeo](https://github.com/camptocamp/c2cgeoportal/workflows/Update%20ngeo/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Update%20ngeo%22) <abbr title="No run for the 5 last days">5d</abbr>
+[master](https://github.com/camptocamp/c2cgeoportal/tree/master)||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
 Stale pull requests:
 * [#7207](https://github.com/camptocamp/c2cgeoportal/pull/7207) mapserver group filtering only work with mapserver 7.6 at least
 
 [ngeo](https://github.com/camptocamp/ngeo)
 ==========================================
-[![Backport](https://github.com/camptocamp/ngeo/workflows/Backport/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Backport%22) 
+[![Audit](https://github.com/camptocamp/ngeo/workflows/Audit/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">2.4, 2.5</abbr>
 [![Clean GitHub pages](https://github.com/camptocamp/ngeo/workflows/Clean%20GitHub%20pages/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Clean%20GitHub%20pages%22) 
 [![Auto merge Dependabot updates](https://github.com/camptocamp/ngeo/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Lint pull request title](https://github.com/camptocamp/ngeo/workflows/Lint%20pull%20request%20title/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Lint%20pull%20request%20title%22) 
-[![Audit](https://github.com/camptocamp/ngeo/workflows/Audit/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">2.4, 2.5</abbr>
 [![Add message on pull requests with the related examples](https://github.com/camptocamp/ngeo/workflows/Add%20message%20on%20pull%20requests%20with%20the%20related%20examples/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Add%20message%20on%20pull%20requests%20with%20the%20related%20examples%22) 
+[![Backport](https://github.com/camptocamp/ngeo/workflows/Backport/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|CI status
 -|-|-
@@ -55,10 +55,11 @@ Stale pull requests:
 [c2cwsgiutils](https://github.com/camptocamp/c2cwsgiutils)
 ==========================================================
 [![Rebuild](https://github.com/camptocamp/c2cwsgiutils/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Rebuild%22) <abbr title="List of steps">release_3, release_4</abbr>
-[![Backport](https://github.com/camptocamp/c2cwsgiutils/workflows/Backport/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Backport%22) 
+[![Audit](https://github.com/camptocamp/c2cwsgiutils/workflows/Audit/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">release_2, release_3, release_4</abbr>
 [![Clean docker hub tags](https://github.com/camptocamp/c2cwsgiutils/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 3 last days">3d</abbr>
 [![Auto merge Dependabot updates](https://github.com/camptocamp/c2cwsgiutils/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
-[![Audit](https://github.com/camptocamp/c2cwsgiutils/workflows/Audit/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">release_2, release_3, release_4</abbr>
+[![Backport](https://github.com/camptocamp/c2cwsgiutils/workflows/Backport/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Backport%22) 
+[![Auto merge Dependabot updates](https://github.com/camptocamp/c2cwsgiutils/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/c2cwsgiutils/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 
 Version|Supported Until|CI status
 -|-|-
@@ -89,10 +90,10 @@ Version|Supported Until|CI status
 [![Rebuild](https://github.com/camptocamp/tilecloud-chain/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Rebuild%22) <abbr title="List of steps">master, 1.15</abbr>
 [![Rebuild 1.14](https://github.com/camptocamp/tilecloud-chain/workflows/Rebuild%201.14/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Rebuild%201.14%22) 
 [![Rebuild old](https://github.com/camptocamp/tilecloud-chain/workflows/Rebuild%20old/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Rebuild%20old%22) <abbr title="List of steps">1.12, 1.13</abbr>
+[![Audit](https://github.com/camptocamp/tilecloud-chain/workflows/Audit/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">1.12, 1.13, 1.14, 1.15</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/tilecloud-chain/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
 [![Auto merge Dependabot updates](https://github.com/camptocamp/tilecloud-chain/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/camptocamp/tilecloud-chain/workflows/Backport/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Backport%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/tilecloud-chain/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
-[![Audit](https://github.com/camptocamp/tilecloud-chain/workflows/Audit/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">1.12, 1.13, 1.14, 1.15</abbr>
 
 Version|Supported Until|CI status
 -|-|-
@@ -107,10 +108,10 @@ Version|Supported Until|CI status
 =================================================
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22) <abbr title="List of steps">3.25, 3.24, master</abbr>
 [![Rebuild old](https://github.com/mapfish/mapfish-print/workflows/Rebuild%20old/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%20old%22) 
-[![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
-[![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Backport%22) 
 [![Audit](https://github.com/mapfish/mapfish-print/workflows/Audit/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">3.20, 3.21, 3.22, 3.23, 3.24, 3.25</abbr>
 [![Clean docker hub tags](https://github.com/mapfish/mapfish-print/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
+[![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|CI status
 -|-|-
@@ -126,10 +127,10 @@ Version|Supported Until|CI status
 [Shared Config Manager](https://github.com/camptocamp/shared_config_manager)
 ============================================================================
 [![Nightly](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Nightly%22) <abbr title="List of steps">release_1, release_2</abbr>
-[![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
-[![Backport](https://github.com/camptocamp/shared_config_manager/workflows/Backport/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Backport%22) 
 [![Audit](https://github.com/camptocamp/shared_config_manager/workflows/Audit/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">release_1, release_2</abbr>
 [![Clean docker hub tags](https://github.com/camptocamp/shared_config_manager/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
+[![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Backport](https://github.com/camptocamp/shared_config_manager/workflows/Backport/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|CI status
 -|-|-
@@ -140,9 +141,9 @@ Version|Supported Until|CI status
 [MapServer](https://github.com/camptocamp/docker-mapserver)
 ===========================================================
 [![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22) <abbr title="List of steps">master, 7.0, 7.2, 7.4, 7.6</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/docker-mapserver/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/camptocamp/docker-mapserver/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Backport%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/docker-mapserver/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
 
 Version|Supported Until|[Last Upstream Version](https://mapserver.org/announcements_all.html)|CI status
 -|-|-|-
@@ -156,9 +157,9 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 [QGISserver](https://github.com/camptocamp/docker-qgis-server)
 ==============================================================
 [![Rebuild](https://github.com/camptocamp/docker-qgis-server/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22) <abbr title="List of steps">master, 3.4, 3.10, 3.14, 3.16</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/docker-qgis-server/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/camptocamp/docker-qgis-server/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Backport%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/docker-qgis-server/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
 
 Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule)|CI status
 -|-|-|-
@@ -175,10 +176,10 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 [Tomcat logback](https://github.com/camptocamp/docker-tomcat-logback)
 =====================================================================
 [![Rebuild](https://github.com/camptocamp/docker-tomcat-logback/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Rebuild%22) Missing workflow
-[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-tomcat-logback/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 9 last days">9d</abbr>
-[![Backport](https://github.com/camptocamp/docker-tomcat-logback/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Backport%22) 
 [![Audit](https://github.com/camptocamp/docker-tomcat-logback/workflows/Audit/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Audit%22) Missing workflow
 [![Clean docker hub tags](https://github.com/camptocamp/docker-tomcat-logback/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) Missing workflow
+[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-tomcat-logback/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 9 last days">9d</abbr>
+[![Backport](https://github.com/camptocamp/docker-tomcat-logback/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Backport%22) 
 
 No SECURITY.md file found
 
