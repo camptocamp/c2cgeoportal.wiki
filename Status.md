@@ -7,7 +7,7 @@ No SECURITY.md file found
 Version|CI status
 -|-
 [2.5](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-5)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-5%22) <abbr title="No run for the 5 last days">5d</abbr>, <abbr title="List of steps">Config, Geoportal</abbr> [![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.5%22) <abbr title="No run for the 5 last days">5d</abbr>
-[2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22) <abbr title="List of steps">Geoportal, Config</abbr> [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22)
+[2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22) <abbr title="List of steps">Config, Geoportal</abbr> [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22)
 
 [c2cgeoportal](https://github.com/camptocamp/c2cgeoportal)
 ==========================================================
@@ -130,7 +130,7 @@ Version|Supported Until|CI status
 ============================================================================
 [![Nightly](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Nightly%22) <abbr title="List of steps">release_1, release_2</abbr>
 [![Audit](https://github.com/camptocamp/shared_config_manager/workflows/Audit/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Audit%22) <abbr title="List of steps">release_1, release_2</abbr>
-[![Clean docker hub tags](https://github.com/camptocamp/shared_config_manager/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 7 last days">7d</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/shared_config_manager/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
 [![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/camptocamp/shared_config_manager/workflows/Backport/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Backport%22) 
 
@@ -189,7 +189,7 @@ Version|CI status
 -|-
 [9.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/9.0-jre11)|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=9.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%229.0-jre11%22) <abbr title="No run for the 44 last days">44d</abbr>
 [10.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/10.0-jre11)|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=10.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%2210.0-jre11%22) <abbr title="No run for the 44 last days">44d</abbr>
-[master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr>
+[master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 4 last days">4d</abbr>
 
 [Daily](https://github.com/camptocamp/docker-daily)
 ===================================================
