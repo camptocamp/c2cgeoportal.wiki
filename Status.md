@@ -7,7 +7,7 @@ No SECURITY.md file found
 Version|CI status
 -|-
 [2.5](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-5)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-5%22) <abbr title="No run for the 12 last days">12d</abbr>, <abbr title="List of steps">Config, Geoportal</abbr> [![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.5%22) <abbr title="No run for the 12 last days">12d</abbr>
-[2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22)  [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22) <abbr title="List of steps">prod-2-6, prod-2-6-simple</abbr>
+[2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22) <abbr title="List of steps">Config, Geoportal</abbr> [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22) <abbr title="List of steps">prod-2-6, prod-2-6-simple</abbr>
 [2.6-simple](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6-simple)|[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6-simple)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6-simple%22)
 
 [c2cgeoportal](https://github.com/camptocamp/c2cgeoportal)
@@ -46,6 +46,8 @@ Version|Supported Until|CI status
 [master](https://github.com/camptocamp/ngeo/tree/master)||[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22)
 
 Stale pull requests:
+* [#6497](https://github.com/camptocamp/ngeo/pull/6497) Load API config from dynamic
+* [#6495](https://github.com/camptocamp/ngeo/pull/6495) [Backport 2.5] Enable to change the xy order on getFeature GML format
 * [#6371](https://github.com/camptocamp/ngeo/pull/6371) Bump webpack-cli from 3.3.12 to 4.1.0
 * [#6342](https://github.com/camptocamp/ngeo/pull/6342) Bump @types/bootstrap from 4.5.0 to 5.0.0
 * [#6336](https://github.com/camptocamp/ngeo/pull/6336) Bump @types/d3-selection from 1.4.2 to 2.0.0
