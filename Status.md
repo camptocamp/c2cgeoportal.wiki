@@ -234,7 +234,7 @@ Version|Used by|CI status
 Version|Supported Until|Last Upstream Commit|Used by|CI status
 -|-|-|-|-
 latest|30/06/2022|21/03/2016||
-[master](https://github.com/camptocamp/docker-tinyows/tree/master)|||<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tinyows/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 157 last days">157d</abbr>
+[master](https://github.com/camptocamp/docker-tinyows/tree/master)|||<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tinyows/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 158 last days">158d</abbr>
 
 [Mapcache](https://github.com/camptocamp/docker-mapcache)
 =========================================================
