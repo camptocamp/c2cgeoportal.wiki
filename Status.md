@@ -163,7 +163,7 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 ==============================================================
 [![Rebuild](https://github.com/camptocamp/docker-qgis-server/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22) 
 [![Clean docker hub tags](https://github.com/camptocamp/docker-qgis-server/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 22 last days">22d</abbr>
-[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 13 last days">13d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 14 last days">14d</abbr>
 [![Backport](https://github.com/camptocamp/docker-qgis-server/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule)|Used by|CI status
@@ -176,7 +176,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 [3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|15/05/2020|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22) <abbr title="No run for the 30 last days">30d</abbr>
 [3.14](https://github.com/camptocamp/docker-qgis-server/tree/3.14)|11/09/2020|11/09/2020||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.14%22) <abbr title="No run for the 30 last days">30d</abbr>
 [3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|15/01/2022|31/06/2022||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.16%22) <abbr title="No run for the 24 last days">24d</abbr>
-[master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 13 last days">13d</abbr>
+[master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 14 last days">14d</abbr>
 
 Stale pull requests:
 * [#81](https://github.com/camptocamp/docker-qgis-server/pull/81) [Backport master] Use c2cciutils - publish to GitHub Container Registry
@@ -317,7 +317,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Nightly, Build, Rebuild
+Missing workflows: Rebuild, Build, Nightly
 
 Version|Used by|CI status
 -|-|-
