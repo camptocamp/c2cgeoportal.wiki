@@ -312,7 +312,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Rebuild, Nightly, Build
+Missing workflows: Nightly, Build, Rebuild
 
 Version|Used by|CI status
 -|-|-
