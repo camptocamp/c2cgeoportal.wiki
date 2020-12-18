@@ -128,7 +128,7 @@ Version|Supported Until|Used by|CI status
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Backport%22) 
 
-Missing workflows: Rebuild 3.20 - 3.22, Rebuild 3.23
+Missing workflows: Rebuild 3.23, Rebuild 3.20 - 3.22
 
 Version|Supported Until|Used by|CI status
 -|-|-|-
@@ -193,7 +193,7 @@ No SECURITY.md file found
 Version|Used by|CI status
 -|-|-
 [8.5-jre8](https://github.com/camptocamp/docker-tomcat-logback/tree/8.5-jre8)|<abbr title="MapFish-print 3.20">3.2</abbr> <abbr title="MapFish-print 3.21">3.21</abbr> <abbr title="MapFish-print 3.22">3.22</abbr> <abbr title="MapFish-print 3.23">3.23</abbr> <abbr title="MapFish-print 3.24">3.24</abbr> <abbr title="MapFish-print 3.25">3.25</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=8.5-jre8)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%228.5-jre8%22) No runs
-[9.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/9.0-jre11)|<abbr title="MapFish-print 3.26">3.26</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=9.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%229.0-jre11%22) <abbr title="No run for the 69 last days">69d</abbr>
+[9.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/9.0-jre11)|<abbr title="MapFish-print 3.26">3.26</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=9.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%229.0-jre11%22) <abbr title="No run for the 70 last days">70d</abbr>
 [10.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/10.0-jre11)||[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=10.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%2210.0-jre11%22) <abbr title="No run for the 70 last days">70d</abbr>
 [master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)||[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
@@ -235,7 +235,7 @@ Missing workflows: CodeQL scanning
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/backport-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/backport-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) No runs
+[master](https://github.com/camptocamp/backport-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/backport-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
 [Gopass Summon action](https://github.com/camptocamp/initialise-gopass-summon-action)
 =====================================================================================
@@ -253,9 +253,11 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
+Missing workflows: Rebuild, CodeQL scanning
+
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/python-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/python-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) Missing workflow
+[master](https://github.com/camptocamp/python-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/python-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
 [Shared Config Manager](https://github.com/camptocamp/shared_config_manager)
 ============================================================================
@@ -290,9 +292,11 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
+Missing workflows: CodeQL scanning
+
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![Continuous integration](https://github.com/camptocamp/private-geo-charts/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) Missing workflow
+[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![Continuous integration](https://github.com/camptocamp/private-geo-charts/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) No runs
 
 [Prometheus metrics geo](https://github.com/camptocamp/prometheus-metrics-geo)
 ==============================================================================
@@ -309,24 +313,22 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
+Missing workflows: CodeQL scanning
+
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/mutualized_print_config/tree/master)||[![Continuous integration](https://github.com/camptocamp/mutualized_print_config/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/mutualized_print_config/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) Missing workflow
+[master](https://github.com/camptocamp/mutualized_print_config/tree/master)||[![Continuous integration](https://github.com/camptocamp/mutualized_print_config/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/mutualized_print_config/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
 [Mutualized print logs](https://github.com/camptocamp/mapfish-print-logs)
 =========================================================================
 
 No SECURITY.md file found
 
-Missing workflows: Nightly, Rebuild, Build
+Missing workflows: Build, Rebuild, Nightly
 
 Version|Used by|CI status
 -|-|-
 [master](https://github.com/camptocamp/mapfish-print-logs/tree/master)||[![Continuous integration](https://github.com/camptocamp/mapfish-print-logs/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) Missing workflow
-
-Stale pull requests:
-* [#17](https://github.com/camptocamp/mapfish-print-logs/pull/17) Bump humanfriendly from 7.1.1 to 9.1 in /api
-* [#14](https://github.com/camptocamp/mapfish-print-logs/pull/14) Update c2cwsgiutils[broadcast] requirement from <4,>=3.0.0 to >=3.0.0,<5 in /api
 
 [Daily](https://github.com/camptocamp/docker-daily)
 ===================================================
