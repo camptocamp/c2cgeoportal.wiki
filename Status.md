@@ -265,7 +265,7 @@ Version|Supported Until|Used by|CI status
 -|-|-|-
 [1](https://github.com/camptocamp/shared_config_manager/tree/release_1)|31/12/2020||[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_1%22)  [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_1%22)
 [2](https://github.com/camptocamp/shared_config_manager/tree/release_2)|31/12/2020||[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_2%22) No runs [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_2%22)
-[master](https://github.com/camptocamp/shared_config_manager/tree/master)|||[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22master%22) <abbr title="No run for the 56 last days">56d</abbr> [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
+[master](https://github.com/camptocamp/shared_config_manager/tree/master)|||[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22master%22) <abbr title="No run for the 57 last days">57d</abbr> [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
 [Varnish Trovilo](https://github.com/camptocamp/docker-trovilo-varnish)
 =======================================================================
@@ -312,7 +312,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Rebuild, Build, Nightly
+Missing workflows: Rebuild, Nightly, Build
 
 Version|Used by|CI status
 -|-|-
