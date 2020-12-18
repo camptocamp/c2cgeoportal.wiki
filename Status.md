@@ -122,11 +122,13 @@ Version|Supported Until|Used by|CI status
 [Print](https://github.com/mapfish/mapfish-print)
 =================================================
 [![Rebuild](https://github.com/mapfish/mapfish-print/workflows/Rebuild/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%22) 
-[![Rebuild old](https://github.com/mapfish/mapfish-print/workflows/Rebuild%20old/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%20old%22) 
+[![Rebuild old](https://github.com/mapfish/mapfish-print/workflows/Rebuild%20old/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Rebuild%20old%22) Missing workflow
 [![Audit](https://github.com/mapfish/mapfish-print/workflows/Audit/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Audit%22) 
 [![Clean docker hub tags](https://github.com/mapfish/mapfish-print/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Backport%22) 
+
+Missing workflows: Rebuild 3.20 - 3.22, Rebuild 3.23
 
 Version|Supported Until|Used by|CI status
 -|-|-|-
@@ -312,7 +314,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Nightly, Rebuild, Build
+Missing workflows: Rebuild, Nightly, Build
 
 Version|Used by|CI status
 -|-|-
