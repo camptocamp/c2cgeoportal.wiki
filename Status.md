@@ -261,7 +261,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Rebuild, Clean Docker hub tags
+Missing workflows: Clean Docker hub tags, CodeQL scanning, Rebuild
 
 Version|Used by|CI status
 -|-|-
@@ -290,7 +290,7 @@ Version|Supported Until|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Clean Docker hub tags
+Missing workflows: Clean Docker hub tags, CodeQL scanning
 
 Version|Used by|CI status
 -|-|-
@@ -336,7 +336,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Build, Rebuild, Nightly
+Missing workflows: Nightly, CodeQL scanning, Build, Rebuild
 
 Version|Used by|CI status
 -|-|-
