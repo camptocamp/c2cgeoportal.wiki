@@ -256,7 +256,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Rebuild, Clean Docker hub tags
+Missing workflows: Clean Docker hub tags, Rebuild, CodeQL scanning
 
 Version|Used by|CI status
 -|-|-
@@ -276,7 +276,7 @@ Version|Supported Until|Used by|CI status
 -|-|-|-
 [1](https://github.com/camptocamp/shared_config_manager/tree/release_1)|31/12/2020||[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_1%22) <abbr title="No run for the 5 last days">5d</abbr> [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_1)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_1%22) <abbr title="No run for the 5 last days">5d</abbr>
 [2](https://github.com/camptocamp/shared_config_manager/tree/release_2)|31/12/2020||[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22release_2%22) No runs [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22release_2%22) <abbr title="No run for the 5 last days">5d</abbr>
-[master](https://github.com/camptocamp/shared_config_manager/tree/master)|||[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22master%22) <abbr title="No run for the 61 last days">61d</abbr> [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
+[master](https://github.com/camptocamp/shared_config_manager/tree/master)|||[![Build](https://github.com/camptocamp/shared_config_manager/workflows/Build/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Build%22+branch%3A%22master%22) <abbr title="No run for the 62 last days">62d</abbr> [![Code scanning](https://github.com/camptocamp/shared_config_manager/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
 
 [Varnish Trovilo](https://github.com/camptocamp/docker-trovilo-varnish)
 =======================================================================
@@ -285,7 +285,7 @@ Version|Supported Until|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Clean Docker hub tags
+Missing workflows: Clean Docker hub tags, CodeQL scanning
 
 Version|Used by|CI status
 -|-|-
@@ -331,7 +331,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Nightly, Build, CodeQL scanning, Rebuild
+Missing workflows: Rebuild, Build, CodeQL scanning, Nightly
 
 Version|Used by|CI status
 -|-|-
