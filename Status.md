@@ -130,7 +130,7 @@ Version|Supported Until|Used by|CI status
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Backport%22) 
 
-Missing workflows: Rebuild 3.20 - 3.22, Rebuild 3.23
+Missing workflows: Rebuild 3.23, Rebuild 3.20 - 3.22
 
 Version|Supported Until|Used by|CI status
 -|-|-|-
@@ -252,11 +252,11 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Rebuild, Clean Docker hub tags
+Missing workflows: Rebuild, CodeQL scanning, Clean Docker hub tags
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/python-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/python-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+[master](https://github.com/camptocamp/python-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/python-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr>
 
 [Shared Config Manager](https://github.com/camptocamp/shared_config_manager)
 ============================================================================
@@ -293,7 +293,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Auto merge Dependabot updates
+Missing workflows: Auto merge Dependabot updates, CodeQL scanning
 
 Version|Used by|CI status
 -|-|-
@@ -327,7 +327,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Rebuild, Build, Nightly, CodeQL scanning
+Missing workflows: Rebuild, CodeQL scanning, Build, Nightly
 
 Version|Used by|CI status
 -|-|-
