@@ -188,8 +188,8 @@ No SECURITY.md file found
 Version|Used by|CI status
 -|-|-
 [8.5-jre8](https://github.com/camptocamp/docker-tomcat-logback/tree/8.5-jre8)|<abbr title="MapFish-print 3.20">3.2</abbr> <abbr title="MapFish-print 3.21">3.21</abbr> <abbr title="MapFish-print 3.22">3.22</abbr> <abbr title="MapFish-print 3.23">3.23</abbr> <abbr title="MapFish-print 3.24">3.24</abbr> <abbr title="MapFish-print 3.25">3.25</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=8.5-jre8)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%228.5-jre8%22) No runs
-[9.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/9.0-jre11)|<abbr title="MapFish-print 3.26">3.26</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=9.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%229.0-jre11%22) <abbr title="No run for the 75 last days">75d</abbr>
-[10.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/10.0-jre11)||[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=10.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%2210.0-jre11%22) <abbr title="No run for the 75 last days">75d</abbr>
+[9.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/9.0-jre11)|<abbr title="MapFish-print 3.26">3.26</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=9.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%229.0-jre11%22) <abbr title="No run for the 76 last days">76d</abbr>
+[10.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/10.0-jre11)||[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=10.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%2210.0-jre11%22) <abbr title="No run for the 76 last days">76d</abbr>
 [master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)||[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
 
 [Tiny OWS](https://github.com/camptocamp/docker-tinyows)
@@ -216,7 +216,7 @@ Version|Supported Until|Used by|CI status
 
 [C2C template](https://github.com/camptocamp/c2c.template)
 ==========================================================
-[![Continuous integration](https://github.com/camptocamp/c2c.template/workflows/Continuous%20integration/badge.svg)](https://github.com/camptocamp/c2c.template/actions?query=workflow%3A%22Continuous%20integration%22) <abbr title="No run for the 321 last days">321d</abbr>
+[![Continuous integration](https://github.com/camptocamp/c2c.template/workflows/Continuous%20integration/badge.svg)](https://github.com/camptocamp/c2c.template/actions?query=workflow%3A%22Continuous%20integration%22) <abbr title="No run for the 322 last days">322d</abbr>
 
 No SECURITY.md file found
 
@@ -248,7 +248,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Clean Docker hub tags, Rebuild, CodeQL scanning
+Missing workflows: CodeQL scanning, Clean Docker hub tags, Rebuild
 
 Version|Used by|CI status
 -|-|-
@@ -277,7 +277,7 @@ Version|Supported Until|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Clean Docker hub tags, CodeQL scanning
+Missing workflows: CodeQL scanning, Clean Docker hub tags
 
 Version|Used by|CI status
 -|-|-
@@ -289,7 +289,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Auto merge Dependabot updates, CodeQL scanning
+Missing workflows: CodeQL scanning, Auto merge Dependabot updates
 
 Version|Used by|CI status
 -|-|-
@@ -323,7 +323,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Nightly, Build, Rebuild
+Missing workflows: Build, Nightly, CodeQL scanning, Rebuild
 
 Version|Used by|CI status
 -|-|-
