@@ -30,9 +30,6 @@ Version|Supported Until|Used by|CI status
 [2.5](https://github.com/camptocamp/c2cgeoportal/tree/2.5)|31/10/2021||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%222.5%22)  [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.5%22)  [![Rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%202.5%22)  [![QGIS rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20rebuild%202.5%22) <abbr title="List of steps">2.5, 3.4, 2.5, 3.10, 2.5, 3.12, 2.5, 3.14</abbr> [![Update ngeo](https://github.com/camptocamp/c2cgeoportal/workflows/Update%20ngeo/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Update%20ngeo%22) Missing workflow
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)|||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
-Stale pull requests:
-* [#7335](https://github.com/camptocamp/c2cgeoportal/pull/7335) Add missing copyright headers
-
 [ngeo](https://github.com/camptocamp/ngeo)
 ==========================================
 [![Audit](https://github.com/camptocamp/ngeo/workflows/Audit/badge.svg)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Audit%22) 
@@ -51,7 +48,6 @@ Version|Supported Until|Used by|CI status
 
 Stale pull requests:
 * [#6511](https://github.com/camptocamp/ngeo/pull/6511) Bump @types/bootstrap from 4.5.0 to 5.0.1
-* [#6503](https://github.com/camptocamp/ngeo/pull/6503) Add missing copyright headers
 * [#6495](https://github.com/camptocamp/ngeo/pull/6495) [Backport 2.5] Enable to change the xy order on getFeature GML format
 * [#6371](https://github.com/camptocamp/ngeo/pull/6371) Bump webpack-cli from 3.3.12 to 4.1.0
 * [#6336](https://github.com/camptocamp/ngeo/pull/6336) Bump @types/d3-selection from 1.4.2 to 2.0.0
@@ -130,7 +126,7 @@ Version|Supported Until|Used by|CI status
 [![Auto merge Dependabot updates](https://github.com/mapfish/mapfish-print/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/mapfish/mapfish-print/workflows/Backport/badge.svg)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Backport%22) 
 
-Missing workflows: Rebuild 3.23, Rebuild 3.20 - 3.22
+Missing workflows: Rebuild 3.20 - 3.22, Rebuild 3.23
 
 Version|Supported Until|Used by|CI status
 -|-|-|-
@@ -327,7 +323,7 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
-Missing workflows: Nightly, CodeQL scanning, Rebuild, Build
+Missing workflows: CodeQL scanning, Nightly, Build, Rebuild
 
 Version|Used by|CI status
 -|-|-
