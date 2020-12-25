@@ -143,7 +143,7 @@ Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 3.19|Unsupported||
 [3.20](https://github.com/mapfish/mapfish-print/tree/3.20)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.20)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.20%22) <abbr title="No run for the 7 last days">7d</abbr>
-[3.21](https://github.com/mapfish/mapfish-print/tree/3.21)|31/10/2021||[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.21)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.21%22) <abbr title="No run for the 7 last days">7d</abbr>
+[3.21](https://github.com/mapfish/mapfish-print/tree/3.21)|31/10/2021||[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.21)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.21%22) <abbr title="No run for the 8 last days">8d</abbr>
 [3.22](https://github.com/mapfish/mapfish-print/tree/3.22)|31/10/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.22)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.22%22) <abbr title="No run for the 8 last days">8d</abbr>
 [3.23](https://github.com/mapfish/mapfish-print/tree/3.23)|31/10/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.23%22) <abbr title="No run for the 8 last days">8d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.23%22) <abbr title="No run for the 8 last days">8d</abbr>
 [3.24](https://github.com/mapfish/mapfish-print/tree/3.24)|31/12/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.24)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.24%22) <abbr title="No run for the 8 last days">8d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.24)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.24%22) <abbr title="No run for the 8 last days">8d</abbr>
@@ -194,7 +194,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 Version|Supported Until|Last Upstream Commit|Used by|CI status
 -|-|-|-|-
 latest|30/06/2022|21/03/2016||
-[master](https://github.com/camptocamp/docker-tinyows/tree/master)|||<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tinyows/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 16 last days">16d</abbr>
+[master](https://github.com/camptocamp/docker-tinyows/tree/master)|||<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tinyows/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 17 last days">17d</abbr>
 
 ## [C2C template](https://github.com/camptocamp/c2c.template)
 
@@ -313,7 +313,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 
 No SECURITY.md file found
 
-Missing workflows: Nightly, Rebuild, Build, CodeQL scanning
+Missing workflows: Rebuild, Build, CodeQL scanning, Nightly
 
 Version|Used by|CI status
 -|-|-
