@@ -339,7 +339,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 
 No SECURITY.md file found
 
-Missing workflows: Build, CodeQL scanning, Nightly, Rebuild
+Missing workflows: CodeQL scanning, Nightly, Rebuild, Build
 
 Version|Used by|CI status
 -|-|-
