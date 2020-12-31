@@ -28,7 +28,7 @@ The GeoMapFish server part
 Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 2.3|Unsupported||
-[2.4](https://github.com/camptocamp/c2cgeoportal/tree/2.4)|30/06/2022||[![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.4)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.4%22) <abbr title="No run for the 8 last days">8d</abbr>
+[2.4](https://github.com/camptocamp/c2cgeoportal/tree/2.4)|30/06/2022||[![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.4)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.4%22) <abbr title="No run for the 9 last days">9d</abbr>
 [2.5](https://github.com/camptocamp/c2cgeoportal/tree/2.5)|31/10/2021||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%222.5%22) <abbr title="No run for the 7 last days">7d</abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22) <abbr title="No run for the 7 last days">7d</abbr> [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%222.5%22) <abbr title="No run for the 7 last days">7d</abbr> [![Rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%202.5%22)  [![QGIS rebuild 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20rebuild%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20rebuild%202.5%22) <abbr title="List of steps">2.5, 3.4, 2.5, 3.10, 2.5, 3.12, 2.5, 3.14</abbr> [![Update ngeo 2.5](https://github.com/camptocamp/c2cgeoportal/workflows/Update%20ngeo%202.5/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Update%20ngeo%202.5%22) <abbr title="No run for the 6 last days">6d</abbr>
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)|||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)  [![Rebuild master](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild%20master/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%20master%22)
 
@@ -184,7 +184,7 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule)|Used by|CI status
 -|-|-|-|-
 <= 3.2|Unsupported|Unsupported||
-[3.4](https://github.com/camptocamp/docker-qgis-server/tree/3.4)|31/06/2022|17/01/2020|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.4%22) <abbr title="No run for the 6 last days">6d</abbr>
+[3.4](https://github.com/camptocamp/docker-qgis-server/tree/3.4)|31/06/2022|17/01/2020|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.4%22) <abbr title="No run for the 7 last days">7d</abbr>
 3.6|Unsupported|Unsupported||
 3.8|Unsupported|Unsupported||
 [3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|15/01/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.10%22) <abbr title="No run for the 6 last days">6d</abbr>
@@ -339,7 +339,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 
 No SECURITY.md file found
 
-Missing workflows: Nightly, Build, CodeQL scanning, Rebuild
+Missing workflows: Rebuild, Build, Nightly, CodeQL scanning
 
 Version|Used by|CI status
 -|-|-
