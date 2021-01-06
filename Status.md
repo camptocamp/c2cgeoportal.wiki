@@ -57,7 +57,6 @@ Stale pull requests:
 * [#6536](https://github.com/camptocamp/ngeo/pull/6536) Bump d3 from 5.16.0 to 6.3.1
 * [#6511](https://github.com/camptocamp/ngeo/pull/6511) Bump @types/bootstrap from 4.5.0 to 5.0.1
 * [#6495](https://github.com/camptocamp/ngeo/pull/6495) [Backport 2.5] Enable to change the xy order on getFeature GML format
-* [#6451](https://github.com/camptocamp/ngeo/pull/6451) Mapillary
 * [#6371](https://github.com/camptocamp/ngeo/pull/6371) Bump webpack-cli from 3.3.12 to 4.1.0
 * [#6336](https://github.com/camptocamp/ngeo/pull/6336) Bump @types/d3-selection from 1.4.2 to 2.0.0
 * [#6220](https://github.com/camptocamp/ngeo/pull/6220) Bump @types/angular-dynamic-locale from 0.1.34 to 0.1.35
@@ -330,7 +329,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 
 No SECURITY.md file found
 
-Missing workflows: CodeQL scanning, Rebuild, Nightly, Build
+Missing workflows: Rebuild, CodeQL scanning, Build, Nightly
 
 Version|Used by|CI status
 -|-|-
