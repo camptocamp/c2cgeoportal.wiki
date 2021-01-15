@@ -55,7 +55,6 @@ Version|Supported Until|Used by|CI status
 
 Stale pull requests:
 * [#6666](https://github.com/camptocamp/ngeo/pull/6666) Bump typedoc from 0.19.2 to 0.20.14
-* [#6665](https://github.com/camptocamp/ngeo/pull/6665) Bump @types/bootstrap from 4.5.0 to 5.0.3
 * [#6495](https://github.com/camptocamp/ngeo/pull/6495) [Backport 2.5] Enable to change the xy order on getFeature GML format
 * [#6371](https://github.com/camptocamp/ngeo/pull/6371) Bump webpack-cli from 3.3.12 to 4.1.0
 * [#6336](https://github.com/camptocamp/ngeo/pull/6336) Bump @types/d3-selection from 1.4.2 to 2.0.0
@@ -74,7 +73,7 @@ Some utils for the CI (checks, publish, audit, clean)
 Version|Supported Until|Used by|CI status
 -|-|-|-
 < 1.0|Unsupported||
-[1.0](https://github.com/camptocamp/c2cciutils/tree/1.0)|Best effort||[![Continuous integration](https://github.com/camptocamp/c2cciutils/workflows/Continuous%20integration/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.0%22)  [![CodeQL scanning](https://github.com/camptocamp/c2cciutils/workflows/CodeQL%20scanning/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.0%22)
+[1.0](https://github.com/camptocamp/c2cciutils/tree/1.0)|Best effort||[![Continuous integration](https://github.com/camptocamp/c2cciutils/workflows/Continuous%20integration/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.0%22) <abbr title="No run for the 3 last days">3d</abbr> [![CodeQL scanning](https://github.com/camptocamp/c2cciutils/workflows/CodeQL%20scanning/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.0%22) <abbr title="No run for the 3 last days">3d</abbr>
 [master](https://github.com/camptocamp/c2cciutils/tree/master)|||[![Continuous integration](https://github.com/camptocamp/c2cciutils/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr> [![CodeQL scanning](https://github.com/camptocamp/c2cciutils/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr>
 
 ## [Camptocamp WSGI utilities](https://github.com/camptocamp/c2cwsgiutils)
@@ -128,10 +127,10 @@ A tool for tile generation from WMS to WMTS
 Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 1.11|Unsupported||
-[1.12](https://github.com/camptocamp/tilecloud-chain/tree/1.12)|Best effort||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.12)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.12%22) <abbr title="No run for the 28 last days">28d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.12)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.12%22) <abbr title="No run for the 28 last days">28d</abbr>
-[1.13](https://github.com/camptocamp/tilecloud-chain/tree/1.13)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.13%22) <abbr title="No run for the 28 last days">28d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.13%22) <abbr title="No run for the 28 last days">28d</abbr>
-[1.14](https://github.com/camptocamp/tilecloud-chain/tree/1.14)|Best effort||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.14%22) <abbr title="No run for the 28 last days">28d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.14%22) <abbr title="No run for the 28 last days">28d</abbr>
-[1.15](https://github.com/camptocamp/tilecloud-chain/tree/1.15)|Best effort||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.15%22) <abbr title="No run for the 28 last days">28d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.15%22) <abbr title="No run for the 28 last days">28d</abbr>
+[1.12](https://github.com/camptocamp/tilecloud-chain/tree/1.12)|Best effort||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.12)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.12%22) <abbr title="No run for the 29 last days">29d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.12)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.12%22) <abbr title="No run for the 29 last days">29d</abbr>
+[1.13](https://github.com/camptocamp/tilecloud-chain/tree/1.13)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.13%22) <abbr title="No run for the 29 last days">29d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.13%22) <abbr title="No run for the 29 last days">29d</abbr>
+[1.14](https://github.com/camptocamp/tilecloud-chain/tree/1.14)|Best effort||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.14%22) <abbr title="No run for the 29 last days">29d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.14)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.14%22) <abbr title="No run for the 29 last days">29d</abbr>
+[1.15](https://github.com/camptocamp/tilecloud-chain/tree/1.15)|Best effort||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%221.15%22) <abbr title="No run for the 29 last days">29d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.15%22) <abbr title="No run for the 29 last days">29d</abbr>
 [master](https://github.com/camptocamp/tilecloud-chain/tree/master)|||[![Continuous integration](https://github.com/camptocamp/tilecloud-chain/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![CodeQL scanning](https://github.com/camptocamp/tilecloud-chain/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22)
 
 ## [Print](https://github.com/mapfish/mapfish-print)
@@ -151,9 +150,9 @@ Version|Supported Until|Used by|CI status
 <= 3.19|Unsupported||
 [3.20](https://github.com/mapfish/mapfish-print/tree/3.20)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.20)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.20%22) <abbr title="No run for the 28 last days">28d</abbr>
 [3.21](https://github.com/mapfish/mapfish-print/tree/3.21)|31/10/2021||[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.21)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.21%22) <abbr title="No run for the 28 last days">28d</abbr>
-[3.22](https://github.com/mapfish/mapfish-print/tree/3.22)|31/10/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.22)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.22%22) <abbr title="No run for the 28 last days">28d</abbr>
-[3.23](https://github.com/mapfish/mapfish-print/tree/3.23)|31/10/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.23%22) <abbr title="No run for the 28 last days">28d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.23%22) <abbr title="No run for the 28 last days">28d</abbr>
-[3.24](https://github.com/mapfish/mapfish-print/tree/3.24)|31/12/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.24)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.24%22) <abbr title="No run for the 28 last days">28d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.24)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.24%22) <abbr title="No run for the 28 last days">28d</abbr>
+[3.22](https://github.com/mapfish/mapfish-print/tree/3.22)|31/10/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.22)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.22%22) <abbr title="No run for the 29 last days">29d</abbr>
+[3.23](https://github.com/mapfish/mapfish-print/tree/3.23)|31/10/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.23%22) <abbr title="No run for the 29 last days">29d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.23%22) <abbr title="No run for the 29 last days">29d</abbr>
+[3.24](https://github.com/mapfish/mapfish-print/tree/3.24)|31/12/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.24)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.24%22) <abbr title="No run for the 29 last days">29d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.24)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.24%22) <abbr title="No run for the 29 last days">29d</abbr>
 [3.25](https://github.com/mapfish/mapfish-print/tree/3.25)|31/12/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.25)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.25%22) <abbr title="No run for the 29 last days">29d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.25)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.25%22) <abbr title="No run for the 29 last days">29d</abbr>
 [3.26](https://github.com/mapfish/mapfish-print/tree/3.26)|31/06/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.26)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.26%22) <abbr title="No run for the 29 last days">29d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.26)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.26%22) <abbr title="No run for the 29 last days">29d</abbr>
 [master](https://github.com/mapfish/mapfish-print/tree/master)|||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
@@ -162,7 +161,7 @@ Version|Supported Until|Used by|CI status
 
 [![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22) 
 [![Clean docker hub tags](https://github.com/camptocamp/docker-mapserver/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 21 last days">21d</abbr>
-[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 3 last days">3d</abbr>
 [![Backport](https://github.com/camptocamp/docker-mapserver/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|[Last Upstream Version](https://mapserver.org/announcements_all.html)|Used by|CI status
@@ -177,8 +176,8 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 ## [QGISserver](https://github.com/camptocamp/docker-qgis-server)
 
 [![Rebuild](https://github.com/camptocamp/docker-qgis-server/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Rebuild%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/docker-qgis-server/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) 
-[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Clean docker hub tags](https://github.com/camptocamp/docker-qgis-server/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 3 last days">3d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-qgis-server/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 3 last days">3d</abbr>
 [![Backport](https://github.com/camptocamp/docker-qgis-server/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule)|Used by|CI status
@@ -188,12 +187,13 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 3.6|Unsupported|Unsupported||
 3.8|Unsupported|Unsupported||
 [3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|15/01/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.10%22) <abbr title="No run for the 6 last days">6d</abbr>
-[3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22) <abbr title="No run for the 58 last days">58d</abbr>
+[3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22) <abbr title="No run for the 59 last days">59d</abbr>
 [3.14](https://github.com/camptocamp/docker-qgis-server/tree/3.14)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.14%22) <abbr title="No run for the 23 last days">23d</abbr>
 [3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|15/01/2022|31/06/2022||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.16%22) <abbr title="No run for the 7 last days">7d</abbr>
 [master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
 
 Stale pull requests:
+* [#100](https://github.com/camptocamp/docker-qgis-server/pull/100) Bump c2cciutils from 1.0.dev20201224081728 to 1.0.dev20210111121829 in /ci
 * [#98](https://github.com/camptocamp/docker-qgis-server/pull/98) Bump osgeo/gdal from ubuntu-small-3.2.0 to ubuntu-small-3.2.1
 
 ## [Tiny OWS](https://github.com/camptocamp/docker-tinyows)
@@ -245,7 +245,7 @@ Version|Used by|CI status
 Base container to create a Docker action in Python
 
 [![Rebuild](https://github.com/camptocamp/python-action/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Rebuild%22) 
-[![Clean Docker hub tags](https://github.com/camptocamp/python-action/workflows/Clean%20Docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Clean%20Docker%20hub%20tags%22) 
+[![Clean Docker hub tags](https://github.com/camptocamp/python-action/workflows/Clean%20Docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Clean%20Docker%20hub%20tags%22) <abbr title="No run for the 3 last days">3d</abbr>
 
 No SECURITY.md file found
 
@@ -253,7 +253,7 @@ Missing workflows: Auto merge Dependabot updates
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/python-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/python-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 8 last days">8d</abbr>
+[master](https://github.com/camptocamp/python-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/python-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/python-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 9 last days">9d</abbr>
 # Openshift and others
 
 ## [Shared Config Manager](https://github.com/camptocamp/shared_config_manager)
@@ -265,7 +265,7 @@ to the application
 [![Nightly](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Nightly%22) 
 [![Audit](https://github.com/camptocamp/shared_config_manager/workflows/Audit/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Audit%22) 
 [![Clean docker hub tags](https://github.com/camptocamp/shared_config_manager/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 21 last days">21d</abbr>
-[![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 3 last days">3d</abbr>
 [![Backport](https://github.com/camptocamp/shared_config_manager/workflows/Backport/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|Used by|CI status
@@ -277,14 +277,14 @@ Version|Supported Until|Used by|CI status
 ## [Varnish Trovilo](https://github.com/camptocamp/docker-trovilo-varnish)
 
 [![Rebuild](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Rebuild%22) 
-[![Clean Docker hub tags](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Clean%20Docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Clean%20Docker%20hub%20tags%22) <abbr title="No run for the 8 last days">8d</abbr>
-[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Clean Docker hub tags](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Clean%20Docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Clean%20Docker%20hub%20tags%22) <abbr title="No run for the 9 last days">9d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 3 last days">3d</abbr>
 
 No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/docker-trovilo-varnish/tree/master)||[![Continuous integration](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 8 last days">8d</abbr>
+[master](https://github.com/camptocamp/docker-trovilo-varnish/tree/master)||[![Continuous integration](https://github.com/camptocamp/docker-trovilo-varnish/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-trovilo-varnish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 9 last days">9d</abbr>
 
 ## [Private geo charts](https://github.com/camptocamp/private-geo-charts)
 
@@ -302,19 +302,19 @@ Version|Used by|CI status
 ## [Dashboard backup](https://github.com/camptocamp/geospatial-dashboards)
 
 [![Backup Grafana](https://github.com/camptocamp/geospatial-dashboards/workflows/Backup%20Grafana/badge.svg)](https://github.com/camptocamp/geospatial-dashboards/actions?query=workflow%3A%22Backup%20Grafana%22) 
-[![Auto merge Dependabot updates](https://github.com/camptocamp/geospatial-dashboards/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/geospatial-dashboards/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Auto merge Dependabot updates](https://github.com/camptocamp/geospatial-dashboards/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/geospatial-dashboards/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 3 last days">3d</abbr>
 
 No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/geospatial-dashboards/tree/master)||[![Continuous integration](https://github.com/camptocamp/geospatial-dashboards/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/geospatial-dashboards/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 6 last days">6d</abbr>
+[master](https://github.com/camptocamp/geospatial-dashboards/tree/master)||[![Continuous integration](https://github.com/camptocamp/geospatial-dashboards/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/geospatial-dashboards/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
 
 ## [Mutualized print config](https://github.com/camptocamp/mutualized_print_config)
 
 The configuration of mutualised print
 
-[![Auto merge Dependabot updates](https://github.com/camptocamp/mutualized_print_config/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/mutualized_print_config/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Auto merge Dependabot updates](https://github.com/camptocamp/mutualized_print_config/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/mutualized_print_config/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 3 last days">3d</abbr>
 
 No SECURITY.md file found
 
@@ -332,7 +332,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 No SECURITY.md file found
 
 Extra workflow in hidden_workflows: Nightly
-Missing workflows: Audit, Clean Docker hub tags, Continuous integration, Backport
+Missing workflows: Audit, Backport, Clean Docker hub tags, Continuous integration
 
 Version|Used by|CI status
 -|-|-
@@ -340,9 +340,9 @@ Version|Used by|CI status
 
 ## [ElasticSearch OOM exporter](https://github.com/camptocamp/es-ooms-exporter)
 
-[![Clean Docker hub tags](https://github.com/camptocamp/es-ooms-exporter/workflows/Clean%20Docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions?query=workflow%3A%22Clean%20Docker%20hub%20tags%22) 
+[![Clean Docker hub tags](https://github.com/camptocamp/es-ooms-exporter/workflows/Clean%20Docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions?query=workflow%3A%22Clean%20Docker%20hub%20tags%22) <abbr title="No run for the 3 last days">3d</abbr>
 [![Rebuild](https://github.com/camptocamp/es-ooms-exporter/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions?query=workflow%3A%22Rebuild%22) 
-[![Auto merge Dependabot updates](https://github.com/camptocamp/es-ooms-exporter/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
+[![Auto merge Dependabot updates](https://github.com/camptocamp/es-ooms-exporter/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 3 last days">3d</abbr>
 
 No SECURITY.md file found
 
@@ -353,7 +353,7 @@ Version|Used by|CI status
 
 ## [Tomcat logback](https://github.com/camptocamp/docker-tomcat-logback)
 
-[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-tomcat-logback/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 14 last days">14d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/docker-tomcat-logback/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 15 last days">15d</abbr>
 [![Backport](https://github.com/camptocamp/docker-tomcat-logback/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Backport%22) 
 
 No SECURITY.md file found
