@@ -332,7 +332,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 No SECURITY.md file found
 
 Extra workflow in hidden_workflows: Nightly
-Missing workflows: Audit, Backport, Clean Docker hub tags, Continuous integration
+Missing workflows: Clean Docker hub tags, Backport, Audit, Continuous integration
 
 Version|Used by|CI status
 -|-|-
