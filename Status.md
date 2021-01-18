@@ -33,7 +33,6 @@ Version|Supported Until|Used by|CI status
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)|||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)  [![Rebuild master](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild%20master/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%20master%22)
 
 Stale pull requests:
-* [#7556](https://github.com/camptocamp/c2cgeoportal/pull/7556) Bump pykwalify from 1.7.0 to 1.8.0
 * [#7335](https://github.com/camptocamp/c2cgeoportal/pull/7335) Add missing copyright headers
 
 ## [ngeo](https://github.com/camptocamp/ngeo)
@@ -165,6 +164,9 @@ Version|Supported Until|Used by|CI status
 [3.26](https://github.com/mapfish/mapfish-print/tree/3.26)|31/06/2021||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=3.26)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.26%22) <abbr title="No run for the 32 last days">32d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=3.26)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%223.26%22) <abbr title="No run for the 32 last days">32d</abbr>
 [master](https://github.com/mapfish/mapfish-print/tree/master)|||[![Continuous integration](https://github.com/mapfish/mapfish-print/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 5 last days">5d</abbr> [![Code scanning](https://github.com/mapfish/mapfish-print/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/mapfish/mapfish-print/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)
 
+Stale pull requests:
+* [#1683](https://github.com/mapfish/mapfish-print/pull/1683) Upgrade GeoTools to 23.4
+
 ## [MapServer](https://github.com/camptocamp/docker-mapserver)
 
 [![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22) 
@@ -179,7 +181,7 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 [7.2](https://github.com/camptocamp/docker-mapserver/tree/7.2)|30/06/2022|19/02/2019|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.2)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.2%22) <abbr title="No run for the 26 last days">26d</abbr>
 [7.4](https://github.com/camptocamp/docker-mapserver/tree/7.4)|31/10/2021|21/03/2020|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.4)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.4%22) <abbr title="No run for the 26 last days">26d</abbr>
 [7.6](https://github.com/camptocamp/docker-mapserver/tree/7.6)|31/10/2021|31/07/2020||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=7.6)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%227.6%22) <abbr title="No run for the 26 last days">26d</abbr>
-[master](https://github.com/camptocamp/docker-mapserver/tree/master)||||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 24 last days">24d</abbr>
+[master](https://github.com/camptocamp/docker-mapserver/tree/master)||||[![Continuous integration](https://github.com/camptocamp/docker-mapserver/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 45 last days">45d</abbr>
 
 ## [QGISserver](https://github.com/camptocamp/docker-qgis-server)
 
@@ -340,7 +342,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 No SECURITY.md file found
 
 Extra workflow in hidden_workflows: Nightly
-Missing workflows: Audit, Clean Docker hub tags, Continuous integration, Backport
+Missing workflows: Backport, Clean Docker hub tags, Audit, Continuous integration
 
 Version|Used by|CI status
 -|-|-
