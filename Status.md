@@ -106,7 +106,7 @@ Version|Supported Until|Used by|CI status
 [1.3](https://github.com/camptocamp/tilecloud/tree/1.3)|30/06/2022|<abbr title="TileCloud-chain 1.12">1.12</abbr> <abbr title="TileCloud-chain 1.13">1.13</abbr>|[![CodeQL scanning](https://github.com/camptocamp/tilecloud/workflows/CodeQL%20scanning/badge.svg?branch=1.3)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.3%22) <abbr title="No run for the 68 last days">68d</abbr>
 [1.4](https://github.com/camptocamp/tilecloud/tree/1.4)|31/10/2021||[![CodeQL scanning](https://github.com/camptocamp/tilecloud/workflows/CodeQL%20scanning/badge.svg?branch=1.4)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.4%22) <abbr title="No run for the 68 last days">68d</abbr>
 [1.5](https://github.com/camptocamp/tilecloud/tree/1.5)|30/06/2022|<abbr title="TileCloud-chain 1.14">1.14</abbr> <abbr title="TileCloud-chain 1.15">1.15</abbr>|[![CodeQL scanning](https://github.com/camptocamp/tilecloud/workflows/CodeQL%20scanning/badge.svg?branch=1.5)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%221.5%22) <abbr title="No run for the 20 last days">20d</abbr>
-[master](https://github.com/camptocamp/tilecloud/tree/master)|||[![Continuous integration](https://github.com/camptocamp/tilecloud/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 11 last days">11d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22) <abbr title="No run for the 11 last days">11d</abbr>
+[master](https://github.com/camptocamp/tilecloud/tree/master)|||[![Continuous integration](https://github.com/camptocamp/tilecloud/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 12 last days">12d</abbr> [![CodeQL scanning](https://github.com/camptocamp/tilecloud/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22) <abbr title="No run for the 12 last days">12d</abbr>
 
 Stale pull requests:
 * [#669](https://github.com/camptocamp/tilecloud/pull/669) Fix tc-copy cannot import name 'imap' 
@@ -159,7 +159,7 @@ Version|Supported Until|Used by|CI status
 ## [MapServer](https://github.com/camptocamp/docker-mapserver)
 
 [![Rebuild](https://github.com/camptocamp/docker-mapserver/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Rebuild%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/docker-mapserver/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 26 last days">26d</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/docker-mapserver/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 27 last days">27d</abbr>
 [![Auto merge Dependabot updates](https://github.com/camptocamp/docker-mapserver/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 [![Backport](https://github.com/camptocamp/docker-mapserver/workflows/Backport/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions?query=workflow%3A%22Backport%22) 
 
@@ -224,7 +224,7 @@ Missing workflows: Auto merge Dependabot updates
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/backport-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/backport-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 11 last days">11d</abbr> [![CodeQL scanning](https://github.com/camptocamp/backport-action/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22) <abbr title="No run for the 11 last days">11d</abbr>
+[master](https://github.com/camptocamp/backport-action/tree/master)||[![Continuous integration](https://github.com/camptocamp/backport-action/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 12 last days">12d</abbr> [![CodeQL scanning](https://github.com/camptocamp/backport-action/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22) <abbr title="No run for the 12 last days">12d</abbr>
 
 ## [Gopass Summon action](https://github.com/camptocamp/initialise-gopass-summon-action)
 
@@ -290,13 +290,13 @@ Version|Used by|CI status
 Our Helm charts with the application variable
 
 [![Check images last build](https://github.com/camptocamp/private-geo-charts/workflows/Check%20images%20last%20build/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Check%20images%20last%20build%22) Missing workflow
-[![Auto merge Dependabot updates](https://github.com/camptocamp/private-geo-charts/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 4 last days">4d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/private-geo-charts/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 5 last days">5d</abbr>
 
 No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![Continuous integration](https://github.com/camptocamp/private-geo-charts/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 4 last days">4d</abbr>
+[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![Continuous integration](https://github.com/camptocamp/private-geo-charts/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 5 last days">5d</abbr>
 
 ## [Dashboard backup](https://github.com/camptocamp/geospatial-dashboards)
 
@@ -326,16 +326,16 @@ Version|Used by|CI status
 Used to extract logs from ElasticSearch for the mutualised print
 
 [![Rebuild](https://github.com/camptocamp/mapfish-print-logs/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Rebuild%22) 
-[![Auto merge Dependabot updates](https://github.com/camptocamp/mapfish-print-logs/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 7 last days">7d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/mapfish-print-logs/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 8 last days">8d</abbr>
 
 No SECURITY.md file found
 
 Extra workflow in hidden_workflows: Nightly
-Missing workflows: Clean Docker hub tags, Audit, CodeQL scanning, Backport
+Missing workflows: CodeQL scanning, Audit, Backport, Clean Docker hub tags
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/mapfish-print-logs/tree/master)||[![Continuous integration](https://github.com/camptocamp/mapfish-print-logs/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
+[master](https://github.com/camptocamp/mapfish-print-logs/tree/master)||[![Continuous integration](https://github.com/camptocamp/mapfish-print-logs/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 8 last days">8d</abbr>
 
 ## [ElasticSearch OOM exporter](https://github.com/camptocamp/es-ooms-exporter)
 
@@ -362,7 +362,7 @@ Version|Used by|CI status
 [8.5-jre8](https://github.com/camptocamp/docker-tomcat-logback/tree/8.5-jre8)|<abbr title="MapFish-print 3.20">3.2</abbr> <abbr title="MapFish-print 3.21">3.21</abbr> <abbr title="MapFish-print 3.22">3.22</abbr> <abbr title="MapFish-print 3.23">3.23</abbr> <abbr title="MapFish-print 3.24">3.24</abbr> <abbr title="MapFish-print 3.25">3.25</abbr>|
 [9.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/9.0-jre11)|<abbr title="MapFish-print 3.26">3.26</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=9.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%229.0-jre11%22) <abbr title="No run for the 102 last days">102d</abbr>
 [10.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/10.0-jre11)||[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=10.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%2210.0-jre11%22) <abbr title="No run for the 102 last days">102d</abbr>
-[master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)||[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 15 last days">15d</abbr>
+[master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)||[![Continuous integration](https://github.com/camptocamp/docker-tomcat-logback/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 16 last days">16d</abbr>
 
 ## [Mapcache](https://github.com/camptocamp/docker-mapcache)
 
