@@ -58,7 +58,6 @@ Stale pull requests:
 * [#6716](https://github.com/camptocamp/ngeo/pull/6716) Bump mapillary-js from 2.21.0 to 3.1.0
 * [#6705](https://github.com/camptocamp/ngeo/pull/6705) [Backport master] Avoid dropdown menus expanding out of viewport
 * [#6704](https://github.com/camptocamp/ngeo/pull/6704) [Backport 2.4] Avoid dropdown menus expanding out of viewport
-* [#6698](https://github.com/camptocamp/ngeo/pull/6698) Message when too many results
 * [#6682](https://github.com/camptocamp/ngeo/pull/6682) Bump @types/bootstrap from 4.5.0 to 5.0.4
 * [#6495](https://github.com/camptocamp/ngeo/pull/6495) [Backport 2.5] Enable to change the xy order on getFeature GML format
 * [#6371](https://github.com/camptocamp/ngeo/pull/6371) Bump webpack-cli from 3.3.12 to 4.1.0
@@ -335,7 +334,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 No SECURITY.md file found
 
 Extra workflow in hidden_workflows: CodeQL scanning, Backport
-Missing workflows: [![CodeQL scanning](https://github.com/camptocamp/mapfish-print-logs/workflows/CodeQL%20scanning/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22CodeQL%20scanning%22), [![Backport](https://github.com/camptocamp/mapfish-print-logs/workflows/Backport/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Backport%22)
+Missing workflows: [![Backport](https://github.com/camptocamp/mapfish-print-logs/workflows/Backport/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Backport%22), [![CodeQL scanning](https://github.com/camptocamp/mapfish-print-logs/workflows/CodeQL%20scanning/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22CodeQL%20scanning%22)
 
 Version|Used by|CI status
 -|-|-
