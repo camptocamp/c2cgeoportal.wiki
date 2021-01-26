@@ -10,7 +10,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[2.5](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-5)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-5%22) <abbr title="No run for the 3 last days">3d</abbr> [![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.5%22) <abbr title="No run for the 3 last days">3d</abbr>
+[2.5](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-5)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-5%22) <abbr title="No run for the 4 last days">4d</abbr> [![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.5%22) <abbr title="No run for the 3 last days">3d</abbr>
 [2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22)  [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22)
 [2.6-simple](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6-simple)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6-simple)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6-simple%22)
 
@@ -270,7 +270,7 @@ to the application
 [![Nightly](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Nightly%22) 
 [![Audit](https://github.com/camptocamp/shared_config_manager/workflows/Audit/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Audit%22) 
 [![Clean docker hub tags](https://github.com/camptocamp/shared_config_manager/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 33 last days">33d</abbr>
-[![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 6 last days">6d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 7 last days">7d</abbr>
 [![Backport](https://github.com/camptocamp/shared_config_manager/workflows/Backport/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|Used by|CI status
@@ -339,7 +339,7 @@ Used to extract logs from ElasticSearch for the mutualised print
 No SECURITY.md file found
 
 Extra workflow in hidden_workflows: CodeQL scanning, Backport
-Missing workflows: [![CodeQL scanning](https://github.com/camptocamp/mapfish-print-logs/workflows/CodeQL%20scanning/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22CodeQL%20scanning%22), [![Backport](https://github.com/camptocamp/mapfish-print-logs/workflows/Backport/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Backport%22)
+Missing workflows: [![Backport](https://github.com/camptocamp/mapfish-print-logs/workflows/Backport/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22Backport%22), [![CodeQL scanning](https://github.com/camptocamp/mapfish-print-logs/workflows/CodeQL%20scanning/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions?query=workflow%3A%22CodeQL%20scanning%22)
 
 Version|Used by|CI status
 -|-|-
