@@ -270,7 +270,7 @@ to the application
 [![Nightly](https://github.com/camptocamp/shared_config_manager/workflows/Nightly/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Nightly%22) 
 [![Audit](https://github.com/camptocamp/shared_config_manager/workflows/Audit/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Audit%22) 
 [![Clean docker hub tags](https://github.com/camptocamp/shared_config_manager/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 34 last days">34d</abbr>
-[![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 7 last days">7d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/shared_config_manager/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 8 last days">8d</abbr>
 [![Backport](https://github.com/camptocamp/shared_config_manager/workflows/Backport/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions?query=workflow%3A%22Backport%22) 
 
 Version|Supported Until|Used by|CI status
