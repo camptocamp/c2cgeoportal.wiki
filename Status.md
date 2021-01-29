@@ -194,7 +194,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 3.6|Unsupported|Unsupported||
 3.8|Unsupported|Unsupported||
 [3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|15/01/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.10%22)
-[3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22) <abbr title="No run for the 73 last days">73d</abbr>
+[3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22) <abbr title="No run for the 74 last days">74d</abbr>
 [3.14](https://github.com/camptocamp/docker-qgis-server/tree/3.14)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.14%22) <abbr title="No run for the 38 last days">38d</abbr>
 [3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|15/01/2022|31/06/2022||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.16%22) <abbr title="No run for the 3 last days">3d</abbr>
 [master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
@@ -202,7 +202,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 ## [Tiny OWS](https://github.com/camptocamp/docker-tinyows)
 
 [![Rebuild](https://github.com/camptocamp/docker-tinyows/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Rebuild%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/docker-tinyows/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 345 last days">345d</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/docker-tinyows/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 346 last days">346d</abbr>
 
 Version|Supported Until|Last Upstream Commit|Used by|CI status
 -|-|-|-|-
