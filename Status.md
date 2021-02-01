@@ -33,6 +33,7 @@ Version|Supported Until|Used by|CI status
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)|||[![QGIS build](https://github.com/camptocamp/c2cgeoportal/workflows/QGIS%20build/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22QGIS%20build%22+branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![Continuous integration](https://github.com/camptocamp/c2cgeoportal/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![Code scanning](https://github.com/camptocamp/c2cgeoportal/workflows/Code%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Code%20scanning%22+branch%3A%22master%22)  [![Rebuild master](https://github.com/camptocamp/c2cgeoportal/workflows/Rebuild%20master/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions?query=workflow%3A%22Rebuild%20master%22)
 
 Stale pull requests:
+* [#7719](https://github.com/camptocamp/c2cgeoportal/pull/7719) Replace pipenv install by pipenv sync
 * [#7663](https://github.com/camptocamp/c2cgeoportal/pull/7663) Fix upgrade for Windows
 
 ## [ngeo](https://github.com/camptocamp/ngeo)
@@ -192,7 +193,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 3.6|Unsupported|Unsupported||
 3.8|Unsupported|Unsupported||
 [3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|15/01/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.10%22) <abbr title="No run for the 5 last days">5d</abbr>
-[3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22) <abbr title="No run for the 76 last days">76d</abbr>
+[3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.12%22) <abbr title="No run for the 77 last days">77d</abbr>
 [3.14](https://github.com/camptocamp/docker-qgis-server/tree/3.14)|Unsupported|Unsupported||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.14%22) <abbr title="No run for the 41 last days">41d</abbr>
 [3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|15/01/2022|31/06/2022||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%223.16%22) <abbr title="No run for the 6 last days">6d</abbr>
 [master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![Continuous integration](https://github.com/camptocamp/docker-qgis-server/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr>
@@ -203,7 +204,7 @@ Stale pull requests:
 ## [Tiny OWS](https://github.com/camptocamp/docker-tinyows)
 
 [![Rebuild](https://github.com/camptocamp/docker-tinyows/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Rebuild%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/docker-tinyows/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 348 last days">348d</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/docker-tinyows/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 349 last days">349d</abbr>
 
 Version|Supported Until|Last Upstream Commit|Used by|CI status
 -|-|-|-|-
@@ -295,13 +296,13 @@ Version|Used by|CI status
 Our Helm charts with the application variable
 
 [![Check images last build](https://github.com/camptocamp/private-geo-charts/workflows/Check%20images%20last%20build/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Check%20images%20last%20build%22) Missing workflow
-[![Auto merge Dependabot updates](https://github.com/camptocamp/private-geo-charts/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 5 last days">5d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/private-geo-charts/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 
 No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![Continuous integration](https://github.com/camptocamp/private-geo-charts/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 5 last days">5d</abbr>
+[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![Continuous integration](https://github.com/camptocamp/private-geo-charts/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
 ## [Dashboard backup](https://github.com/camptocamp/geospatial-dashboards)
 
