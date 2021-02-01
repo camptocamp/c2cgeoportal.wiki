@@ -57,7 +57,6 @@ Stale pull requests:
 * [#6739](https://github.com/camptocamp/ngeo/pull/6739) Bump @types/bootstrap from 4.5.0 to 5.0.5
 * [#6736](https://github.com/camptocamp/ngeo/pull/6736) Bump @types/d3 from 6.2.0 to 6.3.0
 * [#6716](https://github.com/camptocamp/ngeo/pull/6716) Bump mapillary-js from 2.21.0 to 3.1.0
-* [#6698](https://github.com/camptocamp/ngeo/pull/6698) Message when too many results
 * [#6495](https://github.com/camptocamp/ngeo/pull/6495) [Backport 2.5] Enable to change the xy order on getFeature GML format
 * [#6371](https://github.com/camptocamp/ngeo/pull/6371) Bump webpack-cli from 3.3.12 to 4.1.0
 * [#6336](https://github.com/camptocamp/ngeo/pull/6336) Bump @types/d3-selection from 1.4.2 to 2.0.0
