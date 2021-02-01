@@ -295,13 +295,13 @@ Version|Used by|CI status
 Our Helm charts with the application variable
 
 [![Check images last build](https://github.com/camptocamp/private-geo-charts/workflows/Check%20images%20last%20build/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Check%20images%20last%20build%22) Missing workflow
-[![Auto merge Dependabot updates](https://github.com/camptocamp/private-geo-charts/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 4 last days">4d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/private-geo-charts/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 5 last days">5d</abbr>
 
 No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![Continuous integration](https://github.com/camptocamp/private-geo-charts/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 4 last days">4d</abbr>
+[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![Continuous integration](https://github.com/camptocamp/private-geo-charts/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 5 last days">5d</abbr>
 
 ## [Dashboard backup](https://github.com/camptocamp/geospatial-dashboards)
 
