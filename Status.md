@@ -204,7 +204,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 ## [Tiny OWS](https://github.com/camptocamp/docker-tinyows)
 
 [![Rebuild](https://github.com/camptocamp/docker-tinyows/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Rebuild%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/docker-tinyows/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 351 last days">351d</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/docker-tinyows/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 352 last days">352d</abbr>
 
 Version|Supported Until|Last Upstream Commit|Used by|CI status
 -|-|-|-|-
