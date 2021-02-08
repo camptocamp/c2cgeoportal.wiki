@@ -58,7 +58,7 @@ Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 2.3|Unsupported||
 [2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%222.4%22) <abbr title="No run for the 3 last days">3d</abbr>
-[2.5](https://github.com/camptocamp/ngeo/tree/2.5)|31/10/2021||[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22)  [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%222.5%22)
+[2.5](https://github.com/camptocamp/ngeo/tree/2.5)|31/10/2021||[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.5%22) <abbr title="No run for the 3 last days">3d</abbr> [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%222.5%22) <abbr title="No run for the 3 last days">3d</abbr>
 [2.6](https://github.com/camptocamp/ngeo/tree/2.6)|31/12/2021||[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%222.6%22)  [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%222.6%22)
 [master](https://github.com/camptocamp/ngeo/tree/master)|||[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22)
 
@@ -67,6 +67,7 @@ Stale pull requests:
 * [#6736](https://github.com/camptocamp/ngeo/pull/6736) Bump @types/d3 from 6.2.0 to 6.3.0
 * [#6730](https://github.com/camptocamp/ngeo/pull/6730) Bump d3 from 5.16.0 to 6.5.0
 * [#6716](https://github.com/camptocamp/ngeo/pull/6716) Bump mapillary-js from 2.21.0 to 3.1.0
+* [#6495](https://github.com/camptocamp/ngeo/pull/6495) [Backport 2.5] Enable to change the xy order on getFeature GML format
 * [#6371](https://github.com/camptocamp/ngeo/pull/6371) Bump webpack-cli from 3.3.12 to 4.1.0
 * [#6336](https://github.com/camptocamp/ngeo/pull/6336) Bump @types/d3-selection from 1.4.2 to 2.0.0
 * [#6220](https://github.com/camptocamp/ngeo/pull/6220) Bump @types/angular-dynamic-locale from 0.1.34 to 0.1.35
