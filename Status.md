@@ -208,7 +208,7 @@ Stale pull requests:
 ## [Tiny OWS](https://github.com/camptocamp/docker-tinyows)
 
 [![Rebuild](https://github.com/camptocamp/docker-tinyows/workflows/Rebuild/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Rebuild%22) 
-[![Clean docker hub tags](https://github.com/camptocamp/docker-tinyows/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 358 last days">358d</abbr>
+[![Clean docker hub tags](https://github.com/camptocamp/docker-tinyows/workflows/Clean%20docker%20hub%20tags/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions?query=workflow%3A%22Clean%20docker%20hub%20tags%22) <abbr title="No run for the 359 last days">359d</abbr>
 
 Version|Supported Until|Last Upstream Commit|Used by|CI status
 -|-|-|-|-
