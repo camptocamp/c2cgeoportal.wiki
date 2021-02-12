@@ -63,6 +63,7 @@ Version|Supported Until|Used by|CI status
 [master](https://github.com/camptocamp/ngeo/tree/master)|||[![Continuous integration](https://github.com/camptocamp/ngeo/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)  [![CodeQL scanning](https://github.com/camptocamp/ngeo/workflows/CodeQL%20scanning/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions?query=workflow%3A%22CodeQL%20scanning%22+branch%3A%22master%22)
 
 Stale pull requests:
+* [#6801](https://github.com/camptocamp/ngeo/pull/6801) [Backport master] [Backport 2.5] Enable to change the xy order on getFeature GML format
 * [#6739](https://github.com/camptocamp/ngeo/pull/6739) Bump @types/bootstrap from 4.5.0 to 5.0.5
 * [#6736](https://github.com/camptocamp/ngeo/pull/6736) Bump @types/d3 from 6.2.0 to 6.3.0
 * [#6716](https://github.com/camptocamp/ngeo/pull/6716) Bump mapillary-js from 2.21.0 to 3.1.0
