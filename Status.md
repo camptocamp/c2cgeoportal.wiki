@@ -320,7 +320,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/geospatial-dashboards/tree/master)||[![Continuous integration](https://github.com/camptocamp/geospatial-dashboards/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/geospatial-dashboards/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
+[master](https://github.com/camptocamp/geospatial-dashboards/tree/master)||[![Continuous integration](https://github.com/camptocamp/geospatial-dashboards/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/geospatial-dashboards/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 11 last days">11d</abbr>
 
 ## [Mutualized print config](https://github.com/camptocamp/mutualized_print_config)
 
