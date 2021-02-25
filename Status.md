@@ -11,7 +11,7 @@ No SECURITY.md file found
 Version|Used by|CI status
 -|-|-
 [2.5](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-5)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-5)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-5%22)  [![Upgrade 2.5](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.5/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.5%22) <abbr title="No run for the 7 last days">7d</abbr>
-[2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22) <abbr title="No run for the 5 last days">5d</abbr> [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22) <abbr title="No run for the 6 last days">6d</abbr>
+[2.6](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6%22) <abbr title="No run for the 5 last days">5d</abbr> [![Upgrade 2.6](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.6/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.6%22) <abbr title="No run for the 7 last days">7d</abbr>
 [2.6-simple](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-6-simple)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-6-simple)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-6-simple%22) <abbr title="No run for the 5 last days">5d</abbr>
 [2.7](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-7)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-7)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-7%22) <abbr title="No run for the 5 last days">5d</abbr> [![Upgrade 2.7](https://github.com/camptocamp/demo_geomapfish/workflows/Upgrade%202.7/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Upgrade%202.7%22)
 [2.7-simple](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-7-simple)||[![Continuous integration](https://github.com/camptocamp/demo_geomapfish/workflows/Continuous%20integration/badge.svg?branch=prod-2-7-simple)](https://github.com/camptocamp/demo_geomapfish/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22prod-2-7-simple%22) <abbr title="No run for the 5 last days">5d</abbr>
@@ -331,13 +331,13 @@ Version|Used by|CI status
 
 The configuration of mutualised print
 
-[![Auto merge Dependabot updates](https://github.com/camptocamp/mutualized_print_config/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/mutualized_print_config/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) <abbr title="No run for the 7 last days">7d</abbr>
+[![Auto merge Dependabot updates](https://github.com/camptocamp/mutualized_print_config/workflows/Auto%20merge%20Dependabot%20updates/badge.svg)](https://github.com/camptocamp/mutualized_print_config/actions?query=workflow%3A%22Auto%20merge%20Dependabot%20updates%22) 
 
 No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/mutualized_print_config/tree/master)||[![Continuous integration](https://github.com/camptocamp/mutualized_print_config/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/mutualized_print_config/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22) <abbr title="No run for the 13 last days">13d</abbr>
+[master](https://github.com/camptocamp/mutualized_print_config/tree/master)||[![Continuous integration](https://github.com/camptocamp/mutualized_print_config/workflows/Continuous%20integration/badge.svg?branch=master)](https://github.com/camptocamp/mutualized_print_config/actions?query=workflow%3A%22Continuous%20integration%22+branch%3A%22master%22)
 
 ## [Mutualized print logs](https://github.com/camptocamp/mapfish-print-logs)
 
