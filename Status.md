@@ -85,7 +85,10 @@ Version|Supported Until|Used by|CI status
 -|-|-|-
 < 1.0|Unsupported||
 [1.0](https://github.com/camptocamp/c2cciutils/tree/1.0)|Best effort||[![main.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml?query=branch%3A%221.0%22) <abbr title="No run for the 3 last days">3d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml?query=branch%3A%221.0%22) <abbr title="No run for the 3 last days">3d</abbr>
-[master](https://github.com/camptocamp/c2cciutils/tree/master)|||[![main.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml?query=branch%3A%22master%22)
+[master](https://github.com/camptocamp/c2cciutils/tree/master)|||[![main.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr>
+
+Stale pull requests:
+* [#112](https://github.com/camptocamp/c2cciutils/pull/112) Bump isort from 4.3.21 to 5.7.0
 
 ## [Camptocamp WSGI utilities](https://github.com/camptocamp/c2cwsgiutils)
 
