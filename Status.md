@@ -62,7 +62,6 @@ Version|Supported Until|Used by|CI status
 Stale pull requests:
 * [#6950](https://github.com/camptocamp/ngeo/pull/6950) Bump html-webpack-plugin from 4.5.2 to 5.3.1
 * [#6909](https://github.com/camptocamp/ngeo/pull/6909) Bump copy-webpack-plugin from 6.4.1 to 8.0.0
-* [#6905](https://github.com/camptocamp/ngeo/pull/6905) Fix point highlight and console error
 * [#6886](https://github.com/camptocamp/ngeo/pull/6886) Bump @types/bootstrap from 4.5.0 to 5.0.8
 * [#6873](https://github.com/camptocamp/ngeo/pull/6873) Bump terser-webpack-plugin from 4.2.3 to 5.1.1
 * [#6869](https://github.com/camptocamp/ngeo/pull/6869) Bump expose-loader from 1.0.3 to 2.0.0
@@ -195,7 +194,7 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 ## [QGISserver](https://github.com/camptocamp/docker-qgis-server)
 
 [![rebuild.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/rebuild.yaml?query=) 
-[![clean.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/clean.yaml?query=) 
+[![clean.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/clean.yaml?query=) <abbr title="No run for the 3 last days">3d</abbr>
 [![dependabot-auto-merge.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/dependabot-auto-merge.yaml?query=) 
 [![backport.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/backport.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/backport.yaml?query=) 
 
