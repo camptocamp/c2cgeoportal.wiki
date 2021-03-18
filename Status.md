@@ -62,7 +62,6 @@ Version|Supported Until|Used by|CI status
 
 Stale pull requests:
 * [#6967](https://github.com/camptocamp/ngeo/pull/6967) Bump typedoc from 0.19.2 to 0.20.32
-* [#6869](https://github.com/camptocamp/ngeo/pull/6869) Bump expose-loader from 1.0.3 to 2.0.0
 * [#6801](https://github.com/camptocamp/ngeo/pull/6801) [Backport master] [Backport 2.5] Enable to change the xy order on getFeature GML format
 * [#6736](https://github.com/camptocamp/ngeo/pull/6736) Bump @types/d3 from 6.2.0 to 6.3.0
 * [#6716](https://github.com/camptocamp/ngeo/pull/6716) Bump mapillary-js from 2.21.0 to 3.1.0
