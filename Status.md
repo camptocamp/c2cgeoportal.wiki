@@ -64,11 +64,9 @@ Version|Supported Until|Used by|CI status
 [master](https://github.com/camptocamp/ngeo/tree/master)|||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%22master%22)
 
 Stale pull requests:
-* [#6987](https://github.com/camptocamp/ngeo/pull/6987) Adapt WFS-version for reading of GML2 results
 * [#6980](https://github.com/camptocamp/ngeo/pull/6980) Bump @types/bootstrap from 4.5.0 to 5.0.9
 * [#6956](https://github.com/camptocamp/ngeo/pull/6956) Bump d3 from 5.16.0 to 6.6.0
 * [#6950](https://github.com/camptocamp/ngeo/pull/6950) Bump html-webpack-plugin from 4.5.2 to 5.3.1
-* [#6905](https://github.com/camptocamp/ngeo/pull/6905) Fix point highlight and console error
 * [#6873](https://github.com/camptocamp/ngeo/pull/6873) Bump terser-webpack-plugin from 4.2.3 to 5.1.1
 * [#6869](https://github.com/camptocamp/ngeo/pull/6869) Bump expose-loader from 1.0.3 to 2.0.0
 * [#6801](https://github.com/camptocamp/ngeo/pull/6801) [Backport master] [Backport 2.5] Enable to change the xy order on getFeature GML format
