@@ -16,9 +16,6 @@ Version|Used by|CI status
 [2.7](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-7)||[![main.yaml](https://github.com/camptocamp/demo_geomapfish/actions/workflows/main.yaml/badge.svg?branch=prod-2-7)](https://github.com/camptocamp/demo_geomapfish/actions/workflows/main.yaml?query=branch%3A%22prod-2-7%22)  [![upgrade-27.yaml](https://github.com/camptocamp/demo_geomapfish/actions/workflows/upgrade-27.yaml/badge.svg)](https://github.com/camptocamp/demo_geomapfish/actions/workflows/upgrade-27.yaml?query=)
 [2.7-simple](https://github.com/camptocamp/demo_geomapfish/tree/prod-2-7-simple)||[![main.yaml](https://github.com/camptocamp/demo_geomapfish/actions/workflows/main.yaml/badge.svg?branch=prod-2-7-simple)](https://github.com/camptocamp/demo_geomapfish/actions/workflows/main.yaml?query=branch%3A%22prod-2-7-simple%22)
 
-Stale pull requests:
-* [#221](https://github.com/camptocamp/demo_geomapfish/pull/221) Fix point mobile measure style
-
 ## [c2cgeoportal](https://github.com/camptocamp/c2cgeoportal)
 
 The GeoMapFish server part
@@ -190,7 +187,7 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 [7.0](https://github.com/camptocamp/docker-mapserver/tree/7.0)|31/10/2021|15/11/2017||[![main.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml/badge.svg?branch=7.0)](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml?query=branch%3A%227.0%22) <abbr title="No run for the 91 last days">91d</abbr>
 [7.2](https://github.com/camptocamp/docker-mapserver/tree/7.2)|30/06/2022|19/02/2019|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![main.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml/badge.svg?branch=7.2)](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml?query=branch%3A%227.2%22) <abbr title="No run for the 91 last days">91d</abbr>
 [7.4](https://github.com/camptocamp/docker-mapserver/tree/7.4)|31/10/2021|21/03/2020|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![main.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml/badge.svg?branch=7.4)](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml?query=branch%3A%227.4%22) <abbr title="No run for the 91 last days">91d</abbr>
-[7.6](https://github.com/camptocamp/docker-mapserver/tree/7.6)|31/10/2021|31/07/2020||[![main.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml/badge.svg?branch=7.6)](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml?query=branch%3A%227.6%22) <abbr title="No run for the 91 last days">91d</abbr>
+[7.6](https://github.com/camptocamp/docker-mapserver/tree/7.6)|31/10/2021|31/07/2020||[![main.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml/badge.svg?branch=7.6)](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml?query=branch%3A%227.6%22) <abbr title="No run for the 92 last days">92d</abbr>
 [master](https://github.com/camptocamp/docker-mapserver/tree/master)||||[![main.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-mapserver/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 15 last days">15d</abbr>
 
 ## [QGISserver](https://github.com/camptocamp/docker-qgis-server)
@@ -381,7 +378,7 @@ Version|Used by|CI status
 -|-|-
 [8.5-jre8](https://github.com/camptocamp/docker-tomcat-logback/tree/8.5-jre8)|<abbr title="MapFish-print 3.20">3.20</abbr> <abbr title="MapFish-print 3.21">3.21</abbr> <abbr title="MapFish-print 3.22">3.22</abbr> <abbr title="MapFish-print 3.23">3.23</abbr> <abbr title="MapFish-print 3.24">3.24</abbr> <abbr title="MapFish-print 3.25">3.25</abbr>|
 [9.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/9.0-jre11)|<abbr title="MapFish-print 3.26">3.26</abbr>|[![ci.yaml](https://github.com/camptocamp/docker-tomcat-logback/actions/workflows/ci.yaml/badge.svg?branch=9.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions/workflows/ci.yaml?query=branch%3A%229.0-jre11%22) <abbr title="No run for the 165 last days">165d</abbr>
-[10.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/10.0-jre11)||[![ci.yaml](https://github.com/camptocamp/docker-tomcat-logback/actions/workflows/ci.yaml/badge.svg?branch=10.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions/workflows/ci.yaml?query=branch%3A%2210.0-jre11%22) <abbr title="No run for the 165 last days">165d</abbr>
+[10.0-jre11](https://github.com/camptocamp/docker-tomcat-logback/tree/10.0-jre11)||[![ci.yaml](https://github.com/camptocamp/docker-tomcat-logback/actions/workflows/ci.yaml/badge.svg?branch=10.0-jre11)](https://github.com/camptocamp/docker-tomcat-logback/actions/workflows/ci.yaml?query=branch%3A%2210.0-jre11%22) <abbr title="No run for the 166 last days">166d</abbr>
 [master](https://github.com/camptocamp/docker-tomcat-logback/tree/master)||[![ci.yaml](https://github.com/camptocamp/docker-tomcat-logback/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-tomcat-logback/actions/workflows/ci.yaml?query=branch%3A%22master%22) <abbr title="No run for the 79 last days">79d</abbr>
 
 Stale pull requests:
