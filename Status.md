@@ -195,20 +195,20 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 ## [QGISserver](https://github.com/camptocamp/docker-qgis-server)
 
 [![rebuild.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/rebuild.yaml?query=) 
-[![clean.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/clean.yaml?query=) <abbr title="No run for the 13 last days">13d</abbr>
+[![clean.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/clean.yaml?query=) 
 [![dependabot-auto-merge.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 3 last days">3d</abbr>
 [![backport.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/backport.yaml/badge.svg)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/backport.yaml?query=) 
 
 Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule)|Used by|CI status
 -|-|-|-|-
 <= 3.2|Unsupported|Unsupported||
-[3.4](https://github.com/camptocamp/docker-qgis-server/tree/3.4)|31/06/2022|Unsupported|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.4%22) <abbr title="No run for the 24 last days">24d</abbr>
+[3.4](https://github.com/camptocamp/docker-qgis-server/tree/3.4)|31/06/2022|Unsupported|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.4%22)
 3.6|Unsupported|Unsupported||
 3.8|Unsupported|Unsupported||
-[3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|19/02/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.10%22) <abbr title="No run for the 24 last days">24d</abbr>
+[3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|19/02/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.10%22)
 [3.12](https://github.com/camptocamp/docker-qgis-server/tree/3.12)|Unsupported|Unsupported||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.12)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.12%22) No runs
 [3.14](https://github.com/camptocamp/docker-qgis-server/tree/3.14)|Unsupported|Unsupported||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.14)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.14%22) No runs
-[3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|18/02/2022|18/02/2022||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.16%22) <abbr title="No run for the 24 last days">24d</abbr>
+[3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|18/02/2022|18/02/2022||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.16%22)
 3.18|18/06/2021|18/06/2021||
 [master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 17 last days">17d</abbr>
 
@@ -216,9 +216,6 @@ Stale pull requests:
 * [#128](https://github.com/camptocamp/docker-qgis-server/pull/128) Bump pyyaml from 5.3.1 to 5.4
 * [#127](https://github.com/camptocamp/docker-qgis-server/pull/127) Bump c2cciutils from 1.0.dev20210111121829 to 1.1.dev20210315182348 in /ci
 * [#126](https://github.com/camptocamp/docker-qgis-server/pull/126) Bump osgeo/gdal from ubuntu-small-3.2.1 to ubuntu-small-3.2.2
-* [#120](https://github.com/camptocamp/docker-qgis-server/pull/120) [Backport 3.4] Use pipenv sync
-* [#119](https://github.com/camptocamp/docker-qgis-server/pull/119) [Backport 3.16] Use pipenv sync
-* [#118](https://github.com/camptocamp/docker-qgis-server/pull/118) [Backport 3.10] Use pipenv sync
 
 ## [Tiny OWS](https://github.com/camptocamp/docker-tinyows)
 
