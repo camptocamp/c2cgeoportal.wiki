@@ -53,7 +53,7 @@ The GeoMapFish client part
 Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 2.3|Unsupported||
-[2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.4%22) <abbr title="No run for the 13 last days">13d</abbr>
+[2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.4%22) <abbr title="No run for the 14 last days">14d</abbr>
 [2.5](https://github.com/camptocamp/ngeo/tree/2.5)|31/10/2021||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%222.5%22) <abbr title="No run for the 6 last days">6d</abbr> [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.5%22) <abbr title="No run for the 6 last days">6d</abbr>
 [2.6](https://github.com/camptocamp/ngeo/tree/2.6)|31/12/2021||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%222.6%22) <abbr title="No run for the 4 last days">4d</abbr> [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.6%22) <abbr title="No run for the 4 last days">4d</abbr>
 [master](https://github.com/camptocamp/ngeo/tree/master)|||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%22master%22)
@@ -61,9 +61,11 @@ Version|Supported Until|Used by|CI status
 Stale pull requests:
 * [#7021](https://github.com/camptocamp/ngeo/pull/7021) Bump @types/bootstrap from 4.5.0 to 5.0.12
 * [#7016](https://github.com/camptocamp/ngeo/pull/7016) Bump typedoc from 0.19.2 to 0.20.34
+* [#7008](https://github.com/camptocamp/ngeo/pull/7008) Bump webpack from 4.46.0 to 5.28.0
 * [#7006](https://github.com/camptocamp/ngeo/pull/7006) [Backport 2.5] Fix Sentry
 * [#6998](https://github.com/camptocamp/ngeo/pull/6998) Bump copy-webpack-plugin from 6.4.1 to 8.1.0
 * [#6950](https://github.com/camptocamp/ngeo/pull/6950) Bump html-webpack-plugin from 4.5.2 to 5.3.1
+* [#6873](https://github.com/camptocamp/ngeo/pull/6873) Bump terser-webpack-plugin from 4.2.3 to 5.1.1
 * [#6869](https://github.com/camptocamp/ngeo/pull/6869) Bump expose-loader from 1.0.3 to 2.0.0
 * [#6736](https://github.com/camptocamp/ngeo/pull/6736) Bump @types/d3 from 6.2.0 to 6.3.0
 * [#6716](https://github.com/camptocamp/ngeo/pull/6716) Bump mapillary-js from 2.21.0 to 3.1.0
