@@ -101,7 +101,7 @@ The base of WSGI application
 Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 1|Unsupported||
-[2](https://github.com/camptocamp/c2cwsgiutils/tree/release_2)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![codeql.yaml](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml/badge.svg?branch=release_2)](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml?query=branch%3A%22release_2%22)
+[2](https://github.com/camptocamp/c2cwsgiutils/tree/release_2)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![codeql.yaml](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml/badge.svg?branch=release_2)](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml?query=branch%3A%22release_2%22) <abbr title="No run for the 3 last days">3d</abbr>
 [3](https://github.com/camptocamp/c2cwsgiutils/tree/release_3)|31/10/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![main.yml](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/main.yml/badge.svg?branch=release_3)](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/main.yml?query=branch%3A%22release_3%22) <abbr title="No run for the 105 last days">105d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml/badge.svg?branch=release_3)](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml?query=branch%3A%22release_3%22) <abbr title="No run for the 105 last days">105d</abbr>
 [4](https://github.com/camptocamp/c2cwsgiutils/tree/release_4)|30/06/2022||[![main.yaml](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/main.yaml/badge.svg?branch=release_4)](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/main.yaml?query=branch%3A%22release_4%22) <abbr title="No run for the 13 last days">13d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml/badge.svg?branch=release_4)](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml?query=branch%3A%22release_4%22) <abbr title="No run for the 13 last days">13d</abbr>
 [master](https://github.com/camptocamp/c2cwsgiutils/tree/master)|||[![main.yaml](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 5 last days">5d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cwsgiutils/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 3 last days">3d</abbr>
@@ -349,7 +349,7 @@ Version|Used by|CI status
 
 ## [ElasticSearch OOM exporter](https://github.com/camptocamp/es-ooms-exporter)
 
-[![clean.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/clean.yaml?query=) <abbr title="No run for the 6 last days">6d</abbr>
+[![clean.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/clean.yaml?query=) <abbr title="No run for the 7 last days">7d</abbr>
 [![rebuild.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/rebuild.yaml?query=) 
 [![dependabot-auto-merge.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/dependabot-auto-merge.yaml?query=) 
 
@@ -357,7 +357,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/es-ooms-exporter/tree/master)||[![main.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 6 last days">6d</abbr> [![codeql.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 6 last days">6d</abbr>
+[master](https://github.com/camptocamp/es-ooms-exporter/tree/master)||[![main.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr> [![codeql.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
 
 Stale pull requests:
 * [#51](https://github.com/camptocamp/es-ooms-exporter/pull/51) Bump pyramid from 1.10.8 to 2.0
