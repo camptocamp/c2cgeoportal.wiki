@@ -36,6 +36,8 @@ Version|Supported Until|Used by|CI status
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)|||[![qgis.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/qgis.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/qgis.yaml?query=branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![main.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/codeql.yaml?query=branch%3A%22master%22)  [![rebuild-master.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/rebuild-master.yaml/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/rebuild-master.yaml?query=)
 
 Stale pull requests:
+* [#8011](https://github.com/camptocamp/c2cgeoportal/pull/8011) Move scaffold variable from docker-compose* to the env.default file
+* [#8010](https://github.com/camptocamp/c2cgeoportal/pull/8010) Build an CI simple mode auto detection
 * [#7868](https://github.com/camptocamp/c2cgeoportal/pull/7868) Bump puppeteer from 5.5.0 to 8.0.0
 * [#7556](https://github.com/camptocamp/c2cgeoportal/pull/7556) Bump pykwalify from 1.7.0 to 1.8.0
 
@@ -195,13 +197,13 @@ Version|Supported Until|[Last Upstream Version](https://mapserver.org/announceme
 Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule)|Used by|CI status
 -|-|-|-|-
 <= 3.2|Unsupported|Unsupported||
-[3.4](https://github.com/camptocamp/docker-qgis-server/tree/3.4)|31/06/2022|Unsupported|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.4%22) <abbr title="No run for the 3 last days">3d</abbr>
+[3.4](https://github.com/camptocamp/docker-qgis-server/tree/3.4)|31/06/2022|Unsupported|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.4)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.4%22) <abbr title="No run for the 4 last days">4d</abbr>
 3.6|Unsupported|Unsupported||
 3.8|Unsupported|Unsupported||
-[3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|19/02/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.10%22) <abbr title="No run for the 3 last days">3d</abbr>
+[3.10](https://github.com/camptocamp/docker-qgis-server/tree/3.10)|31/10/2021|19/02/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.10)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.10%22) <abbr title="No run for the 4 last days">4d</abbr>
 3.12|Unsupported|Unsupported||
 3.14|Unsupported|Unsupported||
-[3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|18/02/2022|18/02/2022||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.16%22) <abbr title="No run for the 3 last days">3d</abbr>
+[3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|18/02/2022|18/02/2022||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.16%22) <abbr title="No run for the 4 last days">4d</abbr>
 [3.18](https://github.com/camptocamp/docker-qgis-server/tree/3.18)|18/06/2021|18/06/2021||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.18)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.18%22) <abbr title="No run for the 20 last days">20d</abbr>
 [master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 21 last days">21d</abbr>
 
