@@ -36,9 +36,6 @@ Version|Supported Until|Used by|CI status
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)|||[![qgis.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/qgis.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/qgis.yaml?query=branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![main.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/codeql.yaml?query=branch%3A%22master%22)  [![rebuild-master.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/rebuild-master.yaml/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/rebuild-master.yaml?query=)
 
 Stale pull requests:
-* [#8040](https://github.com/camptocamp/c2cgeoportal/pull/8040) Some documentation about editing
-* [#8039](https://github.com/camptocamp/c2cgeoportal/pull/8039) [Backport master] Add tests for admin OAuth2 clients
-* [#8037](https://github.com/camptocamp/c2cgeoportal/pull/8037) Bump c2cciutils from 1.1.dev20210315182348 to 1.1.dev20210401100258 in /geoportal/c2cgeoportal_geoportal/scaffolds/create/ci
 * [#8036](https://github.com/camptocamp/c2cgeoportal/pull/8036) Make standard roles customisable
 * [#8011](https://github.com/camptocamp/c2cgeoportal/pull/8011) Move scaffold variable from docker-compose* to the env.default file
 * [#7868](https://github.com/camptocamp/c2cgeoportal/pull/7868) Bump puppeteer from 5.5.0 to 8.0.0
@@ -58,7 +55,7 @@ The GeoMapFish client part
 Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 2.3|Unsupported||
-[2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.4%22) <abbr title="No run for the 19 last days">19d</abbr>
+[2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.4%22) <abbr title="No run for the 20 last days">20d</abbr>
 [2.5](https://github.com/camptocamp/ngeo/tree/2.5)|31/10/2021||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%222.5%22) <abbr title="No run for the 5 last days">5d</abbr> [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.5%22) <abbr title="No run for the 5 last days">5d</abbr>
 [2.6](https://github.com/camptocamp/ngeo/tree/2.6)|31/12/2021||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%222.6%22) <abbr title="No run for the 10 last days">10d</abbr> [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.6%22) <abbr title="No run for the 10 last days">10d</abbr>
 [master](https://github.com/camptocamp/ngeo/tree/master)|||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 6 last days">6d</abbr> [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 6 last days">6d</abbr>
@@ -73,7 +70,6 @@ Stale pull requests:
 * [#7037](https://github.com/camptocamp/ngeo/pull/7037) Fix permalink for add single layer and add theme
 * [#7029](https://github.com/camptocamp/ngeo/pull/7029) Bump d3 from 5.16.0 to 6.6.2
 * [#7021](https://github.com/camptocamp/ngeo/pull/7021) Bump @types/bootstrap from 4.5.0 to 5.0.12
-* [#6998](https://github.com/camptocamp/ngeo/pull/6998) Bump copy-webpack-plugin from 6.4.1 to 8.1.0
 * [#6950](https://github.com/camptocamp/ngeo/pull/6950) Bump html-webpack-plugin from 4.5.2 to 5.3.1
 * [#6873](https://github.com/camptocamp/ngeo/pull/6873) Bump terser-webpack-plugin from 4.2.3 to 5.1.1
 * [#6869](https://github.com/camptocamp/ngeo/pull/6869) Bump expose-loader from 1.0.3 to 2.0.0
@@ -136,9 +132,6 @@ Version|Supported Until|Used by|CI status
 [1.4](https://github.com/camptocamp/tilecloud/tree/1.4)|31/10/2021||[![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=1.4)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%221.4%22) <abbr title="No run for the 144 last days">144d</abbr>
 [1.5](https://github.com/camptocamp/tilecloud/tree/1.5)|30/06/2022|<abbr title="TileCloud-chain 1.14">1.14</abbr> <abbr title="TileCloud-chain 1.15">1.15</abbr>|[![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=1.5)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%221.5%22) <abbr title="No run for the 5 last days">5d</abbr>
 [master](https://github.com/camptocamp/tilecloud/tree/master)|||[![main.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 5 last days">5d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 5 last days">5d</abbr>
-
-Stale pull requests:
-* [#763](https://github.com/camptocamp/tilecloud/pull/763) Bump c2cciutils from 1.1.dev20210315182348 to 1.1.dev20210401100258
 
 ## [TileCloud-chain](https://github.com/camptocamp/tilecloud-chain)
 
@@ -225,7 +218,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 3.12|Unsupported|Unsupported||
 3.14|Unsupported|Unsupported||
 [3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|18/02/2022|18/02/2022||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.16%22) <abbr title="No run for the 8 last days">8d</abbr>
-[3.18](https://github.com/camptocamp/docker-qgis-server/tree/3.18)|18/06/2021|18/06/2021||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.18)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.18%22) <abbr title="No run for the 24 last days">24d</abbr>
+[3.18](https://github.com/camptocamp/docker-qgis-server/tree/3.18)|18/06/2021|18/06/2021||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.18)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.18%22) <abbr title="No run for the 25 last days">25d</abbr>
 [master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 26 last days">26d</abbr>
 
 Stale pull requests:
