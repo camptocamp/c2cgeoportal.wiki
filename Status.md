@@ -147,7 +147,7 @@ Version|Supported Until|Used by|CI status
 <= 1.12|Unsupported||
 [1.13](https://github.com/camptocamp/tilecloud-chain/tree/1.13)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![main.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml?query=branch%3A%221.13%22) <abbr title="No run for the 35 last days">35d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml?query=branch%3A%221.13%22) <abbr title="No run for the 35 last days">35d</abbr>
 1.14|Unsupported||
-[1.15](https://github.com/camptocamp/tilecloud-chain/tree/1.15)|To be defined||[![main.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml?query=branch%3A%221.15%22) <abbr title="No run for the 48 last days">48d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml?query=branch%3A%221.15%22) <abbr title="No run for the 48 last days">48d</abbr>
+[1.15](https://github.com/camptocamp/tilecloud-chain/tree/1.15)|To be defined||[![main.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml?query=branch%3A%221.15%22) <abbr title="No run for the 49 last days">49d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml?query=branch%3A%221.15%22) <abbr title="No run for the 49 last days">49d</abbr>
 [master](https://github.com/camptocamp/tilecloud-chain/tree/master)|||[![main.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 26 last days">26d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 26 last days">26d</abbr>
 
 Stale pull requests:
@@ -228,7 +228,7 @@ Stale pull requests:
 Version|Supported Until|Last Upstream Commit|Used by|CI status
 -|-|-|-|-
 latest|30/06/2022|21/03/2016||
-[master](https://github.com/camptocamp/docker-tinyows/tree/master)|||<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![ci.yaml](https://github.com/camptocamp/docker-tinyows/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-tinyows/actions/workflows/ci.yaml?query=branch%3A%22master%22) <abbr title="No run for the 78 last days">78d</abbr>
+[master](https://github.com/camptocamp/docker-tinyows/tree/master)|||<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![ci.yaml](https://github.com/camptocamp/docker-tinyows/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-tinyows/actions/workflows/ci.yaml?query=branch%3A%22master%22) <abbr title="No run for the 79 last days">79d</abbr>
 
 ## [C2C template](https://github.com/camptocamp/c2c.template)
 
@@ -247,7 +247,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/backport-action/tree/master)||[![main.yaml](https://github.com/camptocamp/backport-action/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 21 last days">21d</abbr> [![codeql.yaml](https://github.com/camptocamp/backport-action/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 21 last days">21d</abbr>
+[master](https://github.com/camptocamp/backport-action/tree/master)||[![main.yaml](https://github.com/camptocamp/backport-action/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 22 last days">22d</abbr> [![codeql.yaml](https://github.com/camptocamp/backport-action/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/backport-action/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 22 last days">22d</abbr>
 
 ## [Gopass Summon action](https://github.com/camptocamp/initialise-gopass-summon-action)
 
