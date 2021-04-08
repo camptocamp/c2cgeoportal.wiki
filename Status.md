@@ -36,7 +36,6 @@ Version|Supported Until|Used by|CI status
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)|||[![qgis.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/qgis.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/qgis.yaml?query=branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![main.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/codeql.yaml?query=branch%3A%22master%22)  [![rebuild-master.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/rebuild-master.yaml/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/rebuild-master.yaml?query=)
 
 Stale pull requests:
-* [#8036](https://github.com/camptocamp/c2cgeoportal/pull/8036) Make standard roles customisable
 * [#7868](https://github.com/camptocamp/c2cgeoportal/pull/7868) Bump puppeteer from 5.5.0 to 8.0.0
 * [#7556](https://github.com/camptocamp/c2cgeoportal/pull/7556) Bump pykwalify from 1.7.0 to 1.8.0
 
@@ -209,7 +208,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 3.12|Unsupported|Unsupported||
 3.14|Unsupported|Unsupported||
 [3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|18/02/2022|18/02/2022||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.16%22) <abbr title="No run for the 10 last days">10d</abbr>
-[3.18](https://github.com/camptocamp/docker-qgis-server/tree/3.18)|18/06/2021|18/06/2021||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.18)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.18%22) <abbr title="No run for the 26 last days">26d</abbr>
+[3.18](https://github.com/camptocamp/docker-qgis-server/tree/3.18)|18/06/2021|18/06/2021||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.18)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.18%22) <abbr title="No run for the 27 last days">27d</abbr>
 [master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 28 last days">28d</abbr>
 
 Stale pull requests:
