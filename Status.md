@@ -312,7 +312,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![main.yaml](https://github.com/camptocamp/private-geo-charts/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 8 last days">8d</abbr>
+[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![main.yaml](https://github.com/camptocamp/private-geo-charts/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions/workflows/main.yaml?query=branch%3A%22master%22)
 
 ## [Dashboard backup](https://github.com/camptocamp/geospatial-dashboards)
 
@@ -351,7 +351,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/mapfish-print-logs/tree/master)||[![main.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 14 last days">14d</abbr>
+[master](https://github.com/camptocamp/mapfish-print-logs/tree/master)||[![main.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 15 last days">15d</abbr>
 
 ## [ElasticSearch OOM exporter](https://github.com/camptocamp/es-ooms-exporter)
 
@@ -363,7 +363,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/es-ooms-exporter/tree/master)||[![main.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 13 last days">13d</abbr> [![codeql.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 13 last days">13d</abbr>
+[master](https://github.com/camptocamp/es-ooms-exporter/tree/master)||[![main.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 14 last days">14d</abbr> [![codeql.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 14 last days">14d</abbr>
 # Will be progressively abandoned
 
 ## [Tomcat logback](https://github.com/camptocamp/docker-tomcat-logback)
