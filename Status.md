@@ -53,7 +53,7 @@ The GeoMapFish client part
 Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 2.3|Unsupported||
-[2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.4%22)
+[2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.4%22) <abbr title="No run for the 3 last days">3d</abbr>
 [2.5](https://github.com/camptocamp/ngeo/tree/2.5)|31/10/2021||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%222.5%22)  [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.5%22)
 [2.6](https://github.com/camptocamp/ngeo/tree/2.6)|31/12/2021||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%222.6%22) <abbr title="No run for the 13 last days">13d</abbr> [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.6%22) <abbr title="No run for the 13 last days">13d</abbr>
 [master](https://github.com/camptocamp/ngeo/tree/master)|||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%22master%22)
@@ -363,7 +363,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/es-ooms-exporter/tree/master)||[![main.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 14 last days">14d</abbr> [![codeql.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 14 last days">14d</abbr>
+[master](https://github.com/camptocamp/es-ooms-exporter/tree/master)||[![main.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 15 last days">15d</abbr> [![codeql.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 15 last days">15d</abbr>
 # Will be progressively abandoned
 
 ## [Tomcat logback](https://github.com/camptocamp/docker-tomcat-logback)
