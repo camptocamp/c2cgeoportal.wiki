@@ -85,7 +85,7 @@ Some utils for the CI (checks, publish, audit, clean)
 Version|Supported Until|Used by|CI status
 -|-|-|-
 [1.0](https://github.com/camptocamp/c2cciutils/tree/1.0)|Unsupported||[![main.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml?query=branch%3A%221.0%22) <abbr title="No run for the 24 last days">24d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml?query=branch%3A%221.0%22) <abbr title="No run for the 24 last days">24d</abbr>
-[master](https://github.com/camptocamp/c2cciutils/tree/master)|||[![main.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
+[master](https://github.com/camptocamp/c2cciutils/tree/master)|||[![main.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 8 last days">8d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 8 last days">8d</abbr>
 
 Stale pull requests:
 * [#119](https://github.com/camptocamp/c2cciutils/pull/119) Bump c2cciutils from 1.1.dev20210315182348 to 1.1.dev20210401100258 in /example-project
@@ -122,8 +122,8 @@ Version|Supported Until|Used by|CI status
 <= 1.2|Unsupported||
 [1.3](https://github.com/camptocamp/tilecloud/tree/1.3)|30/06/2022|<abbr title="TileCloud-chain 1.12">1.12</abbr> <abbr title="TileCloud-chain 1.13">1.13</abbr>|[![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=1.3)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%221.3%22) <abbr title="No run for the 147 last days">147d</abbr>
 [1.4](https://github.com/camptocamp/tilecloud/tree/1.4)|31/10/2021||[![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=1.4)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%221.4%22) <abbr title="No run for the 147 last days">147d</abbr>
-[1.5](https://github.com/camptocamp/tilecloud/tree/1.5)|30/06/2022|<abbr title="TileCloud-chain 1.14">1.14</abbr> <abbr title="TileCloud-chain 1.15">1.15</abbr>|[![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=1.5)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%221.5%22) <abbr title="No run for the 7 last days">7d</abbr>
-[master](https://github.com/camptocamp/tilecloud/tree/master)|||[![main.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 7 last days">7d</abbr>
+[1.5](https://github.com/camptocamp/tilecloud/tree/1.5)|30/06/2022|<abbr title="TileCloud-chain 1.14">1.14</abbr> <abbr title="TileCloud-chain 1.15">1.15</abbr>|[![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=1.5)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%221.5%22) <abbr title="No run for the 8 last days">8d</abbr>
+[master](https://github.com/camptocamp/tilecloud/tree/master)|||[![main.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 8 last days">8d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 8 last days">8d</abbr>
 
 ## [TileCloud-chain](https://github.com/camptocamp/tilecloud-chain)
 
@@ -163,7 +163,7 @@ Mapfish print (print a map)
 Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 3.19|Unsupported||
-[3.20](https://github.com/mapfish/mapfish-print/tree/3.20)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![codeql.yaml](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml/badge.svg?branch=3.20)](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml?query=branch%3A%223.20%22) <abbr title="No run for the 112 last days">112d</abbr>
+[3.20](https://github.com/mapfish/mapfish-print/tree/3.20)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr>|[![codeql.yaml](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml/badge.svg?branch=3.20)](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml?query=branch%3A%223.20%22) <abbr title="No run for the 113 last days">113d</abbr>
 [3.21](https://github.com/mapfish/mapfish-print/tree/3.21)|31/10/2021||[![codeql.yaml](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml/badge.svg?branch=3.21)](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml?query=branch%3A%223.21%22) <abbr title="No run for the 113 last days">113d</abbr>
 [3.22](https://github.com/mapfish/mapfish-print/tree/3.22)|31/10/2021|<abbr title="GeoMapFish 2.5">2.5</abbr>|[![codeql.yaml](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml/badge.svg?branch=3.22)](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml?query=branch%3A%223.22%22) <abbr title="No run for the 113 last days">113d</abbr>
 [3.23](https://github.com/mapfish/mapfish-print/tree/3.23)|31/10/2021||[![main.yaml](https://github.com/mapfish/mapfish-print/actions/workflows/main.yaml/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions/workflows/main.yaml?query=branch%3A%223.23%22) <abbr title="No run for the 57 last days">57d</abbr> [![codeql.yaml](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml/badge.svg?branch=3.23)](https://github.com/mapfish/mapfish-print/actions/workflows/codeql.yaml?query=branch%3A%223.23%22) <abbr title="No run for the 57 last days">57d</abbr>
@@ -178,7 +178,7 @@ Version|Supported Until|Used by|CI status
 
 [![rebuild.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions/workflows/rebuild.yaml?query=) 
 [![clean.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions/workflows/clean.yaml?query=) <abbr title="No run for the 7 last days">7d</abbr>
-[![dependabot-auto-merge.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions/workflows/dependabot-auto-merge.yaml?query=) 
+[![dependabot-auto-merge.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 3 last days">3d</abbr>
 [![backport.yaml](https://github.com/camptocamp/docker-mapserver/actions/workflows/backport.yaml/badge.svg)](https://github.com/camptocamp/docker-mapserver/actions/workflows/backport.yaml?query=) 
 
 Version|Supported Until|[Last Upstream Version](https://mapserver.org/announcements_all.html)|Used by|CI status
@@ -259,7 +259,7 @@ Version|Used by|CI status
 
 Base container to create a Docker action in Python
 
-[![dependabot-auto-merge.yaml](https://github.com/camptocamp/python-action/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/python-action/actions/workflows/dependabot-auto-merge.yaml?query=) 
+[![dependabot-auto-merge.yaml](https://github.com/camptocamp/python-action/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/python-action/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 3 last days">3d</abbr>
 [![rebuild.yaml](https://github.com/camptocamp/python-action/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/python-action/actions/workflows/rebuild.yaml?query=) 
 [![clean.yaml](https://github.com/camptocamp/python-action/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/python-action/actions/workflows/clean.yaml?query=) <abbr title="No run for the 7 last days">7d</abbr>
 
@@ -292,7 +292,7 @@ Version|Supported Until|Used by|CI status
 
 [![rebuild.yaml](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/rebuild.yaml?query=) 
 [![clean.yaml](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/clean.yaml?query=) <abbr title="No run for the 7 last days">7d</abbr>
-[![dependabot-auto-merge.yaml](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/dependabot-auto-merge.yaml?query=) 
+[![dependabot-auto-merge.yaml](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 3 last days">3d</abbr>
 
 No SECURITY.md file found
 
@@ -316,7 +316,7 @@ Version|Used by|CI status
 ## [Dashboard backup](https://github.com/camptocamp/geospatial-dashboards)
 
 [![grafana.yaml](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/grafana.yaml/badge.svg)](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/grafana.yaml?query=) 
-[![dependabot-auto-merge.yaml](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/dependabot-auto-merge.yaml?query=) 
+[![dependabot-auto-merge.yaml](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 3 last days">3d</abbr>
 
 No SECURITY.md file found
 
@@ -328,7 +328,7 @@ Version|Used by|CI status
 
 The configuration of mutualised print
 
-[![dependabot-auto-merge.yaml](https://github.com/camptocamp/mutualized_print_config/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/mutualized_print_config/actions/workflows/dependabot-auto-merge.yaml?query=) 
+[![dependabot-auto-merge.yaml](https://github.com/camptocamp/mutualized_print_config/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/mutualized_print_config/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 3 last days">3d</abbr>
 
 No SECURITY.md file found
 
@@ -341,7 +341,7 @@ Version|Used by|CI status
 Used to extract logs from ElasticSearch for the mutualised print
 
 [![rebuild.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/rebuild.yaml?query=) 
-[![dependabot-auto-merge.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/dependabot-auto-merge.yaml?query=) 
+[![dependabot-auto-merge.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 3 last days">3d</abbr>
 [![clean.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/clean.yaml?query=) <abbr title="No run for the 7 last days">7d</abbr>
 [![audit.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/audit.yaml/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/audit.yaml?query=) 
 [![backport.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/backport.yaml/badge.svg)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/backport.yaml?query=) <abbr title="No run for the 4 last days">4d</abbr>
