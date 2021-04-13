@@ -1,3 +1,5 @@
+For Camptocamp usage: More cross-projects tools here: https://confluence.camptocamp.com/confluence/display/GS/Geospatial+cross+project+tools
+
 # GeoMapFish
 
 ## [Demo](https://github.com/camptocamp/demo_geomapfish)
