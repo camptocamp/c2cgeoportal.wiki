@@ -36,8 +36,6 @@ Version|Supported Until|Used by|CI status
 [master](https://github.com/camptocamp/c2cgeoportal/tree/master)|||[![qgis.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/qgis.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/qgis.yaml?query=branch%3A%22master%22) <abbr title="List of steps">3.10, 3.16, master</abbr> [![main.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/codeql.yaml?query=branch%3A%22master%22)  [![rebuild-master.yaml](https://github.com/camptocamp/c2cgeoportal/actions/workflows/rebuild-master.yaml/badge.svg)](https://github.com/camptocamp/c2cgeoportal/actions/workflows/rebuild-master.yaml?query=)
 
 Stale pull requests:
-* [#8046](https://github.com/camptocamp/c2cgeoportal/pull/8046) Allows nearly all variable to be from environment variable
-* [#8036](https://github.com/camptocamp/c2cgeoportal/pull/8036) Make standard roles customisable
 * [#7868](https://github.com/camptocamp/c2cgeoportal/pull/7868) Bump puppeteer from 5.5.0 to 8.0.0
 * [#7556](https://github.com/camptocamp/c2cgeoportal/pull/7556) Bump pykwalify from 1.7.0 to 1.8.0
 
@@ -134,7 +132,7 @@ A tool for tile generation from WMS to WMTS
 [![rebuild-113.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/rebuild-113.yaml/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/rebuild-113.yaml?query=) 
 [![rebuild-115.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/rebuild-115.yaml/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/rebuild-115.yaml?query=) 
 [![audit.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/audit.yaml/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/audit.yaml?query=) 
-[![clean.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/clean.yaml?query=) <abbr title="No run for the 31 last days">31d</abbr>
+[![clean.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/clean.yaml?query=) 
 [![dependabot-auto-merge.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/dependabot-auto-merge.yaml?query=) 
 [![backport.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/backport.yaml/badge.svg)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/backport.yaml?query=) 
 
@@ -144,10 +142,8 @@ Version|Supported Until|Used by|CI status
 [1.13](https://github.com/camptocamp/tilecloud-chain/tree/1.13)|30/06/2022|<abbr title="GeoMapFish 2.4">2.4</abbr> <abbr title="GeoMapFish 2.5">2.5</abbr>|[![main.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml?query=branch%3A%221.13%22) <abbr title="No run for the 42 last days">42d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml/badge.svg?branch=1.13)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml?query=branch%3A%221.13%22) <abbr title="No run for the 42 last days">42d</abbr>
 1.14|Unsupported||
 [1.15](https://github.com/camptocamp/tilecloud-chain/tree/1.15)|To be defined||[![main.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml?query=branch%3A%221.15%22) <abbr title="No run for the 55 last days">55d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml/badge.svg?branch=1.15)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml?query=branch%3A%221.15%22) <abbr title="No run for the 55 last days">55d</abbr>
-[master](https://github.com/camptocamp/tilecloud-chain/tree/master)|||[![main.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 32 last days">32d</abbr> [![codeql.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 32 last days">32d</abbr>
-
-Stale pull requests:
-* [#907](https://github.com/camptocamp/tilecloud-chain/pull/907) Bump pykwalify from 1.7.0 to 1.8.0
+1.16|Best effort||
+[master](https://github.com/camptocamp/tilecloud-chain/tree/master)|||[![main.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/tilecloud-chain/actions/workflows/codeql.yaml?query=branch%3A%22master%22)
 
 ## [Print](https://github.com/mapfish/mapfish-print)
 
