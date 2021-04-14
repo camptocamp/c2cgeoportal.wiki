@@ -214,7 +214,7 @@ Version|Supported Until|[Upstream Supported Until](https://www.qgis.org/en/site/
 3.14|Unsupported|Unsupported||
 [3.16](https://github.com/camptocamp/docker-qgis-server/tree/3.16)|18/02/2022|18/02/2022||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.16)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.16%22) <abbr title="No run for the 16 last days">16d</abbr>
 [3.18](https://github.com/camptocamp/docker-qgis-server/tree/3.18)|18/06/2021|18/06/2021||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=3.18)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%223.18%22) <abbr title="No run for the 32 last days">32d</abbr>
-[master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 34 last days">34d</abbr>
+[master](https://github.com/camptocamp/docker-qgis-server/tree/master)||||[![main.yaml](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/docker-qgis-server/actions/workflows/main.yaml?query=branch%3A%22master%22)
 
 Stale pull requests:
 * [#130](https://github.com/camptocamp/docker-qgis-server/pull/130) Bump c2cciutils from 1.0.dev20210111121829 to 1.1.dev20210401100258 in /ci
@@ -239,7 +239,7 @@ The configuration generator used by c2cgeoportal
 
 No SECURITY.md file found
 
-Missing workflows: [![dependabot-auto-merge.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml?query=), [![codeql.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml?query=), [![main.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml?query=)
+Missing workflows: [![dependabot-auto-merge.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml?query=), [![main.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml?query=), [![codeql.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml?query=)
 
 # GitHub actions
 
@@ -286,7 +286,7 @@ to the application
 
 [![rebuild.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions/workflows/rebuild.yaml?query=) 
 [![audit.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/audit.yaml/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions/workflows/audit.yaml?query=) 
-[![clean.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions/workflows/clean.yaml?query=) <abbr title="No run for the 36 last days">36d</abbr>
+[![clean.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/clean.yaml/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions/workflows/clean.yaml?query=) 
 [![dependabot-auto-merge.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 7 last days">7d</abbr>
 [![backport.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/backport.yaml/badge.svg)](https://github.com/camptocamp/shared_config_manager/actions/workflows/backport.yaml?query=) 
 
