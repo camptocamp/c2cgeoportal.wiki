@@ -62,7 +62,7 @@ The GeoMapFish client part
 Version|Supported Until|Used by|CI status
 -|-|-|-
 <= 2.3|Unsupported||
-[2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.4%22) <abbr title="No run for the 7 last days">7d</abbr>
+[2.4](https://github.com/camptocamp/ngeo/tree/2.4)|30/06/2022||[![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.4)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.4%22) <abbr title="No run for the 8 last days">8d</abbr>
 [2.5](https://github.com/camptocamp/ngeo/tree/2.5)|31/10/2021||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%222.5%22)  [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.5)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.5%22)
 [2.6](https://github.com/camptocamp/ngeo/tree/2.6)|31/12/2021||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%222.6%22)  [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=2.6)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%222.6%22)
 [master](https://github.com/camptocamp/ngeo/tree/master)|||[![main.yaml](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/ngeo/actions/workflows/codeql.yaml?query=branch%3A%22master%22)
@@ -238,7 +238,7 @@ The configuration generator used by c2cgeoportal
 
 No SECURITY.md file found
 
-Missing workflows: [![main.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml?query=), [![dependabot-auto-merge.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml?query=), [![codeql.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml?query=)
+Missing workflows: [![codeql.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml?query=), [![dependabot-auto-merge.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml?query=), [![main.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml?query=)
 
 # GitHub actions
 
@@ -312,13 +312,13 @@ Version|Used by|CI status
 Our Helm charts with the application variable
 
 [![check-images.yaml](https://github.com/camptocamp/private-geo-charts/actions/workflows/check-images.yaml/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions/workflows/check-images.yaml?query=) Missing workflow
-[![dependabot-auto-merge.yaml](https://github.com/camptocamp/private-geo-charts/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 5 last days">5d</abbr>
+[![dependabot-auto-merge.yaml](https://github.com/camptocamp/private-geo-charts/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/private-geo-charts/actions/workflows/dependabot-auto-merge.yaml?query=) <abbr title="No run for the 6 last days">6d</abbr>
 
 No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![main.yaml](https://github.com/camptocamp/private-geo-charts/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 5 last days">5d</abbr>
+[master](https://github.com/camptocamp/private-geo-charts/tree/master)||[![main.yaml](https://github.com/camptocamp/private-geo-charts/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/private-geo-charts/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 6 last days">6d</abbr>
 
 ## [Dashboard backup](https://github.com/camptocamp/geospatial-dashboards)
 
@@ -369,7 +369,7 @@ No SECURITY.md file found
 
 Version|Used by|CI status
 -|-|-
-[master](https://github.com/camptocamp/es-ooms-exporter/tree/master)||[![main.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 19 last days">19d</abbr> [![codeql.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 19 last days">19d</abbr>
+[master](https://github.com/camptocamp/es-ooms-exporter/tree/master)||[![main.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 20 last days">20d</abbr> [![codeql.yaml](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/es-ooms-exporter/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 20 last days">20d</abbr>
 
 Stale pull requests:
 * [#51](https://github.com/camptocamp/es-ooms-exporter/pull/51) Bump pyramid from 1.10.8 to 2.0
