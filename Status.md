@@ -47,7 +47,6 @@ Stale pull requests:
 
 Dependabot issues:
 * [Dependabot can't resolve your Python dependency files](https://github.com/camptocamp/c2cgeoportal/issues/7976)
-* [Dependabot can't resolve your Python dependency files](https://github.com/camptocamp/c2cgeoportal/issues/8049)
 * [Dependabot can't resolve your Python dependency files](https://github.com/camptocamp/c2cgeoportal/issues/8050)
 
 ## [ngeo](https://github.com/camptocamp/ngeo)
