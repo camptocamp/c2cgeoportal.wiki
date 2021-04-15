@@ -99,6 +99,9 @@ Version|Supported Until|Used by|CI status
 [1.0](https://github.com/camptocamp/c2cciutils/tree/1.0)|Unsupported||[![main.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml?query=branch%3A%221.0%22) <abbr title="No run for the 30 last days">30d</abbr> [![codeql.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml/badge.svg?branch=1.0)](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml?query=branch%3A%221.0%22) <abbr title="No run for the 30 last days">30d</abbr>
 [master](https://github.com/camptocamp/c2cciutils/tree/master)|||[![main.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/main.yaml?query=branch%3A%22master%22)  [![codeql.yaml](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/c2cciutils/actions/workflows/codeql.yaml?query=branch%3A%22master%22)
 
+[Vulnerabilities](https://github.com/camptocamp/c2cciutils/security/dependabot):
+* File: example-project/Pipfile.lock, Package: Pygments= 2.5.2
+
 ## [Camptocamp WSGI utilities](https://github.com/camptocamp/c2cwsgiutils)
 
 The base of WSGI application
@@ -219,6 +222,10 @@ Stale pull requests:
 * [#128](https://github.com/camptocamp/docker-qgis-server/pull/128) Bump pyyaml from 5.3.1 to 5.4
 * [#126](https://github.com/camptocamp/docker-qgis-server/pull/126) Bump osgeo/gdal from ubuntu-small-3.2.1 to ubuntu-small-3.2.2
 
+[Vulnerabilities](https://github.com/camptocamp/docker-qgis-server/security/dependabot):
+* File: Pipfile.lock, Package: PyYAML= 5.3.1
+* File: Pipfile, Package: PyYAML= 5.3.1
+
 ## [Tiny OWS](https://github.com/camptocamp/docker-tinyows)
 
 [![rebuild.yaml](https://github.com/camptocamp/docker-tinyows/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/docker-tinyows/actions/workflows/rebuild.yaml?query=) 
@@ -237,7 +244,7 @@ The configuration generator used by c2cgeoportal
 
 No SECURITY.md file found
 
-Missing workflows: [![dependabot-auto-merge.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml?query=), [![codeql.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml?query=), [![main.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml?query=)
+Missing workflows: [![main.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml?query=), [![dependabot-auto-merge.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml?query=), [![codeql.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml?query=)
 
 # GitHub actions
 
@@ -294,6 +301,12 @@ Version|Supported Until|Used by|CI status
 [2](https://github.com/camptocamp/shared_config_manager/tree/release_2)|Best effort||[![main.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/main.yaml/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions/workflows/main.yaml?query=branch%3A%22release_2%22) <abbr title="No run for the 93 last days">93d</abbr> [![codeql.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/codeql.yaml/badge.svg?branch=release_2)](https://github.com/camptocamp/shared_config_manager/actions/workflows/codeql.yaml?query=branch%3A%22release_2%22) <abbr title="No run for the 93 last days">93d</abbr>
 [master](https://github.com/camptocamp/shared_config_manager/tree/master)|||[![main.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 37 last days">37d</abbr> [![codeql.yaml](https://github.com/camptocamp/shared_config_manager/actions/workflows/codeql.yaml/badge.svg?branch=master)](https://github.com/camptocamp/shared_config_manager/actions/workflows/codeql.yaml?query=branch%3A%22master%22) <abbr title="No run for the 37 last days">37d</abbr>
 
+[Vulnerabilities](https://github.com/camptocamp/shared_config_manager/security/dependabot):
+* File: acceptance_tests/Pipfile.lock, Package: PyYAML= 5.3.1
+* File: app/Pipfile.lock, Package: PyYAML= 5.3.1
+* File: app/Pipfile.lock, Package: Pygments= 2.7.1
+* File: app/Pipfile, Package: PyYAML= 5.3.1
+
 ## [Varnish Trovilo](https://github.com/camptocamp/docker-trovilo-varnish)
 
 [![rebuild.yaml](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/rebuild.yaml/badge.svg)](https://github.com/camptocamp/docker-trovilo-varnish/actions/workflows/rebuild.yaml?query=) 
@@ -326,6 +339,8 @@ Version|Used by|CI status
 
 No SECURITY.md file found
 
+Missing workflows: [![status.yaml](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/status.yaml/badge.svg)](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/status.yaml?query=)
+
 Version|Used by|CI status
 -|-|-
 [master](https://github.com/camptocamp/geospatial-dashboards/tree/master)||[![main.yaml](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/geospatial-dashboards/actions/workflows/main.yaml?query=branch%3A%22master%22)
@@ -357,6 +372,11 @@ No SECURITY.md file found
 Version|Used by|CI status
 -|-|-
 [master](https://github.com/camptocamp/mapfish-print-logs/tree/master)||[![main.yaml](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/main.yaml/badge.svg?branch=master)](https://github.com/camptocamp/mapfish-print-logs/actions/workflows/main.yaml?query=branch%3A%22master%22) <abbr title="No run for the 21 last days">21d</abbr>
+
+[Vulnerabilities](https://github.com/camptocamp/mapfish-print-logs/security/dependabot):
+* File: api/Pipfile.lock, Package: lxml= 4.6.2
+* File: api/Pipfile.lock, Package: PyYAML= 5.3.1
+* File: api/Pipfile.lock, Package: urllib3= 1.26.2
 
 ## [ElasticSearch OOM exporter](https://github.com/camptocamp/es-ooms-exporter)
 
