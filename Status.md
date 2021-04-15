@@ -237,7 +237,7 @@ The configuration generator used by c2cgeoportal
 
 No SECURITY.md file found
 
-Missing workflows: [![main.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml?query=), [![codeql.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml?query=), [![dependabot-auto-merge.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml?query=)
+Missing workflows: [![dependabot-auto-merge.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/dependabot-auto-merge.yaml?query=), [![codeql.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/codeql.yaml?query=), [![main.yaml](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml/badge.svg)](https://github.com/camptocamp/c2c.template/actions/workflows/main.yaml?query=)
 
 # GitHub actions
 
