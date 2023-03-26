@@ -29,7 +29,7 @@ It should work to have the benefit of that.
 Landing page implementation impact and action:
 See how it works with MapServer and QgisServer do we have a page that presents all the projects?
 
-Should we have a URL like `.../mapserv_proxy/<ogs_server_base>/&lt;project>?
+Should we have a URL like `.../mapserv_proxy/<ogs_server_base>/&lt;project>`?
 
 I yes we probably should add a new kind of object in GeoMapFish admin.
 
