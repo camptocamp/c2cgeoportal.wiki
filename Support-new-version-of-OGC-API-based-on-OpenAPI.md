@@ -2,28 +2,28 @@ OGC web site: https://ogcapi.ogc.org/
 
 The goal of this page is to prepare the Camptocamp-OGC CodeSprint: https://developer.ogc.org/sprints/20/
 
-== The API that concerns GeoMapFish
+## The API that concerns GeoMapFish
 
-=== Common https://ogcapi.ogc.org/common/ 
+### Common https://ogcapi.ogc.org/common/ 
 Are we impacted?
 
-=== Tiles https://ogcapi.ogc.org/tiles/ (accepted)
+### Tiles https://ogcapi.ogc.org/tiles/ (accepted)
 We should update TileCloud-chain probably with https://pypi.org/project/pyramid-openapi3/ and https://pypi.org/project/python-openapi/ 
 Using it didn't look to give any benefit at medium therm
 
-=== Features https://ogcapi.ogc.org/features/ (accepted)
+### Features https://ogcapi.ogc.org/features/ (accepted)
 No benefit since we didn’t get JSON geometries with CRS and layer.
 See e.g. https://github.com/opengeospatial/ogc-feat-geo-json 
 https://www.ogc.org/news/ogc-members-propose-new-features-and-geometries-json-standards-working-group-public-comment-sought/ 
 But looks to be abandoned…
 
-=== Styles https://ogcapi.ogc.org/styles/ 
+### Styles https://ogcapi.ogc.org/styles/ 
 Are we impacted by legend?
 
-=== Maps https://ogcapi.ogc.org/maps/ 
+### Maps https://ogcapi.ogc.org/maps/ 
 Using it didn't look to give any benefit at medium therm
 
-=== Landing page
+### Landing page
 It should work to have the benefit of that.
 
 Landing page implementation impact and action:
@@ -33,7 +33,7 @@ Should we have a URL like `.../mapserv_proxy/<ogs_server_base>/<project>?
 
 I yes we probably should add a new kind of object in GeoMapFish admin.
 
-== Code sprint action
+## Code sprint action
 
 * Tiles: implement it in TileCloud-chain
 * Investigate how the Landing page works with MapServer and QGISServer
