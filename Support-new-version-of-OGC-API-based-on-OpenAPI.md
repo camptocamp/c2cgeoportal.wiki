@@ -1,8 +1,8 @@
 OGC web site: https://ogcapi.ogc.org/
 
-The goal of this page is to prepare the Camptocamp-OGC CodeSprint: https://developer.ogc.org/sprints/20/
+The first goal of this page is to prepare the Camptocamp-OGC CodeSprint: https://developer.ogc.org/sprints/20/
 
-## The API that concerns GeoMapFish
+## Analyze the API that concerns GeoMapFish
 
 ### Common https://ogcapi.ogc.org/common/ 
 Are we impacted?
