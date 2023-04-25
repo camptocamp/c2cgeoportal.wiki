@@ -11,7 +11,7 @@ Are we impacted?
 We should update TileCloud-chain probably with https://pypi.org/project/pyramid-openapi3/ and https://pypi.org/project/python-openapi/ 
 Using it didn't look to give any benefit at medium therm
 
-### Features https://ogcapi.ogc.org/features/ (accepted)
+### Features https://ogcapi.ogc.org/features/ (part 1 & 2 accepted, 3: Filtering and 4: CRUD draft)
 No benefit since we didn’t get JSON geometries with CRS and layer.
 See e.g. https://github.com/opengeospatial/ogc-feat-geo-json 
 https://www.ogc.org/news/ogc-members-propose-new-features-and-geometries-json-standards-working-group-public-comment-sought/ 
