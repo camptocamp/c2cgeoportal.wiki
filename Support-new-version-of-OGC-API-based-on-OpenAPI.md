@@ -59,7 +59,9 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
     * With the current version of OGC API we query only one layer at one time, and we get GeoJson in WGS 84...
     * For QgisServer server we should create a new kind of object (like OGC_Server base) and read the file `/mapserv_proxy/qgis/index.json` to map the project name to the project title.
     * For MapServer we should rewrite the path...
+    * CQL query looks to be done on only one layer, the query should probably refactored...
 * Tiles: implement it in TileCloud-chain
+  * URL's to provide: `/api`, `/collections/{collectionId}/map/tiles`, `/tileMatrixSets/{tileMatrixSet}`, `/map/tiles/{tileMatrixSetId}/{tileMatrix}/{tileRow}/{tileCol}`.
 * Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
 * Create a table named ‘Base OGC Server’ (if needed)
   * Move into it the field `Base URL` (sub URL will be in OGC Server), Server Type, Auth type (what about `support WFS`)
