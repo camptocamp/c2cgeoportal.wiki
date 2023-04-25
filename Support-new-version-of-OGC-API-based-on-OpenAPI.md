@@ -42,6 +42,10 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
   * Inspect the requests
   * Try to serve on a custom path
   * Is there a page that serve all the projects (what's the URL of the different projects)
+    * QGIS Server
+      * Serve page that presents the projects
+      * Configuration: `QGIS_SERVER_LANDING_PAGE_PROJECTS_DIRECTORIES=/etc/qgisserver`, `QGIS_SERVER_LANDING_PAGE_PREFIX=/mapserv_proxy/qgis`.
+      * Project URL: http://localhost:9092/mapserv_proxy/qgis/index.html#/map/45515f5b2a6cc599e6622882bd9354c8
 * Tiles: implement it in TileCloud-chain
 * Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
 * Create a table named ‘Base OGC Server’ (if needed)
