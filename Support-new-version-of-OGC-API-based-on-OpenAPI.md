@@ -45,7 +45,9 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
     * QGIS Server
       * Serve page that presents the projects
       * Configuration: `QGIS_SERVER_LANDING_PAGE_PROJECTS_DIRECTORIES=/etc/qgisserver`, `QGIS_SERVER_LANDING_PAGE_PREFIX=/mapserv_proxy/qgis`.
-      * Project URL: http://localhost:9092/mapserv_proxy/qgis/index.html#/map/45515f5b2a6cc599e6622882bd9354c8
+      * Project URL: http://localhost:9092/mapserv_proxy/qgis/index.html#/map/45515f5b2a6cc599e6622882bd9354c8 and http://localhost:9092/mapserv_proxy/qgis/project/45515f5b2a6cc599e6622882bd9354c8/* (should be secured)
+      * error 500 on http://localhost:9092/mapserv_proxy/qgis/favicon.ico: Project file error. For OWS services: please provide a SERVICE and a MAP parameter pointing to a valid QGIS project file
+      * Error 403 on ULR's: http://localhost:9092/mapserv_proxy/qgis/project/45515f5b2a6cc599e6622882bd9354c8/?&service=WMS&request=GetMap&version=1.1.1&layers=SRTM%2Cpointslabels%2Cpointscopier&styles=&format=image%2Fpng&transparent=true&tileSize=512&dpi=96&width=1556&height=592&srs=EPSG%3A3857&bbox=761045.2721213575%2C5851063.422659529%2C820513.2801272246%2C5873688.783031945, http://localhost:9092/mapserv_proxy/qgis/project/45515f5b2a6cc599e6622882bd9354c8/?SERVICE=WMS&REQUEST=GetLegendGraphics&LAYERS=Aster,Aster%20copier,SRTM,SRTM%20copier,SRTM%20shadow,landuse,landuse_alias,landuse_ingrp,osm_firestations,osm_firestations_dual_restricted,osm_firestations_ingrp,osm_firestations_restricted,osm_firestations_restricted_ingrp,osm_hospitals,osm_hospitals_dual_restricted,osm_hospitals_ingrp,osm_hospitals_restricted,osm_hospitals_restricted_ingrp,points,points_ingrp,pointscopier,pointslabels,railways,railways_ingrp,restricted,time,time_ingrp&FORMAT=application/json
 * Tiles: implement it in TileCloud-chain
 * Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
 * Create a table named ‘Base OGC Server’ (if needed)
