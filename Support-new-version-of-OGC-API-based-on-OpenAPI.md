@@ -55,6 +55,9 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
       * Don't looks to serve page that presents the projects
       * Configuration: `MAPSERVER_CONFIG_FILE: /etc/mapserver/mapserver.conf`, `OGCAPI_HTML_TEMPLATE_DIRECTORY: /usr/local/share/mapserver/ogcapi/templates/html-bootstrap4/`.
       * Work only on URL `/<project>/ogcapi` but can generate URL that ends by `/<project>/ogcapi`...
+  * Conclusion
+    * For QgisServer server we should create a new kind of object (like OGC_Server base) and read the file `/mapserv_proxy/qgis/index.json` to map the project name to the project title.
+    * For MapServer we should rewrite the path...
 * Tiles: implement it in TileCloud-chain
 * Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
 * Create a table named ‘Base OGC Server’ (if needed)
