@@ -54,6 +54,7 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
       * Not finished: https://mapserver.org/development/rfc/ms-rfc-134.html
       * Don't looks to serve page that presents the projects
       * Configuration: `MAPSERVER_CONFIG_FILE: /etc/mapserver/mapserver.conf`, `OGCAPI_HTML_TEMPLATE_DIRECTORY: /usr/local/share/mapserver/ogcapi/templates/html-bootstrap4/`.
+      * Work only on URL `/<project>/ogcapi` but can generate URL that ends by `/<project>/ogcapi`...
 * Tiles: implement it in TileCloud-chain
 * Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
 * Create a table named ‘Base OGC Server’ (if needed)
