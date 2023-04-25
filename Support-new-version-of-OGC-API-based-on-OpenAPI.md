@@ -35,11 +35,17 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
 
 ## Code sprint action
 
+* Get Status of projects OpenLayers, QgisServer, MapServer, GeoServer
+  * QgisServer, MapServer, GeoServer: OGC API Feature implemented
+  * OpenLayers: don't looks to have any implementation
+* Start landing page of QgisServer ant MapServer:
+  * Inspect the requests
+  * Try to serve on a custom path
+  * Is there a page that serve all the projects (what's the URL of the different projects)
 * Tiles: implement it in TileCloud-chain
-* Investigate how the Landing page works with MapServer and QGISServer
+* Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
 * Create a table named ‘Base OGC Server’ (if needed)
   * Move into it the field `Base URL` (sub URL will be in OGC Server), Server Type, Auth type (what about `support WFS`)
   * The new API will be /mapserv_proxy/<Base OGC server>/<OGC server>/…
   * The old API will continue to work (/mapserv_proxy?ogcserver=...)
   * The QGIS server plugin should be updated to support the new schema (URL and database)
-* Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
