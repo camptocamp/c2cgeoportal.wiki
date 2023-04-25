@@ -50,6 +50,9 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
       * http://localhost:9092/mapserv_proxy/qgis/map/45515f5b2a6cc599e6622882bd9354c8.json: Kind of capabilities
       * http://localhost:9092/mapserv_proxy/qgis/project/45515f5b2a6cc599e6622882bd9354c8/?SERVICE=WMS&REQUEST=...: Classic WMS server
       * http://localhost:9092/mapserv_proxy/qgis/index.json: general capabilities that should be able to do a link between project id and title.
+    * MapServer:
+      * Don't looks to serve page that presents the projects
+      * Configuration: `MAPSERVER_CONFIG_FILE: /etc/mapserver/mapserver.conf`, `OGCAPI_HTML_TEMPLATE_DIRECTORY: /usr/local/share/mapserver/ogcapi/templates/html-bootstrap4/`.
 * Tiles: implement it in TileCloud-chain
 * Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
 * Create a table named ‘Base OGC Server’ (if needed)
