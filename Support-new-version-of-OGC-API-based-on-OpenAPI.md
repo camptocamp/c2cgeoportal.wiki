@@ -60,7 +60,8 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
     * For QgisServer server we should create a new kind of object (like OGC_Server base) and read the file `/mapserv_proxy/qgis/index.json` (the project id didn't change but I don't know how it's generated) to map the project title or short_name to the project id.
     * For MapServer we should rewrite the path...
     * CQL query looks to be done on only one layer, the query should probably refactored...
-    * We probably should replace the map fish protocol by an OGC API endpoint (verify the enumerations, looks to be based on JSON schema => OK)...
+    * We probably should replace the MapFish protocol by an OGC API endpoint (verify the enumerations, looks to be based on JSON schema => OK)..., we probably need to use https://pypi.org/project/pygeofilter/
+    * Create an openapi on the other services?
 * Tiles: implement it in TileCloud-chain
   * URL's to provide: `/api`, `/collections/{collectionId}/map/tiles`, `/tileMatrixSets/{tileMatrixSet}`, `/map/tiles/{tileMatrixSetId}/{tileMatrix}/{tileRow}/{tileCol}`.
 * Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
