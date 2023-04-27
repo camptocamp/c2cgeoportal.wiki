@@ -70,3 +70,8 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
   * The new API will be /mapserv_proxy/<Base OGC server>/<OGC server>/…
   * The old API will continue to work (/mapserv_proxy?ogcserver=...)
   * The QGIS server plugin should be updated to support the new schema (URL and database)
+* Missing in OpenLayers:
+  * CQL formatter
+  * OGC API Tile source
+  * OGC API Tile parser
+  * OGC API Map source
