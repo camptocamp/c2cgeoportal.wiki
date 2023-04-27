@@ -64,6 +64,9 @@ I yes we probably should add a new kind of object in GeoMapFish admin.
     * Create an openapi on the other services?
 * Tiles: implement it in TileCloud-chain
   * URL's to provide: `/api`, `/collections/{collectionId}/map/tiles`, `/tileMatrixSets/{tileMatrixSet}`, `/map/tiles/{tileMatrixSetId}/{tileMatrix}/{tileRow}/{tileCol}`.
+  * No more dimentions
+* Maps
+  * Not possible to query more than one map
 * Create an index page on /mapserv_proxy (no sub path and no ogcserver in query string) with a link to the landing pages of all the OGC servers.
 * Create a table named ‘Base OGC Server’:
   * Move into it the field `Base URL` (sub URL will be in OGC Server), Server Type, Auth type (what about `support WFS`)
