@@ -15,7 +15,18 @@ New naming:
 - ...
 
 Regressions:
+- It's not possible to add extra parameters like the Map (especially because of the landing page)
 - The returned GeoJSON doesn't contain the related layer name.
 - The returned GeoJSON doesn't contain the srs event if it's possible to get a geometry in a local srs.
 - It's not possible to do a query on OGC API Feature multiple layers.
-- It's not possible to do a query on OGC API Map on multiple layers (it should be verifier, it can be a performance issue).
+- It's not possible to do a query on OGC API Map on multiple layers (it should be verified, it can be a performance issue).
+
+Implementation changes:
+- On QGIS server we have URL prefix with a project id (it's like a hash, but it does look to change when we modify the project).
+  This mean that in GeoMapFish we take care on that in the mapserv_proxy -Y change the OGC server structure.
+
+## Echosystem status
+## Required and Optional changes in GeoMapFish
+
+
+
