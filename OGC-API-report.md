@@ -11,8 +11,22 @@ New naming:
 - WMS -> OGC API Map
 - WFS -> OGC API Feature
 - WMTS -> OGC API Tiles
-- WMS -> OGC API Map
 - ...
+
+Status:
+
+OGC API Map: Draft
+OGC API Feature:
+ - Part 1: Accepted
+ - Part 2 (CRS): Accepted
+ - Part 3 (Filtering):  Draft
+ - Part 4: (CURD): Draft
+OGC API Tiles: Accepted
+OGC API Common:
+ - Part 1: Accepted
+ - Part 2 (Collections): Draft
+OGC API Styles: Draft
+OGC API Precesses: Accepted
 
 Regressions:
 - It's not possible to add extra parameters like the Map (especially because of the landing page)
