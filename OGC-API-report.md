@@ -58,7 +58,9 @@ Nothing, needed:
  - OGC API Tile parser
  - OGC API Map source
 
-## Required and Optional changes in GeoMapFish
+## Required and Opportunities in GeoMapFish
+
+We should know where we and OGC go to directly implement correctly the new version.
 
 ### mapserv_proxy
 
