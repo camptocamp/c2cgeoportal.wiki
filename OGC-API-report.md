@@ -41,13 +41,13 @@ OGC API Precesses: Accepted
 
 ## Ecosystem status
 
-## QGISServer - https://docs.qgis.org/3.28/en/docs/server_manual/services/ogcapif.html:
+## [QGISServer](https://docs.qgis.org/3.28/en/docs/server_manual/services/ogcapif.html)
  - OGC API Feature part 1
 
-## MapServer - https://mapserver.org/development/rfc/ms-rfc-134.html#current-status:
+## [MapServer](https://mapserver.org/development/rfc/ms-rfc-134.html#current-status)
  - OGC API Feature part 1
 
-## GeoServer - https://docs.geoserver.org/latest/en/user/community/ogc-api/index.html:
+## [GeoServer](https://docs.geoserver.org/latest/en/user/community/ogc-api/index.html)
  - OGC API Feature part 1 & 2
  - Base implementation of nearly everything!
      
@@ -94,7 +94,7 @@ A c2cgeoportal global landing page should be created (and one for MapServer)
 
 ### TinyOWS and MapFish-protocol (editing)
 
-Booth of them should be replaced internally by a service that serve an OGC API Features part 4 (CRUD: Create, Replace, Update, Delete)
+Booth of them should be replaced internally by a service that serves an OGC API Features part 4 (CRUD: Create, Replace, Update, Delete)
 
 ### TileCloud-chain
 
