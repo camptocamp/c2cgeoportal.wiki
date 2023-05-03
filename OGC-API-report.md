@@ -41,22 +41,22 @@ OGC API Precesses: Accepted
 
 ## Ecosystem status
 
-QGISServer - https://docs.qgis.org/3.28/en/docs/server_manual/services/ogcapif.html:
+## QGISServer - https://docs.qgis.org/3.28/en/docs/server_manual/services/ogcapif.html:
  - OGC API Feature part 1
 
-MapServer - https://mapserver.org/development/rfc/ms-rfc-134.html#current-status:
+## MapServer - https://mapserver.org/development/rfc/ms-rfc-134.html#current-status:
  - OGC API Feature part 1
 
-GeoServer - https://docs.geoserver.org/latest/en/user/community/ogc-api/index.html:
+## GeoServer - https://docs.geoserver.org/latest/en/user/community/ogc-api/index.html:
  - OGC API Feature part 1 & 2
  - Base implementation of nearly everything!
      
-OpenLayers:
- - Nothing, needed:
-    - CQL formatter
-    - OGC API Tile source
-    - OGC API Tile parser
-    - OGC API Map source
+## OpenLayers:
+Nothing, needed:
+ - CQL formatter
+ - OGC API Tile source
+ - OGC API Tile parser
+ - OGC API Map source
 
 ## Required and Optional changes in GeoMapFish
 
