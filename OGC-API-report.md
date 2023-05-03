@@ -51,7 +51,7 @@ OGC API Precesses: Accepted
  - OGC API Feature part 1 & 2
  - Base implementation of nearly everything!
      
-## OpenLayers:
+## OpenLayers
 Nothing, needed:
  - CQL formatter
  - OGC API Tile source
