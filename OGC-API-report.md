@@ -90,7 +90,7 @@ MapServer specific
 
 A c2cgeoportal global landing page should be created (and one for MapServer)
 
-### TinyOWS and MapFish-protocol editing
+### TinyOWS and MapFish-protocol (editing)
 
 Booth of them should be replaced internally by a service that serve an OGC API Features part 4 (CRUD: Create, Replace, Update, Delete)
 
