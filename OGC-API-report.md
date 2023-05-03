@@ -5,7 +5,7 @@
 All the old API will be rewritten, major changes:
 - Based on OpenAPI
 - Return (Geo)JSON or images (or binary like pbf)
-- Have a Browsable API (Landing pages)
+- Have a browsable API (Landing pages)
 
 ### New naming
 - WMS -> OGC API Map
