@@ -22,4 +22,5 @@
     - Use checkboxes
   - Theme:
     - More highlight button
+    - Wider
     - Open on application start
