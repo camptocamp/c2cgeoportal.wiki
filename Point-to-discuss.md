@@ -1,6 +1,6 @@
 # Point to discuss
 
-- Architecture: [New-architecture](https://github.com/camptocamp/ngeo/wiki/New-architecture) 
+- Architecture: see [New-architecture](https://github.com/camptocamp/ngeo/wiki/New-architecture) 
 - OGC-API: see [[OGC API report]]
 - UI of components: 
   - tools strike incoherent:
