@@ -1,21 +1,22 @@
-- Archtecture ngeo-next
-- OGC-API
-- UI of components
+# Point to discuss
+
+- Architecture: [New-architecture](https://github.com/camptocamp/ngeo/wiki/New-architecture) 
+- OGC-API: see [[OGC API report]]
+- UI of components: 
   - tools strike incoherent:
     - filter and drawing: black
-    - Editiing, import: blue
+    - Editing, import: blue
     - Lidar Profile: gray
     - ...
-  - Tools button incoherant
+  - Tools button incoherent:
     - Login, Import: one large button
     - Print: some button on the left
-    - Drawing: some link on one line
-    - Filtering: some link, one per line
+    - Drawing: some links on one line
+    - Filtering: some links, one per line
     - Editing: one white button on the right
-    - Profile: one blue buttion on th right
+    - Profile: one blue button on the right
     - LiDAR profile: one gray button on the right
     - Routing: 3 blue buttons on tow lines
-  - Routing 3 main buttons collapsed
   - Layertree:
     - Merge desktop and mobile (simplify, no more popover on settings wheel)
     - Use checkboxes
