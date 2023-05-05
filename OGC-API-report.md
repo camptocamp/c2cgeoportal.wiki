@@ -37,7 +37,7 @@ OGC API Precesses: Accepted
 
 ### Implementation changes
 - On QGIS server we have URL prefix with a project id (it's like a hash, but it does look to change when we modify the project).
-  This means that in GeoMapFish we take care on that in the mapserv_proxy -Y change the OGC server structure.
+  This means that in GeoMapFish we take care on that in the mapserv_proxy -> change the OGC server structure.
 
 ## Ecosystem status
 
