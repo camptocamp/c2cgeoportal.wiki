@@ -74,7 +74,7 @@ Actually, the MapServer proxy works on URL like `/mapserve_proxy?ogsserver=<ogss
 First issue: the `ogcserver` parameter is not allowed in the API, it will not be added by the landing pages, then we should have URL like:
 `/mapserve_proxy/<ogsserver_name>`.
 
-The with QGISServer the project ID is not editable and obscure. This looks to be possible, but a clearer solution will be to add a new object in the database named e.g. `Base OGC Server` with a `Base URL`, `Server Type`, `Auth type` (what about `support WFS)
+The with QGISServer the project ID is not editable and obscure. This looks to be possible, but a clearer solution will be to add a new object in the database named e.g. `Base OGC Server` with a `Base URL`, `Server Type`, `Auth type` (what about `support WFS`)
 
 The new URL will be something like (for QGIS) `/ogcapi_proxy/<base_ogc_server_name>/<project_id>`
 
