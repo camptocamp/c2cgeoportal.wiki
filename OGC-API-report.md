@@ -23,11 +23,13 @@ OGC API Feature:
  - Part 4: (CURD: Create, Replace, Update, Delete): Draft
 
 OGC API Tiles: Accepted
+
 OGC API Common:
  - Part 1: Accepted
  - Part 2 (Collections): Draft
 
 OGC API Styles: Draft
+
 OGC API Precesses: Accepted
 
 ### Regressions
