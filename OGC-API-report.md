@@ -16,6 +16,7 @@ All the old API will be rewritten, major changes:
 ### Status
 
 OGC API Map: Draft
+
 OGC API Feature:
  - Part 1: Accepted
  - Part 2 (CRS): Accepted
